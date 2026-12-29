@@ -6372,27 +6372,50 @@
       if (activeTab) activeTab.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
     }
 
-    let io = null;
-    function observeSections() {
-      if (!("IntersectionObserver" in window)) return;
-      if (io) io.disconnect();
-      io = new IntersectionObserver(entries => {
-        const visible = entries
-          .filter(e => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible.length) {
-          const id = Number(visible[0].target.getAttribute("data-sec-id"));
-          if (id && id !== activeSecId) {
-            activeSecId = id;
-            document.getElementById("theoryFabLabel").textContent = `Lí thuyết · Unit ${id}`;
-            document.querySelectorAll(".toc-item").forEach(a => {
-              a.classList.toggle("active", Number(a.getAttribute("data-toc-id")) === id);
-            });
-          }
-        }
-      }, { rootMargin: "-20% 0px -55% 0px", threshold: [0.05, 0.2, 0.5] });
-      document.querySelectorAll(".section-card").forEach(el => io.observe(el));
+    function setActiveSection(id) {
+      if (!id || id === activeSecId) return;
+      activeSecId = id;
+      const fabLabel = document.getElementById("theoryFabLabel");
+      if (fabLabel) fabLabel.textContent = `Lí thuyết · Unit ${id}`;
+      document.querySelectorAll(".toc-item").forEach(a => {
+        const isActive = Number(a.getAttribute("data-toc-id")) === id;
+        a.classList.toggle("active", isActive);
+      });
     }
+
+    function updateActiveSectionFromScroll() {
+      const cards = document.querySelectorAll(".section-card");
+      if (!cards.length) return;
+      const topbar = document.querySelector(".topbar");
+      const anchorY = (topbar ? topbar.getBoundingClientRect().bottom : 80) + 48;
+      let currentId = Number(cards[0].getAttribute("data-sec-id"));
+      for (let i = 0; i < cards.length; i++) {
+        const rect = cards[i].getBoundingClientRect();
+        if (rect.top <= anchorY) {
+          currentId = Number(cards[i].getAttribute("data-sec-id"));
+        } else {
+          break;
+        }
+      }
+      setActiveSection(currentId);
+    }
+
+    let scrollTicking = false;
+    function onScrollOrResize() {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(() => {
+        updateActiveSectionFromScroll();
+        scrollTicking = false;
+      });
+    }
+
+    function observeSections() {
+      updateActiveSectionFromScroll();
+    }
+
+    window.addEventListener("scroll", onScrollOrResize, { passive: true });
+    window.addEventListener("resize", onScrollOrResize, { passive: true });
 
     /* Events */
     document.getElementById("sectionsContainer").addEventListener("click", e => {
@@ -6528,7 +6551,10 @@
       showToast("Đã xóa toàn bộ tiến độ.");
     });
 
-    document.getElementById("theoryFab").addEventListener("click", () => openDrawer(activeSecId));
+    document.getElementById("theoryFab").addEventListener("click", () => {
+      updateActiveSectionFromScroll();
+      openDrawer(activeSecId);
+    });
     document.getElementById("btnCloseDrawer").addEventListener("click", closeDrawer);
     document.getElementById("btnCloseDrawer2").addEventListener("click", closeDrawer);
     document.getElementById("theoryDrawerBackdrop").addEventListener("click", e => {
