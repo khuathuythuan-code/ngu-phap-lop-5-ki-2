@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Unit 12: Our Tet holiday — Tiếng Anh 5 Global Success</title>
+  <style>
+    :root {
+      --bg: #f3f5fa;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --muted: #64748b;
+      --primary: #3b5bdb;
+      --primary-hover: #2f4ac7;
+      --primary-soft: #edf2ff;
+      --primary-border: #bac8ff;
+      --success: #0b875b;
+      --success-soft: #e6f7ef;
+      --success-border: #8ed5b5;
+      --danger: #d93025;
+      --danger-soft: #fdecec;
+      --danger-border: #f5b4ae;
+      --warn: #b45309;
+      --warn-soft: #fff7e6;
+      --warn-border: #fcd38a;
+      --purple: #6d28d9;
+      --purple-soft: #f5f3ff;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, a { touch-action: manipulation; -webkit-tap-highlight-color: transparent; font-family: inherit; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 6px rgba(15, 23, 42, 0.04);
+    }
+    .topbar-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+    .brand-badge {
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #3b5bdb, #5c7cfa);
+      color: #fff;
+      font-weight: 800;
+      font-size: 11px;
+      letter-spacing: 0.03em;
+      padding: 7px 10px;
+      border-radius: 10px;
+      line-height: 1;
+      text-align: center;
+      text-decoration: none;
+    }
+    .brand-badge span { display: block; font-size: 15px; margin-top: 2px; }
+    .brand-text { min-width: 0; }
+    .brand-text h1 { margin: 0; font-size: 1rem; font-weight: 800; color: var(--text); }
+    .brand-text p { margin: 1px 0 0; font-size: 0.76rem; color: var(--muted); }
+    .top-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .pill.primary { background: var(--primary-soft); color: var(--primary); border-color: var(--primary-border); }
+    .pill.ok { background: var(--success-soft); color: var(--success); border-color: var(--success-border); }
+    .pill.bad { background: var(--danger-soft); color: var(--danger); border-color: var(--danger-border); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 7px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.14s, border-color 0.14s;
+    }
+    .btn:hover { background: var(--surface-soft); border-color: var(--border-strong); }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+    .btn-warn { background: var(--warn-soft); color: var(--warn); border-color: var(--warn-border); }
+    .btn-sm { padding: 5px 10px; font-size: 0.78rem; }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 18px 16px calc(92px + env(safe-area-inset-bottom));
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .card-head {
+      padding: 15px 18px;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .kicker {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+    .card-head h2 { margin: 0; font-size: 1.15rem; }
+
+    .theory-wrap { padding: 14px 18px 6px; border-bottom: 1px dashed var(--border); background: #fcfdff; }
+    .theory-wrap.collapsed { display: none; }
+    .theory-block { font-size: 0.91rem; color: #1e293b; }
+    .theory-subtitle { font-weight: 800; font-size: 0.89rem; margin: 10px 0 5px; }
+    .formula {
+      background: #eef2ff;
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin: 6px 0;
+      font-weight: 700;
+      overflow-wrap: break-word;
+    }
+    .formula .meaning { font-weight: 500; color: #475569; }
+    .example-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin: 7px 0;
+      font-size: 0.87rem;
+    }
+    .example-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-bottom: 3px;
+    }
+    .example-box p { margin: 2px 0; }
+    .note-box {
+      background: var(--warn-soft);
+      border-left: 4px solid #d97706;
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin: 8px 0 10px;
+      font-size: 0.86rem;
+      color: #78350f;
+    }
+
+    .part-tabs { display: flex; gap: 6px; padding: 12px 18px 0; flex-wrap: wrap; }
+    .part-tab {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: #475569;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .part-tab.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .part-tab.tab-sx.active { background: var(--purple); border-color: var(--purple); }
+
+    .retry-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 18px 0;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      color: #92400e;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .questions-list { padding: 12px 18px 8px; display: flex; flex-direction: column; gap: 12px; }
+    .part-divider {
+      padding: 7px 11px;
+      border-radius: 9px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      margin-top: 4px;
+    }
+    .part-divider.nb { background: var(--primary-soft); color: var(--primary); border: 1px solid var(--primary-border); }
+    .part-divider.sx { background: var(--purple-soft); color: var(--purple); border: 1px solid #ddd6fe; }
+
+    .q-card { border: 1px solid var(--border); border-radius: 12px; padding: 12px 13px; background: #fff; }
+    .q-card.correct { border-color: #6ee7b7; background: #f3fdf8; }
+    .q-card.wrong { border-color: #fca5a5; background: #fff7f7; }
+    .q-card.blank { border-color: #fcd34d; background: #fffdf5; }
+    .q-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 9px; }
+    .q-text { margin: 0; font-size: 0.94rem; font-weight: 600; overflow-wrap: break-word; }
+    .q-num { color: var(--primary); font-weight: 800; margin-right: 4px; }
+    .q-tag { flex-shrink: 0; font-size: 0.67rem; font-weight: 800; padding: 2px 7px; border-radius: 999px; text-transform: uppercase; }
+    .q-tag.nb { background: var(--primary-soft); color: var(--primary); }
+    .q-tag.sx { background: var(--purple-soft); color: var(--purple); }
+
+    .opts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .opt-btn {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      width: 100%;
+      min-height: 46px;
+      padding: 9px 11px;
+      border-radius: 9px;
+      border: 1.5px solid #cbd5e1;
+      background: #fff;
+      color: #1e293b;
+      font-size: 0.88rem;
+      text-align: left;
+      cursor: pointer;
+      overflow-wrap: break-word;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: var(--primary); background: #f8faff; }
+    .opt-btn.selected { border-color: var(--primary); background: var(--primary-soft); color: #1e3a8a; font-weight: 700; }
+    .opt-btn.is-correct { border-color: var(--success); background: var(--success-soft); color: #065f46; font-weight: 700; }
+    .opt-btn.is-wrong { border-color: var(--danger); background: var(--danger-soft); color: #991b1b; font-weight: 700; }
+    .opt-btn:disabled { cursor: default; opacity: 0.96; }
+    .opt-letter {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 0.76rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+    .opt-btn.selected .opt-letter { background: var(--primary); color: #fff; }
+    .opt-btn.is-correct .opt-letter { background: var(--success); color: #fff; }
+    .opt-btn.is-wrong .opt-letter { background: var(--danger); color: #fff; }
+
+    .q-exp {
+      margin-top: 9px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      background: #f8fafc;
+      border-left: 3px solid var(--primary);
+      font-size: 0.85rem;
+      color: #334155;
+    }
+    .q-card.correct .q-exp { border-left-color: var(--success); background: #ecfdf5; }
+    .q-card.wrong .q-exp { border-left-color: var(--danger); background: #fef2f2; }
+    .q-card.blank .q-exp { border-left-color: #d97706; background: #fffbeb; }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 18px 15px;
+      border-top: 1px solid var(--border);
+      background: #fafbff;
+      flex-wrap: wrap;
+    }
+    .footer-info { font-size: 0.84rem; color: var(--muted); font-weight: 600; }
+    .footer-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+
+    .unit-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .theory-fab {
+      position: fixed;
+      right: 18px;
+      bottom: calc(18px + env(safe-area-inset-bottom));
+      z-index: 45;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--primary-border);
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.86rem;
+      font-weight: 800;
+      box-shadow: 0 8px 24px rgba(59, 91, 219, 0.35);
+      cursor: pointer;
+    }
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(15, 23, 42, 0.45);
+      display: none;
+      justify-content: flex-end;
+      align-items: stretch;
+    }
+    .drawer-backdrop.open { display: flex; }
+    .drawer-panel {
+      width: min(500px, 94vw);
+      height: 100%;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -8px 0 28px rgba(15, 23, 42, 0.18);
+    }
+    .drawer-handle { display: none; width: 42px; height: 5px; border-radius: 999px; background: #cbd5e1; margin: 8px auto 2px; }
+    .drawer-header { display: flex; align-items: center; justify-content: space-between; padding: 13px 16px; border-bottom: 1px solid var(--border); }
+    .drawer-header h3 { margin: 0; font-size: 1rem; }
+    .drawer-body { flex: 1; overflow-y: auto; padding: 14px 16px; }
+    .drawer-footer { padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 8px; background: #f8faff; }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(22px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(16px);
+      background: #0f172a;
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 90;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 680px) {
+      .topbar-inner { padding: 8px 12px; }
+      .brand-text p { display: none; }
+      .brand-text h1 { font-size: 0.94rem; }
+      .top-actions { width: 100%; justify-content: space-between; }
+      .card-head { padding: 12px 13px; }
+      .theory-wrap { padding: 12px 13px 4px; }
+      .part-tabs { padding: 10px 13px 0; }
+      .retry-banner { margin: 9px 13px 0; }
+      .questions-list { padding: 10px 13px 6px; }
+      .opts-grid { grid-template-columns: 1fr; gap: 7px; }
+      .opt-btn { min-height: 46px; }
+      .card-footer { flex-direction: column; align-items: stretch; padding: 12px 13px; }
+      .footer-actions .btn { flex: 1 1 auto; min-height: 42px; }
+      .theory-fab { right: 12px; bottom: calc(14px + env(safe-area-inset-bottom)); padding: 10px 14px; font-size: 0.82rem; }
+      .drawer-backdrop { align-items: flex-end; }
+      .drawer-panel { width: 100%; height: auto; max-height: 84vh; border-radius: 18px 18px 0 0; }
+      .drawer-handle { display: block; }
+    }
+
+    @media print {
+      .topbar, .theory-fab, .drawer-backdrop, .toast, .part-tabs, .card-footer, .unit-nav, .retry-banner, #btnToggleTheory { display: none !important; }
+      body { background: #fff; }
+      .container { padding: 0; max-width: none; }
+      .card { box-shadow: none; border: 1px solid #cbd5e1; }
+      .theory-wrap.collapsed { display: block !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a href="index.html" class="brand-badge" title="Về trang chủ">UNIT<span>12</span></a>
+        <div class="brand-text">
+          <h1>Unit 12: Our Tet holiday</h1>
+          <p>Học kỳ II · 10 câu nhận biết + 10 câu sắp xếp</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span class="pill primary" id="statDone">Đã chọn: 0/20</span>
+        <span class="pill ok" id="statRight">Đúng: 0</span>
+        <span class="pill bad" id="statWrong">Sai: 0</span>
+        <button type="button" class="btn btn-sm" id="btnSoundToggle" title="Bật/tắt âm thanh">🔊</button>
+        <a href="index.html" class="btn btn-sm">← Trang chủ</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <span class="kicker">Học kỳ II · HKII · Global Success 5</span>
+          <h2>Unit 12: Our Tet holiday</h2>
+        </div>
+        <button class="btn btn-sm" id="btnToggleTheory" type="button">Ẩn lí thuyết</button>
+      </div>
+      <div class="theory-wrap" id="theoryWrap">
+          <div class="theory-block">
+            <div class="theory-subtitle">Thì Tương lai đơn (<em>will</em>)</div>
+            <div class="formula">Khẳng định: S + will + V nguyên mẫu &nbsp;|&nbsp; Phủ định: S + will not (won’t) + V nguyên mẫu</div>
+            <div class="formula">Yes/No: Will + S + V nguyên mẫu? → Yes, S will. / No, S won’t.</div>
+            <div class="formula">Wh-: Wh + will + S + V nguyên mẫu?</div>
+            <div class="example-box">
+              <span class="example-tag">Ví dụ</span>
+              <p><strong>I will visit my relatives at Tet. / I won’t buy roses at Tet.</strong></p>
+              <p><strong>Will you make Bánh chưng at Tet? — Yes, I will.</strong></p>
+              <p><strong>Where will you go at Tet? — I’ll go to pagodas.</strong></p>
+            </div>
+            <div class="note-box">
+              <strong>★ Lưu ý:</strong> Động từ <em>to be</em> ở thì Tương lai đơn giữ dạng nguyên mẫu là <strong>be</strong> (<em>She will be at her grandparents’ house at Tet.</em>).
+            </div>
+          </div>
+        </div>
+      <div id="quizBody"></div>
+    </article>
+
+    <nav class="unit-nav" aria-label="Điều hướng Unit">
+      <a href="unit-11.html" class="btn">← Unit 11</a>
+      <a href="index.html" class="btn">📚 Danh sách 10 Unit</a>
+      <a href="unit-13.html" class="btn btn-primary">Unit 13 →</a>
+    </nav>
+  </main>
+
+  <button class="theory-fab" id="theoryFab" type="button">📘 Lí thuyết · Unit 12</button>
+
+  <div class="drawer-backdrop" id="theoryDrawerBackdrop" role="dialog" aria-modal="true" aria-label="Tra cứu lí thuyết">
+    <div class="drawer-panel">
+      <div class="drawer-handle"></div>
+      <div class="drawer-header">
+        <h3>Lí thuyết · Unit 12: Our Tet holiday</h3>
+        <button class="btn btn-sm" id="btnCloseDrawer" type="button">Đóng ✕</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-footer">
+        <a href="index.html" class="btn">← Tất cả 10 Unit</a>
+        <button class="btn btn-primary" id="btnCloseDrawer2" type="button">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const STORAGE_KEY = "tieng_anh_5_global_success_u1_20_v1";
+    const SECTIONS = [
+  {
+    "id": 12,
+    "term": "Học kỳ II",
+    "shortTitle": "Our Tet holiday",
+    "title": "Unit 12: Our Tet holiday",
+    "page": "HKII · Global Success 5",
+    "theoryHTML": "\n          <div class=\"theory-block\">\n            <div class=\"theory-subtitle\">Thì Tương lai đơn (<em>will</em>)</div>\n            <div class=\"formula\">Khẳng định: S + will + V nguyên mẫu &nbsp;|&nbsp; Phủ định: S + will not (won’t) + V nguyên mẫu</div>\n            <div class=\"formula\">Yes/No: Will + S + V nguyên mẫu? → Yes, S will. / No, S won’t.</div>\n            <div class=\"formula\">Wh-: Wh + will + S + V nguyên mẫu?</div>\n            <div class=\"example-box\">\n              <span class=\"example-tag\">Ví dụ</span>\n              <p><strong>I will visit my relatives at Tet. / I won’t buy roses at Tet.</strong></p>\n              <p><strong>Will you make Bánh chưng at Tet? — Yes, I will.</strong></p>\n              <p><strong>Where will you go at Tet? — I’ll go to pagodas.</strong></p>\n            </div>\n            <div class=\"note-box\">\n              <strong>★ Lưu ý:</strong> Động từ <em>to be</em> ở thì Tương lai đơn giữ dạng nguyên mẫu là <strong>be</strong> (<em>She will be at her grandparents’ house at Tet.</em>).\n            </div>\n          </div>\n        ",
+    "questions": [
+      {
+        "type": "nb",
+        "q": "I ______ visit my relatives at Tet.",
+        "opts": [
+          "did",
+          "will",
+          "do",
+          "am"
+        ],
+        "ans": 1,
+        "exp": "Thì Tương lai đơn dùng <strong>will + V nguyên mẫu</strong>."
+      },
+      {
+        "type": "nb",
+        "q": "I ______ buy roses at Tet. (phủ định)",
+        "opts": [
+          "don’t",
+          "willn’t",
+          "didn’t",
+          "won’t"
+        ],
+        "ans": 3,
+        "exp": "Dạng viết tắt của <em>will not</em> là <strong>won’t</strong>."
+      },
+      {
+        "type": "nb",
+        "q": "Will you make Banh chung at Tet? — Yes, I ______.",
+        "opts": [
+          "am",
+          "will",
+          "do",
+          "won’t"
+        ],
+        "ans": 1,
+        "exp": "Trả lời khẳng định cho <em>Will you...?</em> là <strong>Yes, I will.</strong>"
+      },
+      {
+        "type": "nb",
+        "q": "She will ______ at her grandparents’ house at Tet.",
+        "opts": [
+          "are",
+          "am",
+          "is",
+          "be"
+        ],
+        "ans": 3,
+        "exp": "Sau <em>will</em>, động từ <em>to be</em> giữ nguyên mẫu là <strong>be</strong>."
+      },
+      {
+        "type": "nb",
+        "q": "______ will you go at Tet? — I’ll go to pagodas.",
+        "opts": [
+          "Who",
+          "What",
+          "Where",
+          "When"
+        ],
+        "ans": 2,
+        "exp": "Câu trả lời là nơi chốn <em>pagodas</em> → hỏi <strong>Where</strong>."
+      },
+      {
+        "type": "nb",
+        "q": "Will they decorate the house? — No, they ______.",
+        "opts": [
+          "aren’t",
+          "will",
+          "don’t",
+          "won’t"
+        ],
+        "ans": 3,
+        "exp": "Phủ định của <em>will</em> là <strong>won’t</strong>."
+      },
+      {
+        "type": "nb",
+        "q": "I’ll ______ some spring rolls for Tet.",
+        "opts": [
+          "making",
+          "made",
+          "makes",
+          "make"
+        ],
+        "ans": 3,
+        "exp": "Sau <em>I’ll (= I will)</em> là V nguyên mẫu → <strong>make</strong>."
+      },
+      {
+        "type": "nb",
+        "q": "We will go to the flower market ______ Tet.",
+        "opts": [
+          "in",
+          "at",
+          "by",
+          "on"
+        ],
+        "ans": 1,
+        "exp": "Dịp lễ không có chữ <em>Day</em> dùng giới từ <strong>at</strong> → <strong>at Tet</strong>."
+      },
+      {
+        "type": "nb",
+        "q": "What ______ you do at Tet?",
+        "opts": [
+          "did",
+          "will",
+          "do",
+          "are"
+        ],
+        "ans": 1,
+        "exp": "Hỏi kế hoạch Tết dùng thì Tương lai đơn: <strong>What will you do at Tet?</strong>"
+      },
+      {
+        "type": "nb",
+        "q": "He’ll ______ peach blossoms for his house.",
+        "opts": [
+          "buying",
+          "bought",
+          "buy",
+          "buys"
+        ],
+        "ans": 2,
+        "exp": "Sau <em>He’ll (= He will)</em> dùng V nguyên mẫu <strong>buy</strong>."
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>visit / I / relatives / will / my / Tet / at / .</em>",
+        "opts": [
+          "I will visit my relatives at Tet.",
+          "I visit will my relatives at Tet.",
+          "At Tet will I visit my relatives.",
+          "I will my relatives visit at Tet."
+        ],
+        "ans": 0,
+        "exp": "<strong>I will visit my relatives at Tet.</strong>"
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>won’t / I / buy / roses / Tet / at / .</em>",
+        "opts": [
+          "I won’t buy roses at Tet.",
+          "I won’t roses buy at Tet.",
+          "At Tet won’t I buy roses.",
+          "I buy won’t roses at Tet."
+        ],
+        "ans": 0,
+        "exp": "<strong>I won’t buy roses at Tet.</strong>"
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>make / Will / you / Banh chung / Tet / at / ?</em>",
+        "opts": [
+          "You will make Banh chung at Tet?",
+          "Will make you Banh chung at Tet?",
+          "Will you make Banh chung at Tet?",
+          "Will you Banh chung make at Tet?"
+        ],
+        "ans": 2,
+        "exp": "<strong>Will you make Banh chung at Tet?</strong>"
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>will / Where / go / at / you / Tet / ?</em>",
+        "opts": [
+          "Where you will go at Tet?",
+          "Where will you go at Tet?",
+          "Where will go you at Tet?",
+          "Will where you go at Tet?"
+        ],
+        "ans": 1,
+        "exp": "<strong>Where will you go at Tet?</strong>"
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>go / I’ll / to / pagodas / .</em>",
+        "opts": [
+          "I’ll go to pagodas.",
+          "Pagodas I’ll go to.",
+          "I’ll to pagodas go.",
+          "Go I’ll to pagodas."
+        ],
+        "ans": 0,
+        "exp": "<strong>I’ll go to pagodas.</strong>"
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>be / She / grandparents’ / will / at / house / her / .</em>",
+        "opts": [
+          "She will at her grandparents’ house be.",
+          "At her grandparents’ house she will be.",
+          "She will be at her grandparents’ house.",
+          "She be will at her grandparents’ house."
+        ],
+        "ans": 2,
+        "exp": "Sau <em>will</em> là <strong>be</strong> nguyên mẫu."
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>decorate / We / will / house / the / .</em>",
+        "opts": [
+          "We will decorate the house.",
+          "Decorate we will the house.",
+          "We decorate will the house.",
+          "We will the house decorate."
+        ],
+        "ans": 0,
+        "exp": "<strong>We will decorate the house.</strong>"
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>watch / They’ll / fireworks / the / .</em>",
+        "opts": [
+          "They’ll the fireworks watch.",
+          "The fireworks they’ll watch.",
+          "They’ll watch the fireworks.",
+          "Watch they’ll the fireworks."
+        ],
+        "ans": 2,
+        "exp": "<strong>They’ll watch the fireworks.</strong>"
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>do / What / at / Tet / will / you / ?</em>",
+        "opts": [
+          "What you will do at Tet?",
+          "At Tet what will you do?",
+          "What will do you at Tet?",
+          "What will you do at Tet?"
+        ],
+        "ans": 3,
+        "exp": "<strong>What will you do at Tet?</strong>"
+      },
+      {
+        "type": "sx",
+        "q": "Sắp xếp: <em>buy / will / My / flowers / mother / .</em>",
+        "opts": [
+          "My mother will buy flowers.",
+          "Will my mother buy flowers.",
+          "My mother flowers will buy.",
+          "Flowers will my mother buy."
+        ],
+        "ans": 0,
+        "exp": "<strong>My mother will buy flowers.</strong>"
+      }
+    ]
+  }
+];
+    const SEC = SECTIONS[0];
+    const LETTERS = ["A", "B", "C", "D"];
+
+    function loadAllState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return { answers: {}, submitted: {}, retryMode: {}, retryPool: {}, theoryCollapsed: {} };
+        const p = JSON.parse(raw);
+        return {
+          answers: p.answers || {},
+          submitted: p.submitted || {},
+          retryMode: p.retryMode || {},
+          retryPool: p.retryPool || {},
+          theoryCollapsed: p.theoryCollapsed || {}
+        };
+      } catch (e) {
+        return { answers: {}, submitted: {}, retryMode: {}, retryPool: {}, theoryCollapsed: {} };
+      }
+    }
+
+    const allState = loadAllState();
+    if (!Array.isArray(allState.answers[SEC.id]) || allState.answers[SEC.id].length !== SEC.questions.length) {
+      allState.answers[SEC.id] = new Array(SEC.questions.length).fill(null);
+    }
+    let filter = "all";
+    let toastTimer = null;
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(allState)); } catch (e) {}
+    }
+
+    /* Web Audio SFX Engine (offline, no external files) */
+    const SOUND_KEY = "ta5_sfx_muted_v1";
+    let audioCtx = null;
+    let soundMuted = (() => {
+      try { return localStorage.getItem(SOUND_KEY) === "1"; } catch (e) { return false; }
+    })();
+
+    function getAudioCtx() {
+      if (soundMuted) return null;
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
+      return audioCtx;
+    }
+
+    function playTone(freq, dur, type = "sine", vol = 0.08, delay = 0, freqEnd = null) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+      if (freqEnd !== null) osc.frequency.exponentialRampToValueAtTime(Math.max(40, freqEnd), now + dur);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(vol, now + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + dur + 0.02);
+    }
+
+    function playSfx(kind) {
+      if (soundMuted) return;
+      if (kind === "pick") {
+        playTone(540, 0.06, "sine", 0.06, 0, 720);
+      } else if (kind === "tap") {
+        playTone(460, 0.045, "triangle", 0.045, 0, 520);
+      } else if (kind === "correct") {
+        playTone(523.25, 0.12, "sine", 0.075, 0);
+        playTone(659.25, 0.14, "sine", 0.08, 0.07);
+        playTone(783.99, 0.22, "sine", 0.085, 0.14);
+      } else if (kind === "wrong") {
+        playTone(260, 0.14, "triangle", 0.08, 0, 185);
+      } else if (kind === "win") {
+        playTone(523.25, 0.13, "triangle", 0.08, 0);
+        playTone(659.25, 0.13, "triangle", 0.08, 0.09);
+        playTone(783.99, 0.14, "triangle", 0.085, 0.18);
+        playTone(1046.5, 0.34, "sine", 0.09, 0.28);
+      } else if (kind === "done") {
+        playTone(440, 0.12, "sine", 0.06, 0);
+        playTone(392, 0.2, "sine", 0.06, 0.1);
+      }
+    }
+
+    function updateSoundBtn() {
+      const btn = document.getElementById("btnSoundToggle");
+      if (!btn) return;
+      btn.textContent = soundMuted ? "🔇" : "🔊";
+      btn.setAttribute("aria-label", soundMuted ? "Bật âm thanh" : "Tắt âm thanh");
+    }
+
+    document.getElementById("btnSoundToggle").addEventListener("click", () => {
+      soundMuted = !soundMuted;
+      try { localStorage.setItem(SOUND_KEY, soundMuted ? "1" : "0"); } catch (e) {}
+      updateSoundBtn();
+      if (!soundMuted) playSfx("pick");
+    });
+    updateSoundBtn();
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    function render() {
+      const ans = allState.answers[SEC.id];
+      const isSub = Boolean(allState.submitted[SEC.id]);
+      const isRetry = Boolean(allState.retryMode[SEC.id]);
+      const pool = Array.isArray(allState.retryPool[SEC.id]) ? allState.retryPool[SEC.id] : [];
+      const collapsed = Boolean(allState.theoryCollapsed[SEC.id]);
+
+      document.getElementById("theoryWrap").classList.toggle("collapsed", collapsed);
+      document.getElementById("btnToggleTheory").textContent = collapsed ? "Hiện lí thuyết" : "Ẩn lí thuyết";
+
+      let answered = 0, correct = 0, wrong = 0, blank = 0;
+      SEC.questions.forEach((q, i) => {
+        if (ans[i] !== null && ans[i] !== undefined) answered++;
+        if (isSub) {
+          if (ans[i] === q.ans) correct++;
+          else if (ans[i] === null || ans[i] === undefined) blank++;
+          else wrong++;
+        }
+      });
+
+      document.getElementById("statDone").textContent = `Đã chọn: ${answered}/${SEC.questions.length}`;
+      document.getElementById("statRight").textContent = `Đúng: ${isSub ? correct : 0}`;
+      document.getElementById("statWrong").textContent = `Sai: ${isSub ? wrong + blank : 0}`;
+
+      const nbCount = SEC.questions.filter(q => q.type === "nb").length;
+      const sxCount = SEC.questions.filter(q => q.type === "sx").length;
+
+      let html = "";
+      if (!isRetry) {
+        html += `
+          <div class="part-tabs">
+            <button type="button" class="part-tab ${filter === "all" ? "active" : ""}" data-filter="all">Tất cả (${SEC.questions.length})</button>
+            <button type="button" class="part-tab ${filter === "nb" ? "active" : ""}" data-filter="nb">Nhận biết (${nbCount})</button>
+            <button type="button" class="part-tab tab-sx ${filter === "sx" ? "active" : ""}" data-filter="sx">Sắp xếp (${sxCount})</button>
+          </div>`;
+      } else {
+        html += `
+          <div class="retry-banner">
+            <span>Đang làm lại <strong>${pool.length}</strong> câu sai / bỏ trống (giữ nguyên các câu đã đúng).</span>
+            <button class="btn btn-sm" type="button" id="btnExitRetry">Hiện lại cả ${SEC.questions.length} câu</button>
+          </div>`;
+      }
+
+      html += `<div class="questions-list">`;
+      let shownNb = false, shownSx = false;
+      SEC.questions.forEach((q, qi) => {
+        if (isRetry && !pool.includes(qi)) return;
+        if (!isRetry && filter !== "all" && q.type !== filter) return;
+        if (!isRetry && q.type === "nb" && !shownNb) {
+          shownNb = true;
+          html += `<div class="part-divider nb">Phần A · ${nbCount} câu nhận biết ngữ pháp</div>`;
+        }
+        if (!isRetry && q.type === "sx" && !shownSx) {
+          shownSx = true;
+          html += `<div class="part-divider sx">Phần B · ${sxCount} câu sắp xếp từ thành câu đúng</div>`;
+        }
+
+        const picked = ans[qi];
+        let cardCls = "";
+        if (isSub) {
+          cardCls = picked === q.ans ? "correct" : ((picked === null || picked === undefined) ? "blank" : "wrong");
+        }
+        const optsHTML = q.opts.map((opt, oi) => {
+          let cls = "";
+          if (isSub) {
+            if (oi === q.ans) cls = "is-correct";
+            else if (picked === oi) cls = "is-wrong";
+          } else if (picked === oi) {
+            cls = "selected";
+          }
+          return `
+            <button type="button" class="opt-btn ${cls}" ${isSub ? "disabled" : ""} data-q="${qi}" data-opt="${oi}">
+              <span class="opt-letter">${LETTERS[oi]}</span>
+              <span>${opt}</span>
+            </button>`;
+        }).join("");
+
+        let expHTML = "";
+        if (isSub) {
+          const lbl = picked === q.ans
+            ? `<strong style="color:var(--success)">✓ Chính xác!</strong> `
+            : ((picked === null || picked === undefined)
+              ? `<strong style="color:var(--warn)">! Chưa trả lời (Đáp án: ${LETTERS[q.ans]}).</strong> `
+              : `<strong style="color:var(--danger)">✗ Chưa đúng (Đáp án: ${LETTERS[q.ans]}).</strong> `);
+          expHTML = `<div class="q-exp">${lbl}${q.exp}</div>`;
+        }
+
+        html += `
+          <div class="q-card ${cardCls}">
+            <div class="q-header">
+              <p class="q-text"><span class="q-num">Câu ${qi + 1}.</span>${q.q}</p>
+              <span class="q-tag ${q.type === "sx" ? "sx" : "nb"}">${q.type === "sx" ? "Sắp xếp" : "Nhận biết"}</span>
+            </div>
+            <div class="opts-grid">${optsHTML}</div>
+            ${expHTML}
+          </div>`;
+      });
+      html += `</div>`;
+
+      const hasWrong = isSub && (wrong + blank) > 0;
+      html += `
+        <div class="card-footer">
+          <div class="footer-info">${isSub ? `Kết quả: <strong>${correct}</strong> đúng · <strong>${wrong}</strong> sai · <strong>${blank}</strong> bỏ trống` : `Đã chọn <strong>${answered}/${SEC.questions.length}</strong> câu`}</div>
+          <div class="footer-actions">
+            ${hasWrong ? `<button class="btn btn-warn" type="button" id="btnRetry">Làm lại ${wrong + blank} câu sai</button>` : ""}
+            <button class="btn" type="button" id="btnReset">Làm lại cả Unit</button>
+            <button class="btn btn-primary" type="button" id="btnSubmit">${isSub ? "Đã nộp bài" : "Nộp bài Unit " + SEC.id}</button>
+          </div>
+        </div>`;
+
+      document.getElementById("quizBody").innerHTML = html;
+    }
+
+    document.getElementById("quizBody").addEventListener("click", e => {
+      const fBtn = e.target.closest("[data-filter]");
+      if (fBtn) { playSfx("tap"); filter = fBtn.dataset.filter; render(); return; }
+
+      const optBtn = e.target.closest(".opt-btn[data-q]");
+      if (optBtn && !allState.submitted[SEC.id]) {
+        const qi = Number(optBtn.dataset.q);
+        const oi = Number(optBtn.dataset.opt);
+        allState.answers[SEC.id][qi] = oi;
+        saveState();
+        playSfx("pick");
+        render();
+        return;
+      }
+
+      if (e.target.closest("#btnSubmit")) {
+        if (allState.submitted[SEC.id]) return;
+        allState.submitted[SEC.id] = true;
+        allState.retryMode[SEC.id] = false;
+        saveState();
+        render();
+        const ans = allState.answers[SEC.id];
+        const ok = SEC.questions.filter((q, i) => ans[i] === q.ans).length;
+        playSfx(ok / SEC.questions.length >= 0.8 ? "win" : "done");
+        showToast(`Đã nộp bài: đúng ${ok}/${SEC.questions.length} câu`);
+        return;
+      }
+
+      if (e.target.closest("#btnRetry")) {
+        const ans = allState.answers[SEC.id];
+        const wrongIdx = [];
+        SEC.questions.forEach((q, i) => { if (ans[i] !== q.ans) wrongIdx.push(i); });
+        wrongIdx.forEach(i => { allState.answers[SEC.id][i] = null; });
+        allState.retryPool[SEC.id] = wrongIdx;
+        allState.retryMode[SEC.id] = true;
+        allState.submitted[SEC.id] = false;
+        saveState();
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        showToast(`Đã tách ${wrongIdx.length} câu sai để làm lại.`);
+        return;
+      }
+
+      if (e.target.closest("#btnExitRetry")) {
+        allState.retryMode[SEC.id] = false;
+        saveState();
+        render();
+        return;
+      }
+
+      if (e.target.closest("#btnReset")) {
+        allState.answers[SEC.id] = new Array(SEC.questions.length).fill(null);
+        allState.submitted[SEC.id] = false;
+        allState.retryMode[SEC.id] = false;
+        allState.retryPool[SEC.id] = [];
+        saveState();
+        render();
+        showToast(`Đã làm mới Unit ${SEC.id}.`);
+      }
+    });
+
+    document.getElementById("btnToggleTheory").addEventListener("click", () => {
+      allState.theoryCollapsed[SEC.id] = !allState.theoryCollapsed[SEC.id];
+      saveState();
+      playSfx("tap");
+      render();
+    });
+
+    const drawer = document.getElementById("theoryDrawerBackdrop");
+    function openDrawer() {
+      playSfx("tap");
+      document.getElementById("drawerBody").innerHTML = SEC.theoryHTML;
+      drawer.classList.add("open");
+    }
+    function closeDrawer() { drawer.classList.remove("open"); }
+    document.getElementById("theoryFab").addEventListener("click", openDrawer);
+    document.getElementById("btnCloseDrawer").addEventListener("click", closeDrawer);
+    document.getElementById("btnCloseDrawer2").addEventListener("click", closeDrawer);
+    drawer.addEventListener("click", e => { if (e.target === drawer) closeDrawer(); });
+
+    render();
+  </script>
+</body>
+</html>
