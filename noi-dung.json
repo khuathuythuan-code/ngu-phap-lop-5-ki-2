@@ -1,0 +1,3372 @@
+{
+ "tieu_de": "Ngữ pháp lớp 5 Unit 11 đến 20",
+ "h1": "Ngữ pháp lớp 5 kỳ 2",
+ "mo_ta": "Trang luyện ngữ pháp tiếng Anh lớp 5 Global Success học kỳ 2, Unit 11 đến Unit 20, trắc nghiệm 4 đáp án trên điện thoại. Mỗi unit đi từng bước: hiểu nghĩa, chọn câu đúng và tìm lỗi sai, rồi dùng trong hội thoại. Có lí thuyết, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai. English grammar quiz grade 5.",
+ "khoa": "nguphap5-11-20-v2",
+ "don_vi": "câu",
+ "goi_unit": "Unit",
+ "tieng": "en-US",
+ "nguon": "Lí thuyết lấy từ trang <a href=\"https://khuathuythuan-code.github.io/ngu-phap-lop-5-ki-2/\">Ngữ pháp lớp 5 kỳ 2</a>, bám theo sách Tiếng Anh 5 Global Success. Câu hỏi soạn riêng cho trang này.",
+ "units": [
+  {
+   "n": 11,
+   "ten": "Thời gian bên gia đình",
+   "phu": "Family time",
+   "tranh": "gia-dinh",
+   "mau": "xanh-duong",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Câu hỏi Yes/No ở thì Quá khứ đơn</div><div class=\"formula\">Did + S + V nguyên thể? → Yes, S did. / No, S didn’t.</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>Did you take a boat trip around the bay? — Yes, I did.</strong></p></div><div class=\"theory-subtitle\">2. Câu hỏi sử dụng từ để hỏi (What)</div><div class=\"formula\">What did + S + do + in ...? → S + V quá khứ.</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>What did your family do in Bangkok? — We bought souvenirs and had delicious food.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Cả hai cấu trúc trên đều dùng được cho <strong>mọi chủ ngữ</strong>, vì ở thì Quá khứ đơn chỉ có 1 trợ động từ duy nhất là <strong>did</strong>.</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "Did you go to the beach last weekend?",
+       "dung": "Cuối tuần trước bạn có đi biển không?",
+       "sai": [
+        "Cuối tuần này bạn sẽ đi biển chứ?",
+        "Cuối tuần nào bạn cũng đi biển à?",
+        "Cuối tuần trước bạn đi biển với ai?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "What did your family do in Ha Long Bay?",
+       "dung": "Gia đình bạn đã làm gì ở vịnh Hạ Long?",
+       "sai": [
+        "Gia đình bạn sẽ làm gì ở vịnh Hạ Long?",
+        "Gia đình bạn đã đến vịnh Hạ Long khi nào?",
+        "Gia đình bạn có thích vịnh Hạ Long không?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "We bought souvenirs in Bangkok.",
+       "dung": "Chúng tôi đã mua quà lưu niệm ở Băng Cốc.",
+       "sai": [
+        "Chúng tôi đã ăn hải sản ở Băng Cốc.",
+        "Chúng tôi sẽ mua quà lưu niệm ở Băng Cốc.",
+        "Họ đã bán quà lưu niệm ở Băng Cốc."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "She didn’t swim in the sea.",
+       "dung": "Cô ấy đã không bơi ở biển.",
+       "sai": [
+        "Cô ấy không biết bơi.",
+        "Cô ấy đã bơi ở biển.",
+        "Cô ấy sẽ không bơi ở biển."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "They took a boat trip around the bay.",
+       "dung": "Họ đã đi thuyền quanh vịnh.",
+       "sai": [
+        "Họ đã đi bộ quanh vịnh.",
+        "Họ sẽ đi thuyền quanh vịnh.",
+        "Họ đã chụp ảnh quanh vịnh."
+       ]
+      },
+      {
+       "k": "khi",
+       "q": "Did you swim in the sea?",
+       "dung": "Đã xảy ra rồi",
+       "sai": [
+        "Đang xảy ra",
+        "Sắp xảy ra",
+        "Lặp lại mỗi ngày"
+       ],
+       "giai": "Did ở đầu câu cho biết đang hỏi về việc đã qua.",
+       "nghia": "Bạn có bơi ở biển không?",
+       "en": "Did you swim in the sea?"
+      },
+      {
+       "k": "khi",
+       "q": "We buy souvenirs every summer.",
+       "dung": "Lặp lại mỗi năm",
+       "sai": [
+        "Đã xảy ra một lần",
+        "Đang xảy ra",
+        "Sẽ xảy ra một lần"
+       ],
+       "giai": "every summer là mùa hè nào cũng vậy, nên dùng buy, không dùng bought.",
+       "nghia": "Mùa hè nào chúng tôi cũng mua quà lưu niệm.",
+       "en": "We buy souvenirs every summer."
+      },
+      {
+       "k": "dau",
+       "q": "My family collected seashells yesterday.",
+       "dung": "yesterday",
+       "sai": [
+        "My family",
+        "collected",
+        "seashells"
+       ],
+       "giai": "yesterday (hôm qua) cho biết việc đã xảy ra.",
+       "nghia": "Hôm qua gia đình tôi đã nhặt vỏ sò.",
+       "en": "My family collected seashells yesterday."
+      },
+      {
+       "k": "hieu",
+       "q": "What did your family do in Bangkok?",
+       "dung": "Hỏi gia đình bạn đã làm gì",
+       "sai": [
+        "Hỏi gia đình bạn đã đi đâu",
+        "Hỏi gia đình bạn đi khi nào",
+        "Hỏi gia đình bạn đi với ai"
+       ],
+       "giai": "What ... do hỏi về hoạt động: làm gì.",
+       "nghia": "Gia đình bạn đã làm gì ở Băng Cốc?",
+       "en": "What did your family do in Bangkok?"
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Bạn có chụp ảnh trên bãi biển không?",
+       "dung": "Did you take photos on the beach?",
+       "sai": [
+        "Did you took photos on the beach?",
+        "Do you took photos on the beach?",
+        "Did you taking photos on the beach?"
+       ],
+       "giai": "Did đã chỉ quá khứ rồi, động từ sau đó giữ nguyên: take.",
+       "nghia": "Bạn có chụp ảnh trên bãi biển không?",
+       "en": "Did you take photos on the beach?"
+      },
+      {
+       "k": "dung",
+       "q": "Họ đã mua quà lưu niệm.",
+       "dung": "They bought souvenirs.",
+       "sai": [
+        "They buyed souvenirs.",
+        "They did bought souvenirs.",
+        "They buying souvenirs."
+       ],
+       "giai": "buy là động từ bất quy tắc, quá khứ là bought.",
+       "nghia": "Họ đã mua quà lưu niệm.",
+       "en": "They bought souvenirs."
+      },
+      {
+       "k": "dung",
+       "q": "Bố mẹ bạn đã làm gì ở Nha Trang?",
+       "dung": "What did your parents do in Nha Trang?",
+       "sai": [
+        "What did your parents did in Nha Trang?",
+        "What your parents did do in Nha Trang?",
+        "What do your parents did in Nha Trang?"
+       ],
+       "giai": "Thứ tự: What + did + người + do.",
+       "nghia": "Bố mẹ bạn đã làm gì ở Nha Trang?",
+       "en": "What did your parents do in Nha Trang?"
+      },
+      {
+       "k": "dung",
+       "q": "Cô ấy đã không ăn hải sản.",
+       "dung": "She didn’t eat seafood.",
+       "sai": [
+        "She didn’t ate seafood.",
+        "She not ate seafood.",
+        "She doesn’t ate seafood."
+       ],
+       "giai": "Phủ định quá khứ: didn’t + động từ nguyên mẫu.",
+       "nghia": "Cô ấy đã không ăn hải sản.",
+       "en": "She didn’t eat seafood."
+      },
+      {
+       "k": "loi",
+       "q": "Did they went to Ha Long Bay?",
+       "dung": "went",
+       "sai": [
+        "they",
+        "to",
+        "Bay"
+       ],
+       "giai": "Sau Did dùng động từ nguyên mẫu: went sửa thành go.",
+       "nghia": "Họ có đi vịnh Hạ Long không?",
+       "en": "Did they go to Ha Long Bay?"
+      },
+      {
+       "k": "loi",
+       "q": "We eat delicious food yesterday.",
+       "dung": "eat",
+       "sai": [
+        "We",
+        "delicious",
+        "food"
+       ],
+       "giai": "yesterday là hôm qua nên eat sửa thành ate.",
+       "nghia": "Hôm qua chúng tôi đã ăn đồ ăn ngon.",
+       "en": "We ate delicious food yesterday."
+      },
+      {
+       "k": "loi",
+       "q": "What did he does in Da Nang?",
+       "dung": "does",
+       "sai": [
+        "What",
+        "he",
+        "in"
+       ],
+       "giai": "Sau did + người, dùng do cho mọi người: does sửa thành do.",
+       "nghia": "Anh ấy đã làm gì ở Đà Nẵng?",
+       "en": "What did he do in Da Nang?"
+      },
+      {
+       "k": "loi",
+       "q": "She didn’t took many photos.",
+       "dung": "took",
+       "sai": [
+        "She",
+        "many",
+        "photos"
+       ],
+       "giai": "Sau didn’t dùng động từ nguyên mẫu: took sửa thành take.",
+       "nghia": "Cô ấy đã không chụp nhiều ảnh.",
+       "en": "She didn’t take many photos."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "Did you take a boat trip?",
+       "dung": "Yes, I did. It was fun.",
+       "sai": [
+        "Yes, I do. It is fun.",
+        "I’m taking a photo.",
+        "No, I don’t."
+       ],
+       "giai": "Hỏi bằng Did thì trả lời bằng did hoặc didn’t.",
+       "nghia": "Bạn có đi thuyền không? — Có. Vui lắm.",
+       "en": "Did you take a boat trip? — Yes, I did. It was fun."
+      },
+      {
+       "k": "dap",
+       "q": "What did you do in Nha Trang?",
+       "dung": "I swam in the sea.",
+       "sai": [
+        "Yes, I did.",
+        "I swim every day.",
+        "It’s in Viet Nam."
+       ],
+       "giai": "Hỏi đã làm gì thì kể việc đã làm, không trả lời Yes hay No.",
+       "nghia": "Bạn đã làm gì ở Nha Trang? — Tôi đã bơi ở biển.",
+       "en": "What did you do in Nha Trang? — I swam in the sea."
+      },
+      {
+       "k": "dap",
+       "q": "Did your mother buy souvenirs?",
+       "dung": "No, she didn’t.",
+       "sai": [
+        "No, she doesn’t.",
+        "No, she wasn’t.",
+        "No, I didn’t."
+       ],
+       "giai": "Hỏi về your mother nên trả lời she, và giữ did.",
+       "nghia": "Mẹ bạn có mua quà lưu niệm không? — Không.",
+       "en": "Did your mother buy souvenirs? — No, she didn’t."
+      },
+      {
+       "k": "dap",
+       "q": "What did they do on the beach?",
+       "dung": "They collected seashells.",
+       "sai": [
+        "They are on the beach.",
+        "They will collect seashells.",
+        "They like the beach."
+       ],
+       "giai": "did hỏi việc đã qua nên câu trả lời dùng quá khứ: collected.",
+       "nghia": "Họ đã làm gì trên bãi biển? — Họ đã nhặt vỏ sò.",
+       "en": "What did they do on the beach? — They collected seashells."
+      },
+      {
+       "k": "dap",
+       "q": "Did Nam and Mai eat seafood?",
+       "dung": "Yes, they did.",
+       "sai": [
+        "Yes, he did.",
+        "Yes, they do.",
+        "Yes, they are."
+       ],
+       "giai": "Nam and Mai là hai người nên dùng they.",
+       "nghia": "Nam và Mai có ăn hải sản không? — Có.",
+       "en": "Did Nam and Mai eat seafood? — Yes, they did."
+      },
+      {
+       "k": "noi",
+       "q": "Bạn vừa đi Huế về. Em muốn biết bạn đã làm gì ở đó.",
+       "dung": "What did you do in Hue?",
+       "sai": [
+        "What do you do in Hue?",
+        "When did you go to Hue?",
+        "What will you do in Hue?"
+       ],
+       "giai": "Chuyến đi đã xong nên hỏi bằng did.",
+       "nghia": "Bạn đã làm gì ở Huế?",
+       "en": "What did you do in Hue?"
+      },
+      {
+       "k": "noi",
+       "q": "Em kể với bạn: hôm qua cả nhà em đi thuyền.",
+       "dung": "My family took a boat trip yesterday.",
+       "sai": [
+        "My family takes a boat trip every day.",
+        "My family will take a boat trip.",
+        "My family bought a boat yesterday."
+       ],
+       "giai": "Kể việc hôm qua thì dùng took, quá khứ của take.",
+       "nghia": "Hôm qua gia đình tôi đã đi thuyền.",
+       "en": "My family took a boat trip yesterday."
+      },
+      {
+       "k": "noi",
+       "q": "Bạn hỏi: “Did you swim in the sea?” Em đã không bơi.",
+       "dung": "No, I didn’t.",
+       "sai": [
+        "No, I don’t.",
+        "No, I’m not.",
+        "Yes, I did."
+       ],
+       "giai": "Trả lời không cho câu hỏi Did: No, I didn’t.",
+       "nghia": "Không, tôi đã không bơi.",
+       "en": "No, I didn’t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "ten": "Tết của chúng em",
+   "phu": "Our Tet holiday",
+   "tranh": "tet",
+   "mau": "do",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">Thì Tương lai đơn (<em>will</em>)</div><div class=\"formula\">Khẳng định: S + will + V nguyên mẫu &nbsp;|&nbsp; Phủ định: S + will not (won’t) + V nguyên mẫu</div><div class=\"formula\">Yes/No: Will + S + V nguyên mẫu? → Yes, S will. / No, S won’t.</div><div class=\"formula\">Wh-: Wh + will + S + V nguyên mẫu?</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>I will visit my relatives at Tet. / I won’t buy roses at Tet.</strong></p><p><strong>Will you make Bánh chưng at Tet? — Yes, I will.</strong></p><p><strong>Where will you go at Tet? — I’ll go to pagodas.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Động từ <em>to be</em> ở thì Tương lai đơn giữ dạng nguyên mẫu là <strong>be</strong> (<em>She will be at her grandparents’ house at Tet.</em>).</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "Will you visit your grandparents at Tet?",
+       "dung": "Bạn sẽ thăm ông bà vào dịp Tết chứ?",
+       "sai": [
+        "Bạn đã thăm ông bà vào dịp Tết chưa?",
+        "Bạn sẽ thăm ông bà vào lúc nào?",
+        "Ông bà sẽ thăm bạn vào dịp Tết chứ?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "I won’t buy roses at Tet.",
+       "dung": "Tôi sẽ không mua hoa hồng vào dịp Tết.",
+       "sai": [
+        "Tôi sẽ mua hoa hồng vào dịp Tết.",
+        "Tôi đã không mua hoa hồng vào dịp Tết.",
+        "Tôi sẽ không mua hoa đào vào dịp Tết."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "Where will they go at Tet?",
+       "dung": "Họ sẽ đi đâu vào dịp Tết?",
+       "sai": [
+        "Họ sẽ làm gì vào dịp Tết?",
+        "Họ đã đi đâu vào dịp Tết?",
+        "Họ sẽ đi với ai vào dịp Tết?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "We will decorate the house.",
+       "dung": "Chúng tôi sẽ trang trí nhà cửa.",
+       "sai": [
+        "Chúng tôi đã trang trí nhà cửa.",
+        "Chúng tôi sẽ mua một ngôi nhà.",
+        "Chúng tôi sẽ không trang trí nhà cửa."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "She will be at the flower market.",
+       "dung": "Cô ấy sẽ ở chợ hoa.",
+       "sai": [
+        "Cô ấy đã ở chợ hoa.",
+        "Cô ấy sẽ bán hoa.",
+        "Cô ấy sẽ ở nhà ông bà."
+       ]
+      },
+      {
+       "k": "khi",
+       "q": "I will visit my relatives at Tet.",
+       "dung": "Sẽ xảy ra",
+       "sai": [
+        "Đã xảy ra",
+        "Đang xảy ra",
+        "Lặp lại mỗi ngày"
+       ],
+       "giai": "will báo hiệu việc trong tương lai.",
+       "nghia": "Tôi sẽ đi thăm họ hàng vào dịp Tết.",
+       "en": "I will visit my relatives at Tet."
+      },
+      {
+       "k": "khi",
+       "q": "We decorated the house last Tet.",
+       "dung": "Đã xảy ra rồi",
+       "sai": [
+        "Đang xảy ra",
+        "Sẽ xảy ra",
+        "Lặp lại mỗi ngày"
+       ],
+       "giai": "last Tet là Tết năm ngoái và decorated là quá khứ, không có will.",
+       "nghia": "Tết năm ngoái chúng tôi đã trang trí nhà cửa.",
+       "en": "We decorated the house last Tet."
+      },
+      {
+       "k": "hieu",
+       "q": "I won’t buy roses.",
+       "dung": "Nói mình sẽ không mua hoa hồng",
+       "sai": [
+        "Nói mình muốn mua hoa hồng",
+        "Nói mình đã mua hoa hồng",
+        "Hỏi người khác có mua hoa hồng không"
+       ],
+       "giai": "won’t là viết tắt của will not: sẽ không.",
+       "nghia": "Tôi sẽ không mua hoa hồng.",
+       "en": "I won’t buy roses."
+      },
+      {
+       "k": "hieu",
+       "q": "Where will you go at Tet?",
+       "dung": "Hỏi nơi bạn sẽ đến",
+       "sai": [
+        "Hỏi việc bạn sẽ làm",
+        "Hỏi người đi cùng bạn",
+        "Hỏi giờ bạn sẽ đi"
+       ],
+       "giai": "Where hỏi về nơi chốn.",
+       "nghia": "Bạn sẽ đi đâu vào dịp Tết?",
+       "en": "Where will you go at Tet?"
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Mẹ tôi sẽ mua hoa đào.",
+       "dung": "My mother will buy peach blossoms.",
+       "sai": [
+        "My mother will buys peach blossoms.",
+        "My mother wills buy peach blossoms.",
+        "My mother will buying peach blossoms."
+       ],
+       "giai": "will không đổi theo người, sau will là động từ nguyên mẫu.",
+       "nghia": "Mẹ tôi sẽ mua hoa đào.",
+       "en": "My mother will buy peach blossoms."
+      },
+      {
+       "k": "dung",
+       "q": "Bạn sẽ làm bánh chưng chứ?",
+       "dung": "Will you make Banh chung?",
+       "sai": [
+        "Do you will make Banh chung?",
+        "Will you making Banh chung?",
+        "Will make you Banh chung?"
+       ],
+       "giai": "Đưa Will lên đầu câu để hỏi, không thêm Do.",
+       "nghia": "Bạn sẽ làm bánh chưng chứ?",
+       "en": "Will you make Banh chung?"
+      },
+      {
+       "k": "dung",
+       "q": "Cô ấy sẽ ở nhà ông bà.",
+       "dung": "She will be at her grandparents’ house.",
+       "sai": [
+        "She will is at her grandparents’ house.",
+        "She will at her grandparents’ house.",
+        "She be will at her grandparents’ house."
+       ],
+       "giai": "Sau will, động từ to be là be, không bỏ đi được.",
+       "nghia": "Cô ấy sẽ ở nhà ông bà.",
+       "en": "She will be at her grandparents’ house."
+      },
+      {
+       "k": "dung",
+       "q": "Họ sẽ không xem pháo hoa.",
+       "dung": "They won’t watch fireworks.",
+       "sai": [
+        "They don’t will watch fireworks.",
+        "They willn’t watch fireworks.",
+        "They won’t watching fireworks."
+       ],
+       "giai": "Phủ định của will là won’t + động từ nguyên mẫu.",
+       "nghia": "Họ sẽ không xem pháo hoa.",
+       "en": "They won’t watch fireworks."
+      },
+      {
+       "k": "loi",
+       "q": "He will goes to the flower market.",
+       "dung": "goes",
+       "sai": [
+        "He",
+        "the",
+        "market"
+       ],
+       "giai": "Sau will luôn là động từ nguyên mẫu: goes sửa thành go.",
+       "nghia": "Anh ấy sẽ đi chợ hoa.",
+       "en": "He will go to the flower market."
+      },
+      {
+       "k": "loi",
+       "q": "Will you visited your grandparents?",
+       "dung": "visited",
+       "sai": [
+        "you",
+        "your",
+        "grandparents"
+       ],
+       "giai": "Sau Will + người là động từ nguyên mẫu: visited sửa thành visit.",
+       "nghia": "Bạn sẽ đi thăm ông bà chứ?",
+       "en": "Will you visit your grandparents?"
+      },
+      {
+       "k": "loi",
+       "q": "What do you will do at Tet?",
+       "dung": "do (sau What)",
+       "sai": [
+        "you",
+        "will",
+        "do (sau will)"
+       ],
+       "giai": "Câu đã có will thì bỏ do ở đầu: What will you do?",
+       "nghia": "Bạn sẽ làm gì vào dịp Tết?",
+       "en": "What will you do at Tet?"
+      },
+      {
+       "k": "loi",
+       "q": "She won’t to buy roses.",
+       "dung": "to",
+       "sai": [
+        "She",
+        "buy",
+        "roses"
+       ],
+       "giai": "Sau won’t là động từ luôn, không có to.",
+       "nghia": "Cô ấy sẽ không mua hoa hồng.",
+       "en": "She won’t buy roses."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "Will you make spring rolls?",
+       "dung": "Yes, I will.",
+       "sai": [
+        "Yes, I do.",
+        "Yes, I am.",
+        "Yes, I make."
+       ],
+       "giai": "Hỏi bằng Will thì trả lời bằng will hoặc won’t.",
+       "nghia": "Bạn sẽ làm nem rán chứ? — Có.",
+       "en": "Will you make spring rolls? — Yes, I will."
+      },
+      {
+       "k": "dap",
+       "q": "Where will you go at Tet?",
+       "dung": "I’ll go to the flower market.",
+       "sai": [
+        "I’ll make spring rolls.",
+        "Yes, I will.",
+        "I’ll go with my mother."
+       ],
+       "giai": "Where hỏi nơi chốn nên câu trả lời phải có một nơi.",
+       "nghia": "Bạn sẽ đi đâu vào dịp Tết? — Tôi sẽ đi chợ hoa.",
+       "en": "Where will you go at Tet? — I’ll go to the flower market."
+      },
+      {
+       "k": "dap",
+       "q": "What will your father do at Tet?",
+       "dung": "He’ll decorate the house.",
+       "sai": [
+        "He decorated the house.",
+        "He’s at the pagoda.",
+        "Yes, he will."
+       ],
+       "giai": "will hỏi việc sắp làm nên trả lời bằng He’ll + động từ.",
+       "nghia": "Bố bạn sẽ làm gì vào dịp Tết? — Bố sẽ trang trí nhà cửa.",
+       "en": "What will your father do at Tet? — He’ll decorate the house."
+      },
+      {
+       "k": "dap",
+       "q": "Will they watch the fireworks?",
+       "dung": "No, they won’t.",
+       "sai": [
+        "No, they don’t.",
+        "No, they aren’t.",
+        "No, they didn’t."
+       ],
+       "giai": "Trả lời không cho câu hỏi Will: won’t.",
+       "nghia": "Họ sẽ xem pháo hoa chứ? — Không.",
+       "en": "Will they watch the fireworks? — No, they won’t."
+      },
+      {
+       "k": "dap",
+       "q": "What will you buy for Tet?",
+       "dung": "I’ll buy peach blossoms.",
+       "sai": [
+        "I’ll buy them at the market.",
+        "I bought peach blossoms.",
+        "I’ll go to the pagoda."
+       ],
+       "giai": "Hỏi mua gì thì trả lời tên món đồ, dùng I’ll buy.",
+       "nghia": "Bạn sẽ mua gì cho ngày Tết? — Tôi sẽ mua hoa đào.",
+       "en": "What will you buy for Tet? — I’ll buy peach blossoms."
+      },
+      {
+       "k": "noi",
+       "q": "Sắp đến Tết. Em muốn biết bạn định làm gì.",
+       "dung": "What will you do at Tet?",
+       "sai": [
+        "What did you do at Tet?",
+        "Where will you go at Tet?",
+        "What are you doing now?"
+       ],
+       "giai": "Việc sắp tới và hỏi làm gì: What will you do?",
+       "nghia": "Bạn sẽ làm gì vào dịp Tết?",
+       "en": "What will you do at Tet?"
+      },
+      {
+       "k": "noi",
+       "q": "Em hứa với mẹ là em sẽ trang trí nhà.",
+       "dung": "I’ll decorate the house, Mum.",
+       "sai": [
+        "I decorated the house, Mum.",
+        "I won’t decorate the house, Mum.",
+        "Will you decorate the house, Mum?"
+       ],
+       "giai": "Hứa việc sắp làm thì dùng I’ll (I will).",
+       "nghia": "Mẹ ơi, con sẽ trang trí nhà.",
+       "en": "I’ll decorate the house, Mum."
+      },
+      {
+       "k": "noi",
+       "q": "Bạn rủ mua hoa hồng. Em nói em sẽ không mua.",
+       "dung": "I won’t buy roses.",
+       "sai": [
+        "I didn’t buy roses.",
+        "I’ll buy roses.",
+        "Don’t buy roses."
+       ],
+       "giai": "Nói mình sẽ không làm gì: I won’t + động từ.",
+       "nghia": "Tôi sẽ không mua hoa hồng.",
+       "en": "I won’t buy roses."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "ten": "Những ngày đặc biệt",
+   "phu": "Our special days",
+   "tranh": "trung-thu",
+   "mau": "tim",
+   "lt": "<div class=\"theory-block\"><div class=\"formula\">Wh + will + S + V nguyên mẫu? → S + will + V nguyên mẫu.</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>What will you do at Mid-Autumn Festival? — We’ll join in the lantern parade.</strong></p><p><strong>What drink will you have at the party? — I’ll have some apple juice.</strong></p><p><strong>What food will she have at the party? — She’ll have some fries.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Áp dụng cho mọi chủ ngữ.<br/>• Dùng <strong>on</strong> với các dịp có chữ <em>Day</em> (<strong>on Children’s Day, on Teachers’ Day</strong>).<br/>• Dùng <strong>at</strong> với các dịp không có chữ <em>Day</em> (<strong>at Mid-Autumn Festival, at Tet</strong>).</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "What will you do on Children’s Day?",
+       "dung": "Bạn sẽ làm gì vào ngày Quốc tế Thiếu nhi?",
+       "sai": [
+        "Bạn đã làm gì vào ngày Quốc tế Thiếu nhi?",
+        "Bạn sẽ làm gì vào ngày Nhà giáo?",
+        "Bạn sẽ ăn gì vào ngày Quốc tế Thiếu nhi?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "We’ll join in the lantern parade.",
+       "dung": "Chúng tôi sẽ tham gia rước đèn.",
+       "sai": [
+        "Chúng tôi đã tham gia rước đèn.",
+        "Chúng tôi sẽ mua đèn lồng.",
+        "Chúng tôi sẽ xem bắn pháo hoa."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "What drink will she have at the party?",
+       "dung": "Cô ấy sẽ uống gì ở bữa tiệc?",
+       "sai": [
+        "Cô ấy sẽ ăn gì ở bữa tiệc?",
+        "Cô ấy đã uống gì ở bữa tiệc?",
+        "Cô ấy sẽ làm gì ở bữa tiệc?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "They’ll give flowers to their teachers.",
+       "dung": "Họ sẽ tặng hoa cho thầy cô của họ.",
+       "sai": [
+        "Họ đã tặng hoa cho thầy cô của họ.",
+        "Thầy cô sẽ tặng hoa cho họ.",
+        "Họ sẽ tặng sách cho thầy cô của họ."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "We’ll eat mooncakes at Mid-Autumn Festival.",
+       "dung": "Chúng tôi sẽ ăn bánh trung thu vào Tết Trung thu.",
+       "sai": [
+        "Chúng tôi sẽ ăn bánh chưng vào dịp Tết.",
+        "Chúng tôi đã ăn bánh trung thu vào Tết Trung thu.",
+        "Chúng tôi sẽ làm đèn lồng vào Tết Trung thu."
+       ]
+      },
+      {
+       "k": "hieu",
+       "q": "What drink will you have at the party?",
+       "dung": "Hỏi bạn sẽ uống gì",
+       "sai": [
+        "Hỏi bạn sẽ ăn gì",
+        "Hỏi bạn sẽ mời ai",
+        "Hỏi bạn sẽ đến lúc nào"
+       ],
+       "giai": "What drink là đồ uống nào.",
+       "nghia": "Bạn sẽ uống gì ở bữa tiệc?",
+       "en": "What drink will you have at the party?"
+      },
+      {
+       "k": "hieu",
+       "q": "What will they do on Sports Day?",
+       "dung": "Hỏi việc họ sẽ làm",
+       "sai": [
+        "Hỏi việc họ đã làm",
+        "Hỏi nơi họ sẽ đến",
+        "Hỏi món họ sẽ ăn"
+       ],
+       "giai": "What ... do hỏi hoạt động, will chỉ việc sắp tới.",
+       "nghia": "Họ sẽ làm gì vào ngày hội Thể thao?",
+       "en": "What will they do on Sports Day?"
+      },
+      {
+       "k": "dau",
+       "q": "We’ll eat mooncakes at Mid-Autumn Festival.",
+       "dung": "at Mid-Autumn Festival",
+       "sai": [
+        "We’ll",
+        "eat",
+        "mooncakes"
+       ],
+       "giai": "at Mid-Autumn Festival cho biết dịp nào.",
+       "nghia": "Chúng tôi sẽ ăn bánh trung thu vào Tết Trung thu.",
+       "en": "We’ll eat mooncakes at Mid-Autumn Festival."
+      },
+      {
+       "k": "hieu",
+       "q": "I’ll have some apple juice.",
+       "dung": "Nói mình sẽ uống nước táo",
+       "sai": [
+        "Nói mình đang bán nước táo",
+        "Nói mình đã uống nước táo",
+        "Nói mình không thích nước táo"
+       ],
+       "giai": "have với đồ ăn, đồ uống nghĩa là ăn hoặc uống.",
+       "nghia": "Tôi sẽ uống một ít nước táo.",
+       "en": "I’ll have some apple juice."
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Chúng tôi sẽ tổ chức tiệc vào ngày Quốc tế Thiếu nhi.",
+       "dung": "We’ll have a party on Children’s Day.",
+       "sai": [
+        "We’ll have a party at Children’s Day.",
+        "We’ll have a party in Children’s Day.",
+        "We’ll have a party to Children’s Day."
+       ],
+       "giai": "Dịp có chữ Day thì dùng on.",
+       "nghia": "Chúng tôi sẽ tổ chức tiệc vào ngày Quốc tế Thiếu nhi.",
+       "en": "We’ll have a party on Children’s Day."
+      },
+      {
+       "k": "dung",
+       "q": "Họ sẽ tham gia rước đèn.",
+       "dung": "They’ll join the lantern parade.",
+       "sai": [
+        "They’ll joins the lantern parade.",
+        "They’ll joining the lantern parade.",
+        "They’ll joined the lantern parade."
+       ],
+       "giai": "Sau They’ll (They will) là động từ nguyên mẫu: join.",
+       "nghia": "Họ sẽ tham gia rước đèn.",
+       "en": "They’ll join the lantern parade."
+      },
+      {
+       "k": "dung",
+       "q": "Cô ấy sẽ ăn món gì?",
+       "dung": "What food will she have?",
+       "sai": [
+        "What food she will have?",
+        "What will food she have?",
+        "What food will she has?"
+       ],
+       "giai": "Thứ tự: What food + will + người + have.",
+       "nghia": "Cô ấy sẽ ăn món gì?",
+       "en": "What food will she have?"
+      },
+      {
+       "k": "dung",
+       "q": "Bạn sẽ làm gì vào ngày Nhà giáo?",
+       "dung": "What will you do on Teachers’ Day?",
+       "sai": [
+        "What will you do at Teachers’ Day?",
+        "What you will do on Teachers’ Day?",
+        "What will you doing on Teachers’ Day?"
+       ],
+       "giai": "Teachers’ Day có chữ Day nên dùng on.",
+       "nghia": "Bạn sẽ làm gì vào ngày Nhà giáo?",
+       "en": "What will you do on Teachers’ Day?"
+      },
+      {
+       "k": "loi",
+       "q": "We’ll dance at Teachers’ Day.",
+       "dung": "at",
+       "sai": [
+        "We’ll",
+        "dance",
+        "Teachers’"
+       ],
+       "giai": "Có chữ Day nên at sửa thành on.",
+       "nghia": "Chúng tôi sẽ nhảy múa vào ngày Nhà giáo.",
+       "en": "We’ll dance on Teachers’ Day."
+      },
+      {
+       "k": "loi",
+       "q": "She’ll has some milk tea.",
+       "dung": "has",
+       "sai": [
+        "some",
+        "milk",
+        "tea"
+       ],
+       "giai": "She’ll là She will, sau đó dùng have: has sửa thành have.",
+       "nghia": "Cô ấy sẽ uống một ít trà sữa.",
+       "en": "She’ll have some milk tea."
+      },
+      {
+       "k": "loi",
+       "q": "What will you doing on Sports Day?",
+       "dung": "doing",
+       "sai": [
+        "What",
+        "on",
+        "Sports"
+       ],
+       "giai": "Sau will + người là động từ nguyên mẫu: doing sửa thành do.",
+       "nghia": "Bạn sẽ làm gì vào ngày hội Thể thao?",
+       "en": "What will you do on Sports Day?"
+      },
+      {
+       "k": "loi",
+       "q": "I’ll have a orange juice and some fries.",
+       "dung": "a",
+       "sai": [
+        "have",
+        "some",
+        "fries"
+       ],
+       "giai": "Nước cam không đếm được nên dùng some: a sửa thành some.",
+       "nghia": "Tôi sẽ uống một ít nước cam và ăn khoai tây chiên.",
+       "en": "I’ll have some orange juice and some fries."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "What drink will you have?",
+       "dung": "I’ll have some apple juice.",
+       "sai": [
+        "I’ll have some fries.",
+        "Yes, I will.",
+        "I had some apple juice."
+       ],
+       "giai": "Hỏi đồ uống và việc sắp tới: I’ll have + tên đồ uống.",
+       "nghia": "Bạn sẽ uống gì? — Tôi sẽ uống một ít nước táo.",
+       "en": "What drink will you have? — I’ll have some apple juice."
+      },
+      {
+       "k": "dap",
+       "q": "What food will she have?",
+       "dung": "She’ll have some pizza.",
+       "sai": [
+        "She’ll have some milk tea.",
+        "I’ll have some pizza.",
+        "She’ll play football."
+       ],
+       "giai": "Hỏi về she và hỏi món ăn, nên trả lời She’ll have + món ăn.",
+       "nghia": "Cô ấy sẽ ăn món gì? — Cô ấy sẽ ăn một ít pizza.",
+       "en": "What food will she have? — She’ll have some pizza."
+      },
+      {
+       "k": "dap",
+       "q": "What will you do on Sports Day?",
+       "dung": "I’ll play football.",
+       "sai": [
+        "I played football.",
+        "It’s on Friday.",
+        "I’ll have some juice."
+       ],
+       "giai": "Hỏi hoạt động sắp tới: I’ll + động từ.",
+       "nghia": "Bạn sẽ làm gì vào ngày hội Thể thao? — Tôi sẽ chơi bóng đá.",
+       "en": "What will you do on Sports Day? — I’ll play football."
+      },
+      {
+       "k": "dap",
+       "q": "When will you give flowers to your teachers?",
+       "dung": "On Teachers’ Day.",
+       "sai": [
+        "At school.",
+        "Beautiful roses.",
+        "With my friends."
+       ],
+       "giai": "When hỏi thời gian nên trả lời một ngày: On Teachers’ Day.",
+       "nghia": "Khi nào bạn sẽ tặng hoa cho thầy cô? — Vào ngày Nhà giáo.",
+       "en": "When will you give flowers to your teachers? — On Teachers’ Day."
+      },
+      {
+       "k": "dap",
+       "q": "Will you eat mooncakes at Mid-Autumn Festival?",
+       "dung": "Yes, I will. I love them.",
+       "sai": [
+        "Yes, I am. I love them.",
+        "Yes, I did. I love them.",
+        "Yes, I have. I love them."
+       ],
+       "giai": "Hỏi bằng Will thì trả lời bằng will.",
+       "nghia": "Bạn sẽ ăn bánh trung thu vào Tết Trung thu chứ? — Có. Tôi rất thích.",
+       "en": "Will you eat mooncakes at Mid-Autumn Festival? — Yes, I will. I love them."
+      },
+      {
+       "k": "noi",
+       "q": "Em mời bạn đến tiệc và muốn biết bạn sẽ uống gì.",
+       "dung": "What drink will you have?",
+       "sai": [
+        "What food will you have?",
+        "What drink did you have?",
+        "What will you do?"
+       ],
+       "giai": "Hỏi đồ uống: What drink. Việc sắp tới: will.",
+       "nghia": "Bạn sẽ uống gì?",
+       "en": "What drink will you have?"
+      },
+      {
+       "k": "noi",
+       "q": "Em kể kế hoạch: ngày Quốc tế Thiếu nhi lớp em có tiệc.",
+       "dung": "We’ll have a party on Children’s Day.",
+       "sai": [
+        "We had a party on Children’s Day.",
+        "We’ll have a test on Children’s Day.",
+        "We’ll have a party on Teachers’ Day."
+       ],
+       "giai": "Kế hoạch sắp tới dùng We’ll, dịp có chữ Day dùng on.",
+       "nghia": "Chúng tôi sẽ tổ chức tiệc vào ngày Quốc tế Thiếu nhi.",
+       "en": "We’ll have a party on Children’s Day."
+      },
+      {
+       "k": "noi",
+       "q": "Em muốn biết bạn sẽ làm gì vào Tết Trung thu.",
+       "dung": "What will you do at Mid-Autumn Festival?",
+       "sai": [
+        "What did you do at Mid-Autumn Festival?",
+        "What food do you like?",
+        "When is Mid-Autumn Festival?"
+       ],
+       "giai": "Hỏi việc sắp làm: What will you do?",
+       "nghia": "Bạn sẽ làm gì vào Tết Trung thu?",
+       "en": "What will you do at Mid-Autumn Festival?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "ten": "Sống khỏe mạnh",
+   "phu": "Staying healthy",
+   "tranh": "the-thao",
+   "mau": "xanh-la",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi cách giữ cơ thể khỏe mạnh</div><div class=\"formula\">How does he/she stay healthy? → He/She + V(s/es).</div><div class=\"formula\">How do + I/we/you/they + stay healthy? → S + V nguyên mẫu.</div><div class=\"theory-subtitle\">2. Hỏi tần suất</div><div class=\"formula\">How often does he/she + V nguyên mẫu? → He/She + V(s/es) + trạng từ tần suất.</div><div class=\"formula\">How often do + I/we/you/they + V nguyên mẫu? → S + V nguyên mẫu + trạng từ tần suất.</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>How does she stay healthy? — She does yoga.</strong></p><p><strong>How often do you do morning exercise? — I do it every day.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Ngôi thứ 3 số ít nhớ chia động từ thêm <strong>s/es</strong> (<em>She drinks it every day.</em>). Tránh lỗi gõ nhầm <em>It do it every day</em> — đúng phải là <strong>I do it every day.</strong></div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "How does he stay healthy?",
+       "dung": "Anh ấy giữ sức khỏe bằng cách nào?",
+       "sai": [
+        "Anh ấy có khỏe không?",
+        "Anh ấy tập thể dục bao lâu một lần?",
+        "Vì sao anh ấy khỏe mạnh?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "How often do you eat vegetables?",
+       "dung": "Bạn ăn rau bao lâu một lần?",
+       "sai": [
+        "Bạn có thích ăn rau không?",
+        "Bạn ăn bao nhiêu rau?",
+        "Bạn ăn rau ở đâu?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "She does yoga twice a week.",
+       "dung": "Cô ấy tập yoga hai lần một tuần.",
+       "sai": [
+        "Cô ấy tập yoga mỗi ngày.",
+        "Cô ấy tập yoga hai tuần một lần.",
+        "Cô ấy tập thể dục nhịp điệu hai lần một tuần."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "I play sports regularly.",
+       "dung": "Tôi chơi thể thao thường xuyên.",
+       "sai": [
+        "Tôi thỉnh thoảng chơi thể thao.",
+        "Tôi đã chơi thể thao hôm qua.",
+        "Tôi thích xem thể thao."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "My father drinks fresh juice every day.",
+       "dung": "Bố tôi uống nước ép tươi mỗi ngày.",
+       "sai": [
+        "Bố tôi uống sữa tươi mỗi ngày.",
+        "Bố tôi uống nước ép tươi mỗi tuần.",
+        "Bố tôi làm nước ép tươi mỗi ngày."
+       ]
+      },
+      {
+       "k": "hieu",
+       "q": "How does she stay healthy?",
+       "dung": "Hỏi cách cô ấy giữ sức khỏe",
+       "sai": [
+        "Hỏi cô ấy có khỏe không",
+        "Hỏi cô ấy bị bệnh gì",
+        "Hỏi cô ấy khỏe từ khi nào"
+       ],
+       "giai": "How hỏi cách làm, stay healthy là giữ sức khỏe.",
+       "nghia": "Cô ấy giữ sức khỏe bằng cách nào?",
+       "en": "How does she stay healthy?"
+      },
+      {
+       "k": "hieu",
+       "q": "How often do you play sports?",
+       "dung": "Hỏi bạn chơi bao lâu một lần",
+       "sai": [
+        "Hỏi bạn chơi môn gì",
+        "Hỏi bạn chơi ở đâu",
+        "Hỏi bạn chơi với ai"
+       ],
+       "giai": "How often hỏi mức độ thường xuyên.",
+       "nghia": "Bạn chơi thể thao bao lâu một lần?",
+       "en": "How often do you play sports?"
+      },
+      {
+       "k": "dau",
+       "q": "He eats fruit twice a week.",
+       "dung": "twice a week",
+       "sai": [
+        "He",
+        "eats",
+        "fruit"
+       ],
+       "giai": "twice a week là hai lần một tuần, cho biết tần suất.",
+       "nghia": "Anh ấy ăn trái cây hai lần một tuần.",
+       "en": "He eats fruit twice a week."
+      },
+      {
+       "k": "khi",
+       "q": "My mother does yoga every morning.",
+       "dung": "Lặp lại mỗi ngày",
+       "sai": [
+        "Đã xảy ra một lần",
+        "Sắp xảy ra",
+        "Mỗi tuần một lần"
+       ],
+       "giai": "every morning là sáng nào cũng vậy.",
+       "nghia": "Mẹ tôi tập yoga mỗi sáng.",
+       "en": "My mother does yoga every morning."
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Bạn giữ sức khỏe bằng cách nào?",
+       "dung": "How do you stay healthy?",
+       "sai": [
+        "How does you stay healthy?",
+        "How are you stay healthy?",
+        "How do you staying healthy?"
+       ],
+       "giai": "Với you dùng do, động từ stay giữ nguyên.",
+       "nghia": "Bạn giữ sức khỏe bằng cách nào?",
+       "en": "How do you stay healthy?"
+      },
+      {
+       "k": "dung",
+       "q": "Anh ấy uống nước ép tươi mỗi ngày.",
+       "dung": "He drinks fresh juice every day.",
+       "sai": [
+        "He drink fresh juice every day.",
+        "He is drink fresh juice every day.",
+        "He drinking fresh juice every day."
+       ],
+       "giai": "Với he, she, it, động từ thêm s: drinks.",
+       "nghia": "Anh ấy uống nước ép tươi mỗi ngày.",
+       "en": "He drinks fresh juice every day."
+      },
+      {
+       "k": "dung",
+       "q": "Cô ấy tập yoga bao lâu một lần?",
+       "dung": "How often does she do yoga?",
+       "sai": [
+        "How often do she do yoga?",
+        "How often does she does yoga?",
+        "How often she does do yoga?"
+       ],
+       "giai": "does đã chia rồi nên động từ sau giữ nguyên: do.",
+       "nghia": "Cô ấy tập yoga bao lâu một lần?",
+       "en": "How often does she do yoga?"
+      },
+      {
+       "k": "dung",
+       "q": "Chúng tôi tập thể dục buổi sáng.",
+       "dung": "We do morning exercise.",
+       "sai": [
+        "We does morning exercise.",
+        "We are do morning exercise.",
+        "We doing morning exercise."
+       ],
+       "giai": "Với we dùng do, không dùng does.",
+       "nghia": "Chúng tôi tập thể dục buổi sáng.",
+       "en": "We do morning exercise."
+      },
+      {
+       "k": "loi",
+       "q": "She play sports with her friends.",
+       "dung": "play",
+       "sai": [
+        "sports",
+        "with",
+        "friends"
+       ],
+       "giai": "Với she, động từ thêm s: play sửa thành plays.",
+       "nghia": "Cô ấy chơi thể thao với bạn bè.",
+       "en": "She plays sports with her friends."
+      },
+      {
+       "k": "loi",
+       "q": "How do he stay healthy?",
+       "dung": "do",
+       "sai": [
+        "How",
+        "stay",
+        "healthy"
+       ],
+       "giai": "Với he dùng does: do sửa thành does.",
+       "nghia": "Anh ấy giữ sức khỏe bằng cách nào?",
+       "en": "How does he stay healthy?"
+      },
+      {
+       "k": "loi",
+       "q": "How often does she drinks milk?",
+       "dung": "drinks",
+       "sai": [
+        "How",
+        "often",
+        "milk"
+       ],
+       "giai": "Đã có does thì động từ giữ nguyên: drinks sửa thành drink.",
+       "nghia": "Cô ấy uống sữa bao lâu một lần?",
+       "en": "How often does she drink milk?"
+      },
+      {
+       "k": "loi",
+       "q": "They eats vegetables every day.",
+       "dung": "eats",
+       "sai": [
+        "vegetables",
+        "every",
+        "day"
+       ],
+       "giai": "Với they, động từ không thêm s: eats sửa thành eat.",
+       "nghia": "Họ ăn rau mỗi ngày.",
+       "en": "They eat vegetables every day."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "How do you stay healthy?",
+       "dung": "I play sports and eat vegetables.",
+       "sai": [
+        "I’m fine, thank you.",
+        "Twice a week.",
+        "Yes, I am."
+       ],
+       "giai": "Hỏi cách giữ sức khỏe thì kể việc mình thường làm.",
+       "nghia": "Bạn giữ sức khỏe bằng cách nào? — Tôi chơi thể thao và ăn rau.",
+       "en": "How do you stay healthy? — I play sports and eat vegetables."
+      },
+      {
+       "k": "dap",
+       "q": "How often does he swim?",
+       "dung": "Three times a week.",
+       "sai": [
+        "In the swimming pool.",
+        "With his brother.",
+        "Yes, he does."
+       ],
+       "giai": "How often cần câu trả lời là số lần.",
+       "nghia": "Anh ấy bơi bao lâu một lần? — Ba lần một tuần.",
+       "en": "How often does he swim? — Three times a week."
+      },
+      {
+       "k": "dap",
+       "q": "How does your sister stay healthy?",
+       "dung": "She does yoga.",
+       "sai": [
+        "She do yoga.",
+        "I do yoga.",
+        "She’s ten years old."
+       ],
+       "giai": "Hỏi về chị gái nên trả lời She, động từ là does.",
+       "nghia": "Chị gái bạn giữ sức khỏe bằng cách nào? — Chị ấy tập yoga.",
+       "en": "How does your sister stay healthy? — She does yoga."
+      },
+      {
+       "k": "dap",
+       "q": "How often do they eat fruit?",
+       "dung": "They eat it every day.",
+       "sai": [
+        "They eats it every day.",
+        "They like apples.",
+        "They eat it at home."
+       ],
+       "giai": "Hỏi tần suất: every day. Với they dùng eat.",
+       "nghia": "Họ ăn trái cây bao lâu một lần? — Họ ăn mỗi ngày.",
+       "en": "How often do they eat fruit? — They eat it every day."
+      },
+      {
+       "k": "dap",
+       "q": "Does he do morning exercise?",
+       "dung": "Yes, he does.",
+       "sai": [
+        "Yes, he is.",
+        "Yes, he do.",
+        "Yes, I do."
+       ],
+       "giai": "Hỏi bằng Does he thì trả lời Yes, he does.",
+       "nghia": "Anh ấy có tập thể dục buổi sáng không? — Có.",
+       "en": "Does he do morning exercise? — Yes, he does."
+      },
+      {
+       "k": "noi",
+       "q": "Bạn em rất khỏe. Em muốn biết bí quyết của bạn.",
+       "dung": "How do you stay healthy?",
+       "sai": [
+        "How are you today?",
+        "How often are you ill?",
+        "How old are you?"
+       ],
+       "giai": "Hỏi bí quyết giữ sức khỏe: How do you stay healthy?",
+       "nghia": "Bạn giữ sức khỏe bằng cách nào?",
+       "en": "How do you stay healthy?"
+      },
+      {
+       "k": "noi",
+       "q": "Em muốn biết bạn tập thể dục mấy lần một tuần.",
+       "dung": "How often do you do exercise?",
+       "sai": [
+        "How do you do exercise?",
+        "Where do you do exercise?",
+        "Why do you do exercise?"
+       ],
+       "giai": "Hỏi số lần: How often.",
+       "nghia": "Bạn tập thể dục bao lâu một lần?",
+       "en": "How often do you do exercise?"
+      },
+      {
+       "k": "noi",
+       "q": "Em kể về bố: bố uống nước ép tươi mỗi ngày.",
+       "dung": "He drinks fresh juice every day.",
+       "sai": [
+        "He drink fresh juice every day.",
+        "He drank fresh juice yesterday.",
+        "He makes fresh juice every day."
+       ],
+       "giai": "Nói về bố dùng He, động từ thêm s: drinks.",
+       "nghia": "Bố uống nước ép tươi mỗi ngày.",
+       "en": "He drinks fresh juice every day."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "ten": "Sức khỏe của chúng ta",
+   "phu": "Our health",
+   "tranh": "y-te",
+   "mau": "ngoc",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi/đáp về vấn đề sức khỏe</div><div class=\"formula\">What’s the matter? → I have a + [vấn đề sức khỏe].</div><div class=\"theory-subtitle\">2. Lời khuyên với <em>should / shouldn’t</em></div><div class=\"formula\">Khẳng định: S + should + V nguyên mẫu. &nbsp;|&nbsp; Phủ định: S + should not (shouldn’t) + V nguyên mẫu.</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>What’s the matter? — I have a headache.</strong></p><p><strong>You should drink warm water. / You should not eat ice cream very often.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> <strong>should</strong> dùng cho <strong>mọi chủ ngữ</strong>, không chia theo ngôi hay số.</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "What’s the matter with you?",
+       "dung": "Bạn bị làm sao vậy?",
+       "sai": [
+        "Bạn tên là gì?",
+        "Bạn thích màu gì?",
+        "Bạn đang làm gì vậy?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "I have a sore throat.",
+       "dung": "Tôi bị đau họng.",
+       "sai": [
+        "Tôi bị đau đầu.",
+        "Tôi bị đau răng.",
+        "Tôi bị đau bụng."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "You should go to the dentist.",
+       "dung": "Bạn nên đi khám nha sĩ.",
+       "sai": [
+        "Bạn không nên đi khám nha sĩ.",
+        "Bạn đã đi khám nha sĩ.",
+        "Bạn nên uống nước ấm."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "He shouldn’t eat too many sweets.",
+       "dung": "Anh ấy không nên ăn quá nhiều kẹo.",
+       "sai": [
+        "Anh ấy nên ăn nhiều kẹo.",
+        "Anh ấy không thích ăn kẹo.",
+        "Anh ấy đã không ăn kẹo."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "She has a stomach ache.",
+       "dung": "Cô ấy bị đau bụng.",
+       "sai": [
+        "Cô ấy bị đau đầu.",
+        "Cô ấy bị sốt.",
+        "Cô ấy bị đau họng."
+       ]
+      },
+      {
+       "k": "hieu",
+       "q": "What’s the matter?",
+       "dung": "Hỏi người khác bị làm sao",
+       "sai": [
+        "Hỏi người khác tên gì",
+        "Hỏi người khác thích gì",
+        "Hỏi người khác đang ở đâu"
+       ],
+       "giai": "Câu này dùng khi thấy ai đó không khỏe.",
+       "nghia": "Bạn bị làm sao vậy?",
+       "en": "What’s the matter?"
+      },
+      {
+       "k": "hieu",
+       "q": "You should take a rest.",
+       "dung": "Khuyên người khác nghỉ ngơi",
+       "sai": [
+        "Khuyên người khác đừng nghỉ",
+        "Kể rằng mình đã nghỉ",
+        "Hỏi người khác có mệt không"
+       ],
+       "giai": "should dùng để khuyên nên làm gì.",
+       "nghia": "Bạn nên nghỉ ngơi.",
+       "en": "You should take a rest."
+      },
+      {
+       "k": "hieu",
+       "q": "You shouldn’t eat ice cream.",
+       "dung": "Khuyên người khác không nên ăn kem",
+       "sai": [
+        "Mời người khác ăn kem",
+        "Nói người khác đang ăn kem",
+        "Nói mình không thích kem"
+       ],
+       "giai": "shouldn’t là không nên.",
+       "nghia": "Bạn không nên ăn kem.",
+       "en": "You shouldn’t eat ice cream."
+      },
+      {
+       "k": "hieu",
+       "q": "I have a toothache.",
+       "dung": "Nói mình bị đau răng",
+       "sai": [
+        "Nói mình có răng đẹp",
+        "Nói mình vừa đánh răng",
+        "Nói mình bị đau đầu"
+       ],
+       "giai": "have a + tên bệnh là bị bệnh đó. toothache là đau răng.",
+       "nghia": "Tôi bị đau răng.",
+       "en": "I have a toothache."
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Tôi bị đau đầu.",
+       "dung": "I have a headache.",
+       "sai": [
+        "I am a headache.",
+        "I am have a headache.",
+        "I has a headache."
+       ],
+       "giai": "Nói mình bị bệnh gì: I have a + tên bệnh, không dùng am.",
+       "nghia": "Tôi bị đau đầu.",
+       "en": "I have a headache."
+      },
+      {
+       "k": "dung",
+       "q": "Cô ấy nên đi khám nha sĩ.",
+       "dung": "She should go to the dentist.",
+       "sai": [
+        "She shoulds go to the dentist.",
+        "She should goes to the dentist.",
+        "She should to go to the dentist."
+       ],
+       "giai": "should không thêm s, sau should là động từ nguyên mẫu.",
+       "nghia": "Cô ấy nên đi khám nha sĩ.",
+       "en": "She should go to the dentist."
+      },
+      {
+       "k": "dung",
+       "q": "Bạn không nên mang vác đồ nặng.",
+       "dung": "You shouldn’t carry heavy things.",
+       "sai": [
+        "You don’t should carry heavy things.",
+        "You shouldn’t carrying heavy things.",
+        "You not should carry heavy things."
+       ],
+       "giai": "Phủ định của should là shouldn’t, không thêm don’t.",
+       "nghia": "Bạn không nên mang vác đồ nặng.",
+       "en": "You shouldn’t carry heavy things."
+      },
+      {
+       "k": "dung",
+       "q": "Anh ấy bị đau họng.",
+       "dung": "He has a sore throat.",
+       "sai": [
+        "He have a sore throat.",
+        "He is a sore throat.",
+        "He is sore a throat."
+       ],
+       "giai": "Với he dùng has.",
+       "nghia": "Anh ấy bị đau họng.",
+       "en": "He has a sore throat."
+      },
+      {
+       "k": "loi",
+       "q": "She have a stomach ache.",
+       "dung": "have",
+       "sai": [
+        "a",
+        "stomach",
+        "ache"
+       ],
+       "giai": "Với she: have sửa thành has.",
+       "nghia": "Cô ấy bị đau bụng.",
+       "en": "She has a stomach ache."
+      },
+      {
+       "k": "loi",
+       "q": "You should drinks warm water.",
+       "dung": "drinks",
+       "sai": [
+        "You",
+        "warm",
+        "water"
+       ],
+       "giai": "Sau should là động từ nguyên mẫu: drinks sửa thành drink.",
+       "nghia": "Bạn nên uống nước ấm.",
+       "en": "You should drink warm water."
+      },
+      {
+       "k": "loi",
+       "q": "He should to take a rest.",
+       "dung": "to",
+       "sai": [
+        "He",
+        "take",
+        "rest"
+       ],
+       "giai": "Sau should là động từ luôn, bỏ to.",
+       "nghia": "Anh ấy nên nghỉ ngơi.",
+       "en": "He should take a rest."
+      },
+      {
+       "k": "loi",
+       "q": "He shouldn’t watching too much TV.",
+       "dung": "watching",
+       "sai": [
+        "He",
+        "too",
+        "much"
+       ],
+       "giai": "Sau shouldn’t là động từ nguyên mẫu: watching sửa thành watch.",
+       "nghia": "Anh ấy không nên xem ti vi quá nhiều.",
+       "en": "He shouldn’t watch too much TV."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "What’s the matter with you?",
+       "dung": "I have a sore throat.",
+       "sai": [
+        "I’m ten years old.",
+        "You should drink water.",
+        "My name is Nam."
+       ],
+       "giai": "Hỏi bị làm sao thì nói mình bị gì: I have a ...",
+       "nghia": "Bạn bị làm sao vậy? — Tôi bị đau họng.",
+       "en": "What’s the matter with you? — I have a sore throat."
+      },
+      {
+       "k": "dap",
+       "q": "I have a toothache.",
+       "dung": "You should go to the dentist.",
+       "sai": [
+        "You should eat more sweets.",
+        "You shouldn’t go to the dentist.",
+        "You should watch TV."
+       ],
+       "giai": "Đau răng thì nên đi khám nha sĩ.",
+       "nghia": "Tôi bị đau răng. — Bạn nên đi khám nha sĩ.",
+       "en": "I have a toothache. — You should go to the dentist."
+      },
+      {
+       "k": "dap",
+       "q": "I have a sore throat.",
+       "dung": "You shouldn’t eat ice cream.",
+       "sai": [
+        "You should eat ice cream.",
+        "You shouldn’t drink warm water.",
+        "You should shout loudly."
+       ],
+       "giai": "Đau họng thì không nên ăn đồ lạnh.",
+       "nghia": "Tôi bị đau họng. — Bạn không nên ăn kem.",
+       "en": "I have a sore throat. — You shouldn’t eat ice cream."
+      },
+      {
+       "k": "dap",
+       "q": "What’s the matter with Mai?",
+       "dung": "She has a headache.",
+       "sai": [
+        "She have a headache.",
+        "I have a headache.",
+        "She is a headache."
+       ],
+       "giai": "Hỏi về Mai nên trả lời She has.",
+       "nghia": "Mai bị làm sao vậy? — Bạn ấy bị đau đầu.",
+       "en": "What’s the matter with Mai? — She has a headache."
+      },
+      {
+       "k": "dap",
+       "q": "I’m very tired.",
+       "dung": "You should take a rest.",
+       "sai": [
+        "You should run fast.",
+        "You shouldn’t sleep.",
+        "You should carry heavy things."
+       ],
+       "giai": "Mệt thì nên nghỉ ngơi.",
+       "nghia": "Tôi rất mệt. — Bạn nên nghỉ ngơi.",
+       "en": "I’m very tired. — You should take a rest."
+      },
+      {
+       "k": "noi",
+       "q": "Em thấy bạn ôm bụng nhăn mặt. Em hỏi thăm bạn.",
+       "dung": "What’s the matter?",
+       "sai": [
+        "What’s your name?",
+        "What’s this?",
+        "What’s your hobby?"
+       ],
+       "giai": "Hỏi thăm khi thấy ai đó không khỏe: What’s the matter?",
+       "nghia": "Bạn bị làm sao vậy?",
+       "en": "What’s the matter?"
+      },
+      {
+       "k": "noi",
+       "q": "Em bị đau bụng và muốn nói với cô giáo.",
+       "dung": "I have a stomach ache.",
+       "sai": [
+        "I have a toothache.",
+        "She has a stomach ache.",
+        "You should see a doctor."
+       ],
+       "giai": "stomach ache là đau bụng. Nói về mình dùng I have.",
+       "nghia": "Em bị đau bụng.",
+       "en": "I have a stomach ache."
+      },
+      {
+       "k": "noi",
+       "q": "Bạn em ăn quá nhiều kẹo. Em khuyên bạn đừng ăn nữa.",
+       "dung": "You shouldn’t eat so many sweets.",
+       "sai": [
+        "You should eat many sweets.",
+        "I shouldn’t eat so many sweets.",
+        "You didn’t eat many sweets."
+       ],
+       "giai": "Khuyên không nên: You shouldn’t + động từ.",
+       "nghia": "Bạn không nên ăn nhiều kẹo như vậy.",
+       "en": "You shouldn’t eat so many sweets."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "ten": "Các mùa và thời tiết",
+   "phu": "Seasons and the weather",
+   "tranh": "bon-mua",
+   "mau": "cam",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi thời tiết theo mùa</div><div class=\"formula\">How’s the weather in + địa điểm + in + mùa? → It’s + tính từ miêu tả thời tiết.</div><div class=\"theory-subtitle\">2. Hỏi trang phục theo mùa</div><div class=\"formula\">What do you usually wear in + mùa? → I wear + [trang phục].</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>How’s the weather in Ha Noi in summer? — It’s hot.</strong></p><p><strong>What do you usually wear in winter? — I wear a turtle neck, a coat, jeans and sneakers.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Giới từ <strong>in</strong> dùng cho <strong>mùa, tháng, năm</strong> (<em>in spring, in summer, in autumn, in winter</em>).</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "How’s the weather in Da Nang in summer?",
+       "dung": "Thời tiết ở Đà Nẵng vào mùa hè thế nào?",
+       "sai": [
+        "Thời tiết ở Đà Nẵng vào mùa đông thế nào?",
+        "Bạn thích mùa nào ở Đà Nẵng?",
+        "Bạn mặc gì ở Đà Nẵng vào mùa hè?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "It’s cold and windy in winter.",
+       "dung": "Mùa đông trời lạnh và có gió.",
+       "sai": [
+        "Mùa đông trời lạnh và có tuyết.",
+        "Mùa thu trời mát và có gió.",
+        "Mùa đông trời ấm và có nắng."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "What do you usually wear in autumn?",
+       "dung": "Bạn thường mặc gì vào mùa thu?",
+       "sai": [
+        "Bạn thường làm gì vào mùa thu?",
+        "Bạn thường mặc gì vào mùa xuân?",
+        "Bạn đã mặc gì vào mùa thu?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "I usually wear a T-shirt and shorts.",
+       "dung": "Tôi thường mặc áo phông và quần đùi.",
+       "sai": [
+        "Tôi thường mặc áo khoác và quần bò.",
+        "Tôi thường mặc áo phông và quần bò.",
+        "Tôi không mặc áo phông và quần đùi."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "It’s warm in spring.",
+       "dung": "Mùa xuân trời ấm.",
+       "sai": [
+        "Mùa xuân trời lạnh.",
+        "Mùa hè trời nóng.",
+        "Mùa thu trời mát."
+       ]
+      },
+      {
+       "k": "hieu",
+       "q": "How’s the weather in Da Lat?",
+       "dung": "Hỏi thời tiết ở Đà Lạt",
+       "sai": [
+        "Hỏi đường đến Đà Lạt",
+        "Hỏi Đà Lạt có đẹp không",
+        "Hỏi Đà Lạt cách bao xa"
+       ],
+       "giai": "weather là thời tiết.",
+       "nghia": "Thời tiết ở Đà Lạt thế nào?",
+       "en": "How’s the weather in Da Lat?"
+      },
+      {
+       "k": "hieu",
+       "q": "What do you usually wear in winter?",
+       "dung": "Hỏi trang phục mùa đông",
+       "sai": [
+        "Hỏi thời tiết mùa đông",
+        "Hỏi món ăn mùa đông",
+        "Hỏi trò chơi mùa đông"
+       ],
+       "giai": "wear là mặc.",
+       "nghia": "Bạn thường mặc gì vào mùa đông?",
+       "en": "What do you usually wear in winter?"
+      },
+      {
+       "k": "dau",
+       "q": "I wear a coat in winter.",
+       "dung": "in winter",
+       "sai": [
+        "I",
+        "wear",
+        "a coat"
+       ],
+       "giai": "in winter (vào mùa đông) cho biết thời gian.",
+       "nghia": "Tôi mặc áo khoác vào mùa đông.",
+       "en": "I wear a coat in winter."
+      },
+      {
+       "k": "hieu",
+       "q": "It’s cool and windy.",
+       "dung": "Tả thời tiết mát và có gió",
+       "sai": [
+        "Tả thời tiết nóng và có nắng",
+        "Tả thời tiết lạnh và có tuyết",
+        "Tả thời tiết ấm và có mưa"
+       ],
+       "giai": "cool là mát, windy là có gió.",
+       "nghia": "Trời mát và có gió.",
+       "en": "It’s cool and windy."
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Thời tiết ở Hà Nội vào mùa hè thế nào?",
+       "dung": "How’s the weather in Ha Noi in summer?",
+       "sai": [
+        "What’s the weather in Ha Noi in summer?",
+        "How the weather in Ha Noi in summer?",
+        "How’s the weather in Ha Noi on summer?"
+       ],
+       "giai": "How’s là How is. Trước tên mùa dùng in.",
+       "nghia": "Thời tiết ở Hà Nội vào mùa hè thế nào?",
+       "en": "How’s the weather in Ha Noi in summer?"
+      },
+      {
+       "k": "dung",
+       "q": "Mùa hè trời nóng.",
+       "dung": "It’s hot in summer.",
+       "sai": [
+        "It hot in summer.",
+        "It’s hot on summer.",
+        "It has hot in summer."
+       ],
+       "giai": "Tả thời tiết: It’s + tính từ. Trước mùa dùng in.",
+       "nghia": "Mùa hè trời nóng.",
+       "en": "It’s hot in summer."
+      },
+      {
+       "k": "dung",
+       "q": "Cô ấy mặc áo khoác vào mùa đông.",
+       "dung": "She wears a coat in winter.",
+       "sai": [
+        "She wear a coat in winter.",
+        "She wears a coat at winter.",
+        "She is wear a coat in winter."
+       ],
+       "giai": "Với she, động từ thêm s. Trước mùa dùng in.",
+       "nghia": "Cô ấy mặc áo khoác vào mùa đông.",
+       "en": "She wears a coat in winter."
+      },
+      {
+       "k": "dung",
+       "q": "Bạn thường mặc gì vào mùa thu?",
+       "dung": "What do you usually wear in autumn?",
+       "sai": [
+        "What you usually wear in autumn?",
+        "What are you usually wear in autumn?",
+        "What do you usually wearing in autumn?"
+       ],
+       "giai": "Câu hỏi cần do trước you, động từ wear giữ nguyên.",
+       "nghia": "Bạn thường mặc gì vào mùa thu?",
+       "en": "What do you usually wear in autumn?"
+      },
+      {
+       "k": "loi",
+       "q": "I wear a T-shirt at summer.",
+       "dung": "at",
+       "sai": [
+        "I",
+        "wear",
+        "T-shirt"
+       ],
+       "giai": "Trước tên mùa dùng in: at sửa thành in.",
+       "nghia": "Tôi mặc áo phông vào mùa hè.",
+       "en": "I wear a T-shirt in summer."
+      },
+      {
+       "k": "loi",
+       "q": "What does you usually wear in spring?",
+       "dung": "does",
+       "sai": [
+        "What",
+        "usually",
+        "wear"
+       ],
+       "giai": "Với you dùng do: does sửa thành do.",
+       "nghia": "Bạn thường mặc gì vào mùa xuân?",
+       "en": "What do you usually wear in spring?"
+      },
+      {
+       "k": "loi",
+       "q": "He usually wear boots in winter.",
+       "dung": "wear",
+       "sai": [
+        "usually",
+        "boots",
+        "winter"
+       ],
+       "giai": "Với he, động từ thêm s: wear sửa thành wears.",
+       "nghia": "Anh ấy thường đi bốt vào mùa đông.",
+       "en": "He usually wears boots in winter."
+      },
+      {
+       "k": "loi",
+       "q": "It’s cool and wind in Da Lat.",
+       "dung": "wind",
+       "sai": [
+        "cool",
+        "and",
+        "in"
+       ],
+       "giai": "wind là gió, tả trời có gió phải dùng windy.",
+       "nghia": "Đà Lạt trời mát và có gió.",
+       "en": "It’s cool and windy in Da Lat."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "How’s the weather in winter?",
+       "dung": "It’s cold.",
+       "sai": [
+        "I wear a coat.",
+        "I like winter.",
+        "It’s in December."
+       ],
+       "giai": "Hỏi thời tiết thì trả lời It’s + từ tả thời tiết.",
+       "nghia": "Thời tiết vào mùa đông thế nào? — Trời lạnh.",
+       "en": "How’s the weather in winter? — It’s cold."
+      },
+      {
+       "k": "dap",
+       "q": "What do you usually wear in summer?",
+       "dung": "I wear a T-shirt and shorts.",
+       "sai": [
+        "I wear a coat and boots.",
+        "It’s hot and sunny.",
+        "I go swimming."
+       ],
+       "giai": "Hỏi mặc gì thì trả lời trang phục, hợp với trời nóng.",
+       "nghia": "Bạn thường mặc gì vào mùa hè? — Tôi mặc áo phông và quần đùi.",
+       "en": "What do you usually wear in summer? — I wear a T-shirt and shorts."
+      },
+      {
+       "k": "dap",
+       "q": "What does she wear in winter?",
+       "dung": "She wears a coat.",
+       "sai": [
+        "She wear a coat.",
+        "I wear a coat.",
+        "She’s cold."
+       ],
+       "giai": "Hỏi về she nên trả lời She wears.",
+       "nghia": "Cô ấy mặc gì vào mùa đông? — Cô ấy mặc áo khoác.",
+       "en": "What does she wear in winter? — She wears a coat."
+      },
+      {
+       "k": "dap",
+       "q": "It’s very cold today.",
+       "dung": "You should wear a coat.",
+       "sai": [
+        "You should wear shorts.",
+        "You should wear a T-shirt.",
+        "You should go swimming."
+       ],
+       "giai": "Trời lạnh thì nên mặc áo khoác.",
+       "nghia": "Hôm nay trời rất lạnh. — Bạn nên mặc áo khoác.",
+       "en": "It’s very cold today. — You should wear a coat."
+      },
+      {
+       "k": "dap",
+       "q": "How’s the weather in Da Lat in autumn?",
+       "dung": "It’s cool and windy.",
+       "sai": [
+        "It’s a big city.",
+        "It’s in Viet Nam.",
+        "It’s a coat and jeans."
+       ],
+       "giai": "Hỏi thời tiết thì tả thời tiết: cool, windy.",
+       "nghia": "Thời tiết ở Đà Lạt vào mùa thu thế nào? — Trời mát và có gió.",
+       "en": "How’s the weather in Da Lat in autumn? — It’s cool and windy."
+      },
+      {
+       "k": "noi",
+       "q": "Mùa hè em đi Đà Nẵng. Em muốn hỏi thời tiết ở đó.",
+       "dung": "How’s the weather in Da Nang in summer?",
+       "sai": [
+        "How’s the weather in Da Nang in winter?",
+        "How far is Da Nang?",
+        "What do you wear in Da Nang?"
+       ],
+       "giai": "Hỏi thời tiết: How’s the weather in + nơi + in + mùa?",
+       "nghia": "Thời tiết ở Đà Nẵng vào mùa hè thế nào?",
+       "en": "How’s the weather in Da Nang in summer?"
+      },
+      {
+       "k": "noi",
+       "q": "Bạn nước ngoài hỏi về mùa xuân ở Hà Nội. Em nói trời ấm.",
+       "dung": "It’s warm in spring.",
+       "sai": [
+        "It’s cold in spring.",
+        "It’s warm in winter.",
+        "I’m warm in spring."
+       ],
+       "giai": "warm là ấm, spring là mùa xuân.",
+       "nghia": "Mùa xuân trời ấm.",
+       "en": "It’s warm in spring."
+      },
+      {
+       "k": "noi",
+       "q": "Em muốn biết mùa đông bạn thường mặc gì.",
+       "dung": "What do you usually wear in winter?",
+       "sai": [
+        "How’s the weather in winter?",
+        "What do you usually do in winter?",
+        "What did you wear yesterday?"
+       ],
+       "giai": "Hỏi trang phục phải có wear.",
+       "nghia": "Bạn thường mặc gì vào mùa đông?",
+       "en": "What do you usually wear in winter?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "ten": "Truyện thiếu nhi",
+   "phu": "Stories for children",
+   "tranh": "truyen",
+   "mau": "hong",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi nhân vật chính</div><div class=\"formula\">Số nhiều: Who are the main characters in the story? → They’re + [tên nhân vật].</div><div class=\"formula\">Số ít: Who is the main character in the story? → He/She is + [tên nhân vật].</div><div class=\"theory-subtitle\">2. Hỏi cách nhân vật hành động trong quá khứ</div><div class=\"formula\">How did + S + V nguyên mẫu? → S + V quá khứ (+ trạng từ).</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>They’re Doraemon and Nobita. / She is Snow White.</strong></p><p><strong>How did he run? — He ran fast.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Câu hỏi dùng <strong>did</strong> (V nguyên mẫu), câu trả lời chia động từ ở thì <strong>Quá khứ đơn</strong> (<em>run → ran, sing → sang</em>).</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "Who is the main character in the story?",
+       "dung": "Nhân vật chính trong câu chuyện là ai?",
+       "sai": [
+        "Ai đã viết câu chuyện này?",
+        "Câu chuyện này kể về điều gì?",
+        "Bạn thích nhân vật nào trong câu chuyện?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "They’re the fox and the crow.",
+       "dung": "Họ là cáo và quạ.",
+       "sai": [
+        "Họ là thỏ và rùa.",
+        "Nó là con cáo.",
+        "Cáo đuổi theo quạ."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "How did the hare run?",
+       "dung": "Thỏ đã chạy như thế nào?",
+       "sai": [
+        "Vì sao thỏ đã chạy?",
+        "Thỏ đã chạy đi đâu?",
+        "Thỏ chạy với ai?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "The tortoise walked slowly.",
+       "dung": "Rùa đã đi chậm rãi.",
+       "sai": [
+        "Rùa đã chạy nhanh.",
+        "Thỏ đã đi chậm rãi.",
+        "Rùa sẽ đi chậm rãi."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "She sang beautifully.",
+       "dung": "Cô ấy đã hát rất hay.",
+       "sai": [
+        "Cô ấy đã nhảy rất đẹp.",
+        "Cô ấy sẽ hát rất hay.",
+        "Cô ấy đã nấu ăn rất ngon."
+       ]
+      },
+      {
+       "k": "hieu",
+       "q": "Who is the main character in the story?",
+       "dung": "Hỏi nhân vật chính là ai",
+       "sai": [
+        "Hỏi ai viết câu chuyện",
+        "Hỏi câu chuyện hay không",
+        "Hỏi câu chuyện dài bao nhiêu"
+       ],
+       "giai": "main character là nhân vật chính.",
+       "nghia": "Nhân vật chính trong câu chuyện là ai?",
+       "en": "Who is the main character in the story?"
+      },
+      {
+       "k": "hieu",
+       "q": "Who are the main characters?",
+       "dung": "Hỏi về nhiều nhân vật",
+       "sai": [
+        "Hỏi về một nhân vật",
+        "Hỏi về một nơi",
+        "Hỏi về thời gian"
+       ],
+       "giai": "are và characters có s cho biết hỏi nhiều nhân vật.",
+       "nghia": "Các nhân vật chính là ai?",
+       "en": "Who are the main characters?"
+      },
+      {
+       "k": "hieu",
+       "q": "How did he run?",
+       "dung": "Hỏi anh ấy chạy như thế nào",
+       "sai": [
+        "Hỏi anh ấy chạy đi đâu",
+        "Hỏi vì sao anh ấy chạy",
+        "Hỏi anh ấy chạy khi nào"
+       ],
+       "giai": "How hỏi cách thức: nhanh, chậm, giỏi...",
+       "nghia": "Anh ấy đã chạy như thế nào?",
+       "en": "How did he run?"
+      },
+      {
+       "k": "khi",
+       "q": "The tortoise walked slowly.",
+       "dung": "Đã xảy ra rồi",
+       "sai": [
+        "Đang xảy ra",
+        "Sắp xảy ra",
+        "Lặp lại mỗi ngày"
+       ],
+       "giai": "walked có đuôi ed là quá khứ. Truyện thường kể ở quá khứ.",
+       "nghia": "Rùa đã đi chậm rãi.",
+       "en": "The tortoise walked slowly."
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Cô ấy đã hát rất hay.",
+       "dung": "She sang beautifully.",
+       "sai": [
+        "She sang beautiful.",
+        "She singed beautifully.",
+        "She did sang beautifully."
+       ],
+       "giai": "Quá khứ của sing là sang. Tả cách hát dùng beautifully.",
+       "nghia": "Cô ấy đã hát rất hay.",
+       "en": "She sang beautifully."
+      },
+      {
+       "k": "dung",
+       "q": "Các nhân vật chính là ai?",
+       "dung": "Who are the main characters?",
+       "sai": [
+        "Who is the main characters?",
+        "Who are the main character?",
+        "What are the main characters?"
+       ],
+       "giai": "Hỏi người dùng Who. Nhiều nhân vật: are và characters.",
+       "nghia": "Các nhân vật chính là ai?",
+       "en": "Who are the main characters?"
+      },
+      {
+       "k": "dung",
+       "q": "Thỏ đã chạy như thế nào?",
+       "dung": "How did the hare run?",
+       "sai": [
+        "How did the hare ran?",
+        "How the hare did run?",
+        "How does the hare ran?"
+       ],
+       "giai": "Sau did + tên, động từ giữ nguyên: run.",
+       "nghia": "Thỏ đã chạy như thế nào?",
+       "en": "How did the hare run?"
+      },
+      {
+       "k": "dung",
+       "q": "Rùa đã đi chậm rãi.",
+       "dung": "The tortoise walked slowly.",
+       "sai": [
+        "The tortoise walk slowly.",
+        "The tortoise walking slowly.",
+        "The tortoise did walked slowly."
+       ],
+       "giai": "Kể việc đã qua: walk thêm ed thành walked.",
+       "nghia": "Rùa đã đi chậm rãi.",
+       "en": "The tortoise walked slowly."
+      },
+      {
+       "k": "loi",
+       "q": "How did she sang?",
+       "dung": "sang",
+       "sai": [
+        "How",
+        "did",
+        "she"
+       ],
+       "giai": "Đã có did thì động từ giữ nguyên: sang sửa thành sing.",
+       "nghia": "Cô ấy đã hát như thế nào?",
+       "en": "How did she sing?"
+      },
+      {
+       "k": "loi",
+       "q": "Who is the main characters in this story?",
+       "dung": "is",
+       "sai": [
+        "Who",
+        "main",
+        "story"
+       ],
+       "giai": "characters có s nên is sửa thành are.",
+       "nghia": "Các nhân vật chính trong câu chuyện này là ai?",
+       "en": "Who are the main characters in this story?"
+      },
+      {
+       "k": "loi",
+       "q": "The hare runned fast.",
+       "dung": "runned",
+       "sai": [
+        "The",
+        "hare",
+        "fast"
+       ],
+       "giai": "run là động từ bất quy tắc: runned sửa thành ran.",
+       "nghia": "Thỏ đã chạy nhanh.",
+       "en": "The hare ran fast."
+      },
+      {
+       "k": "loi",
+       "q": "They’re Snow White. She is very kind.",
+       "dung": "They’re",
+       "sai": [
+        "She",
+        "very",
+        "kind"
+       ],
+       "giai": "Bạch Tuyết là một người: They’re sửa thành She’s.",
+       "nghia": "Cô ấy là Bạch Tuyết. Cô ấy rất tốt bụng.",
+       "en": "She’s Snow White. She is very kind."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "Who are the main characters?",
+       "dung": "They’re the fox and the crow.",
+       "sai": [
+        "He’s the fox.",
+        "It’s a good story.",
+        "They’re very long."
+       ],
+       "giai": "Hỏi nhiều nhân vật thì trả lời They’re + các tên.",
+       "nghia": "Các nhân vật chính là ai? — Họ là cáo và quạ.",
+       "en": "Who are the main characters? — They’re the fox and the crow."
+      },
+      {
+       "k": "dap",
+       "q": "Who is the main character?",
+       "dung": "She’s Snow White.",
+       "sai": [
+        "They’re Doraemon and Nobita.",
+        "She sang beautifully.",
+        "I like this story."
+       ],
+       "giai": "Hỏi một nhân vật thì trả lời He’s hoặc She’s + tên.",
+       "nghia": "Nhân vật chính là ai? — Cô ấy là Bạch Tuyết.",
+       "en": "Who is the main character? — She’s Snow White."
+      },
+      {
+       "k": "dap",
+       "q": "How did he run?",
+       "dung": "He ran fast.",
+       "sai": [
+        "He runs to school.",
+        "He’s a runner.",
+        "Yes, he did."
+       ],
+       "giai": "Hỏi chạy thế nào thì tả cách chạy, dùng ran.",
+       "nghia": "Anh ấy đã chạy như thế nào? — Anh ấy đã chạy nhanh.",
+       "en": "How did he run? — He ran fast."
+      },
+      {
+       "k": "dap",
+       "q": "How did she sing?",
+       "dung": "She sang beautifully.",
+       "sai": [
+        "She sings every day.",
+        "She sang a song at school.",
+        "Yes, she did."
+       ],
+       "giai": "How hỏi hát thế nào nên cần từ tả cách hát: beautifully.",
+       "nghia": "Cô ấy đã hát như thế nào? — Cô ấy đã hát rất hay.",
+       "en": "How did she sing? — She sang beautifully."
+      },
+      {
+       "k": "dap",
+       "q": "How did Snow White cook?",
+       "dung": "She cooked well.",
+       "sai": [
+        "She cooked a cake.",
+        "She cooks at home.",
+        "She’s the main character."
+       ],
+       "giai": "How hỏi nấu thế nào nên trả lời well (giỏi, ngon).",
+       "nghia": "Bạch Tuyết nấu ăn như thế nào? — Cô ấy nấu ăn ngon.",
+       "en": "How did Snow White cook? — She cooked well."
+      },
+      {
+       "k": "noi",
+       "q": "Bạn đang đọc truyện. Em muốn biết nhân vật chính là ai.",
+       "dung": "Who is the main character?",
+       "sai": [
+        "What is this story?",
+        "How is the story?",
+        "Who is your teacher?"
+       ],
+       "giai": "Hỏi người: Who. Nhân vật chính: main character.",
+       "nghia": "Nhân vật chính là ai?",
+       "en": "Who is the main character?"
+      },
+      {
+       "k": "noi",
+       "q": "Em kể lại truyện Rùa và Thỏ: thỏ chạy rất nhanh.",
+       "dung": "The hare ran very fast.",
+       "sai": [
+        "The hare ran very slowly.",
+        "The tortoise ran very fast.",
+        "The hare will run very fast."
+       ],
+       "giai": "hare là thỏ, ran là quá khứ của run, fast là nhanh.",
+       "nghia": "Thỏ đã chạy rất nhanh.",
+       "en": "The hare ran very fast."
+      },
+      {
+       "k": "noi",
+       "q": "Bạn hỏi nhân vật chính là ai. Truyện của em là Doraemon và Nobita.",
+       "dung": "They’re Doraemon and Nobita.",
+       "sai": [
+        "He’s Doraemon and Nobita.",
+        "She’s Doraemon and Nobita.",
+        "It’s Doraemon and Nobita."
+       ],
+       "giai": "Hai nhân vật thì dùng They’re.",
+       "nghia": "Họ là Doraemon và Nobita.",
+       "en": "They’re Doraemon and Nobita."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "ten": "Phương tiện giao thông",
+   "phu": "Means of transport",
+   "tranh": "giao-thong",
+   "mau": "cham",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi nơi muốn ghé thăm</div><div class=\"formula\">you, we, they: Where do you want to visit? → I want to visit + địa điểm.</div><div class=\"formula\">he, she, it: Where does + S + want to visit? → S + wants to visit + địa điểm.</div><div class=\"theory-subtitle\">2. Hỏi cách di chuyển</div><div class=\"formula\">How can I get to + địa điểm? → You can get there + cách di chuyển.</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>Where does she want to visit? — She wants to visit Ha Noi Opera House.</strong></p><p><strong>How can I get to Ngo Mon Square? — You can get there by bus.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Với phương tiện đi lại thường dùng giới từ <strong>by</strong> (<em>by bus, by taxi, by bicycle</em>); riêng đi bộ dùng <strong>on foot</strong>.</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "Where do you want to visit?",
+       "dung": "Bạn muốn đi thăm nơi nào?",
+       "sai": [
+        "Bạn đã đi thăm nơi nào?",
+        "Bạn muốn đi bằng gì?",
+        "Khi nào bạn muốn đi thăm?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "How can I get to the museum?",
+       "dung": "Tôi có thể đến bảo tàng bằng cách nào?",
+       "sai": [
+        "Bảo tàng cách đây bao xa?",
+        "Khi nào tôi có thể đến bảo tàng?",
+        "Bảo tàng ở đâu?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "You can get there on foot.",
+       "dung": "Bạn có thể đi bộ đến đó.",
+       "sai": [
+        "Bạn có thể đến đó bằng xe đạp.",
+        "Bạn không thể đi bộ đến đó.",
+        "Bạn có thể đến đó bằng taxi."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "She wants to visit Dragon Bridge.",
+       "dung": "Cô ấy muốn đi thăm cầu Rồng.",
+       "sai": [
+        "Cô ấy đã đi thăm cầu Rồng.",
+        "Cô ấy muốn vẽ cầu Rồng.",
+        "Họ muốn đi thăm cầu Rồng."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "We go to school by bus.",
+       "dung": "Chúng tôi đi học bằng xe buýt.",
+       "sai": [
+        "Chúng tôi đi học bằng xe đạp.",
+        "Chúng tôi đi chơi bằng xe buýt.",
+        "Chúng tôi đi bộ đến trường."
+       ]
+      },
+      {
+       "k": "hieu",
+       "q": "Where do you want to visit?",
+       "dung": "Hỏi nơi bạn muốn đến",
+       "sai": [
+        "Hỏi cách bạn sẽ đi",
+        "Hỏi người đi cùng bạn",
+        "Hỏi khi nào bạn đi"
+       ],
+       "giai": "Where hỏi nơi chốn.",
+       "nghia": "Bạn muốn đi thăm nơi nào?",
+       "en": "Where do you want to visit?"
+      },
+      {
+       "k": "hieu",
+       "q": "How can I get to the museum?",
+       "dung": "Hỏi cách đi đến bảo tàng",
+       "sai": [
+        "Hỏi giờ mở cửa bảo tàng",
+        "Hỏi bảo tàng có gì",
+        "Hỏi giá vé bảo tàng"
+       ],
+       "giai": "get to là đến một nơi, How hỏi cách đi.",
+       "nghia": "Tôi có thể đến bảo tàng bằng cách nào?",
+       "en": "How can I get to the museum?"
+      },
+      {
+       "k": "hieu",
+       "q": "You can get there on foot.",
+       "dung": "Chỉ người khác đi bộ",
+       "sai": [
+        "Chỉ người khác đi xe buýt",
+        "Chỉ người khác đi xe đạp",
+        "Chỉ người khác đi taxi"
+       ],
+       "giai": "on foot là đi bộ.",
+       "nghia": "Bạn có thể đi bộ đến đó.",
+       "en": "You can get there on foot."
+      },
+      {
+       "k": "hieu",
+       "q": "She wants to visit Dragon Bridge.",
+       "dung": "Nói nơi cô ấy muốn đến",
+       "sai": [
+        "Nói nơi cô ấy đang sống",
+        "Nói nơi cô ấy đã đến",
+        "Nói cách cô ấy đi"
+       ],
+       "giai": "wants to là muốn làm gì, chưa chắc đã làm.",
+       "nghia": "Cô ấy muốn đi thăm cầu Rồng.",
+       "en": "She wants to visit Dragon Bridge."
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Bạn có thể đến đó bằng xe buýt.",
+       "dung": "You can get there by bus.",
+       "sai": [
+        "You can get there on bus.",
+        "You can get there with bus.",
+        "You can get there by a bus."
+       ],
+       "giai": "Đi bằng phương tiện: by + tên phương tiện, không có a.",
+       "nghia": "Bạn có thể đến đó bằng xe buýt.",
+       "en": "You can get there by bus."
+      },
+      {
+       "k": "dung",
+       "q": "Cô ấy muốn đi thăm nơi nào?",
+       "dung": "Where does she want to visit?",
+       "sai": [
+        "Where do she want to visit?",
+        "Where does she wants to visit?",
+        "Where she wants to visit?"
+       ],
+       "giai": "Với she dùng does, sau đó want giữ nguyên.",
+       "nghia": "Cô ấy muốn đi thăm nơi nào?",
+       "en": "Where does she want to visit?"
+      },
+      {
+       "k": "dung",
+       "q": "Anh ấy muốn đi thăm bảo tàng.",
+       "dung": "He wants to visit the museum.",
+       "sai": [
+        "He want to visit the museum.",
+        "He wants visit the museum.",
+        "He wants to visits the museum."
+       ],
+       "giai": "He wants + to + động từ nguyên mẫu.",
+       "nghia": "Anh ấy muốn đi thăm bảo tàng.",
+       "en": "He wants to visit the museum."
+      },
+      {
+       "k": "dung",
+       "q": "Tôi có thể đến hồ Hoàn Kiếm bằng cách nào?",
+       "dung": "How can I get to Hoan Kiem Lake?",
+       "sai": [
+        "How I can get to Hoan Kiem Lake?",
+        "How can I to get Hoan Kiem Lake?",
+        "How can I get Hoan Kiem Lake to?"
+       ],
+       "giai": "Thứ tự: How + can + I + get to + nơi.",
+       "nghia": "Tôi có thể đến hồ Hoàn Kiếm bằng cách nào?",
+       "en": "How can I get to Hoan Kiem Lake?"
+      },
+      {
+       "k": "loi",
+       "q": "You can get there by foot.",
+       "dung": "by",
+       "sai": [
+        "You",
+        "get",
+        "there"
+       ],
+       "giai": "Đi bộ là on foot: by sửa thành on.",
+       "nghia": "Bạn có thể đi bộ đến đó.",
+       "en": "You can get there on foot."
+      },
+      {
+       "k": "loi",
+       "q": "Where do he want to visit?",
+       "dung": "do",
+       "sai": [
+        "Where",
+        "want",
+        "visit"
+       ],
+       "giai": "Với he dùng does: do sửa thành does.",
+       "nghia": "Anh ấy muốn đi thăm nơi nào?",
+       "en": "Where does he want to visit?"
+      },
+      {
+       "k": "loi",
+       "q": "They wants to visit the aquarium.",
+       "dung": "wants",
+       "sai": [
+        "to",
+        "visit",
+        "aquarium"
+       ],
+       "giai": "Với they, động từ không thêm s: wants sửa thành want.",
+       "nghia": "Họ muốn đi thăm thủy cung.",
+       "en": "They want to visit the aquarium."
+      },
+      {
+       "k": "loi",
+       "q": "I want to visiting the museum.",
+       "dung": "visiting",
+       "sai": [
+        "I",
+        "want",
+        "museum"
+       ],
+       "giai": "want to + động từ nguyên mẫu: visiting sửa thành visit.",
+       "nghia": "Tôi muốn đi thăm bảo tàng.",
+       "en": "I want to visit the museum."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "Where do you want to visit?",
+       "dung": "I want to visit Ngo Mon Square.",
+       "sai": [
+        "I want to go by bus.",
+        "Yes, I do.",
+        "I visited it yesterday."
+       ],
+       "giai": "Where hỏi nơi nên trả lời tên một nơi.",
+       "nghia": "Bạn muốn đi thăm nơi nào? — Tôi muốn đi thăm quảng trường Ngọ Môn.",
+       "en": "Where do you want to visit? — I want to visit Ngo Mon Square."
+      },
+      {
+       "k": "dap",
+       "q": "How can I get to the lake?",
+       "dung": "You can get there by taxi.",
+       "sai": [
+        "It’s very beautiful.",
+        "Yes, you can.",
+        "You can swim there."
+       ],
+       "giai": "How can I get to hỏi cách đi nên trả lời phương tiện.",
+       "nghia": "Tôi có thể đến hồ bằng cách nào? — Bạn có thể đến đó bằng taxi.",
+       "en": "How can I get to the lake? — You can get there by taxi."
+      },
+      {
+       "k": "dap",
+       "q": "Where does she want to visit?",
+       "dung": "She wants to visit the Opera House.",
+       "sai": [
+        "She want to visit the Opera House.",
+        "I want to visit the Opera House.",
+        "She goes by bicycle."
+       ],
+       "giai": "Hỏi về she nên trả lời She wants.",
+       "nghia": "Cô ấy muốn đi thăm nơi nào? — Cô ấy muốn đi thăm Nhà hát Lớn.",
+       "en": "Where does she want to visit? — She wants to visit the Opera House."
+      },
+      {
+       "k": "dap",
+       "q": "The museum is very near here.",
+       "dung": "Great! We can go on foot.",
+       "sai": [
+        "Great! We can go by plane.",
+        "Great! We can go by train.",
+        "Great! We can go by ship."
+       ],
+       "giai": "Rất gần thì đi bộ là hợp lý: on foot.",
+       "nghia": "Bảo tàng ở rất gần đây. — Tuyệt! Chúng ta có thể đi bộ.",
+       "en": "The museum is very near here. — Great! We can go on foot."
+      },
+      {
+       "k": "dap",
+       "q": "Can I get there by bus?",
+       "dung": "Yes, you can.",
+       "sai": [
+        "Yes, I do.",
+        "Yes, you are.",
+        "Yes, it can."
+       ],
+       "giai": "Hỏi Can I thì trả lời Yes, you can.",
+       "nghia": "Tôi có thể đến đó bằng xe buýt không? — Có.",
+       "en": "Can I get there by bus? — Yes, you can."
+      },
+      {
+       "k": "noi",
+       "q": "Em bị lạc và muốn hỏi đường đến bảo tàng.",
+       "dung": "How can I get to the museum?",
+       "sai": [
+        "How is the museum?",
+        "Where do you want to visit?",
+        "When can I visit the museum?"
+       ],
+       "giai": "Hỏi đường: How can I get to + nơi?",
+       "nghia": "Tôi có thể đến bảo tàng bằng cách nào?",
+       "en": "How can I get to the museum?"
+      },
+      {
+       "k": "noi",
+       "q": "Một du khách hỏi đường. Em khuyên họ đi xe buýt.",
+       "dung": "You can get there by bus.",
+       "sai": [
+        "You can get there on foot.",
+        "I go to school by bus.",
+        "You can’t get there by bus."
+       ],
+       "giai": "Chỉ cách đi: You can get there by + phương tiện.",
+       "nghia": "Bạn có thể đến đó bằng xe buýt.",
+       "en": "You can get there by bus."
+      },
+      {
+       "k": "noi",
+       "q": "Em muốn biết bạn thích đi thăm nơi nào.",
+       "dung": "Where do you want to visit?",
+       "sai": [
+        "How do you go to school?",
+        "Who do you want to visit?",
+        "Where did you go yesterday?"
+       ],
+       "giai": "Hỏi nơi bạn muốn đến: Where do you want to visit?",
+       "nghia": "Bạn muốn đi thăm nơi nào?",
+       "en": "Where do you want to visit?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "ten": "Địa điểm tham quan",
+   "phu": "Places of interest",
+   "tranh": "nui",
+   "mau": "xanh-la",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi ý kiến về địa điểm</div><div class=\"formula\">I, you, we, they: What do you think of ...? → I think it’s ... / they’re ...</div><div class=\"formula\">he, she, it: What does + S + think of ...? → S + thinks it’s ... / they’re ...</div><div class=\"theory-subtitle\">2. Hỏi khoảng cách</div><div class=\"formula\">How far is it from ... to ...? → It’s (about) ... kilometres.</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>What does she think of Da Lat? — She thinks it’s cool and beautiful.</strong></p><p><strong>How far is it from Ha Noi to Ho Chi Minh City? — It’s about 1600 kilometres.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Ngôi thứ 3 số ít đổi <strong>do → does</strong> và <strong>think → thinks</strong>.</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "What do you think of Hoi An?",
+       "dung": "Bạn nghĩ gì về Hội An?",
+       "sai": [
+        "Bạn đến Hội An bằng gì?",
+        "Bạn đã làm gì ở Hội An?",
+        "Hội An cách đây bao xa?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "She thinks it’s very peaceful.",
+       "dung": "Cô ấy nghĩ nơi đó rất yên bình.",
+       "sai": [
+        "Cô ấy nghĩ nơi đó rất náo nhiệt.",
+        "Tôi nghĩ nơi đó rất yên bình.",
+        "Cô ấy nghĩ nơi đó rất xa."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "How far is it from Hue to Da Nang?",
+       "dung": "Từ Huế đến Đà Nẵng bao xa?",
+       "sai": [
+        "Từ Huế đến Đà Nẵng đi bằng gì?",
+        "Từ Đà Nẵng đến Hội An bao xa?",
+        "Bạn nghĩ gì về Huế và Đà Nẵng?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "It’s about 100 kilometres.",
+       "dung": "Khoảng 100 ki-lô-mét.",
+       "sai": [
+        "Khoảng 1000 ki-lô-mét.",
+        "Khoảng 100 mét.",
+        "Khoảng 100 giờ."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "They think the waterfall is beautiful.",
+       "dung": "Họ nghĩ thác nước đó đẹp.",
+       "sai": [
+        "Họ nghĩ hang động đó đẹp.",
+        "Họ nghĩ thác nước đó cao.",
+        "Họ muốn đến thác nước đẹp đó."
+       ]
+      },
+      {
+       "k": "hieu",
+       "q": "What do you think of Hoi An?",
+       "dung": "Hỏi ý kiến của bạn về Hội An",
+       "sai": [
+        "Hỏi đường đến Hội An",
+        "Hỏi bạn đã đến Hội An chưa",
+        "Hỏi Hội An cách bao xa"
+       ],
+       "giai": "What do you think of dùng để hỏi ý kiến.",
+       "nghia": "Bạn nghĩ gì về Hội An?",
+       "en": "What do you think of Hoi An?"
+      },
+      {
+       "k": "hieu",
+       "q": "How far is it from Hue to Da Nang?",
+       "dung": "Hỏi khoảng cách",
+       "sai": [
+        "Hỏi thời gian đi",
+        "Hỏi phương tiện đi",
+        "Hỏi giá vé"
+       ],
+       "giai": "How far hỏi xa bao nhiêu.",
+       "nghia": "Từ Huế đến Đà Nẵng bao xa?",
+       "en": "How far is it from Hue to Da Nang?"
+      },
+      {
+       "k": "hieu",
+       "q": "He thinks it’s exciting.",
+       "dung": "Nói ý kiến của anh ấy",
+       "sai": [
+        "Nói ý kiến của người nói",
+        "Hỏi ý kiến của anh ấy",
+        "Nói nơi anh ấy ở"
+       ],
+       "giai": "He thinks là anh ấy nghĩ.",
+       "nghia": "Anh ấy nghĩ nơi đó thú vị.",
+       "en": "He thinks it’s exciting."
+      },
+      {
+       "k": "hieu",
+       "q": "It’s about 100 kilometres.",
+       "dung": "Nói khoảng cách",
+       "sai": [
+        "Nói tuổi",
+        "Nói giá tiền",
+        "Nói thời gian"
+       ],
+       "giai": "kilometres là đơn vị đo khoảng cách, about là khoảng.",
+       "nghia": "Khoảng 100 ki-lô-mét.",
+       "en": "It’s about 100 kilometres."
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Cô ấy nghĩ gì về Đà Lạt?",
+       "dung": "What does she think of Da Lat?",
+       "sai": [
+        "What do she think of Da Lat?",
+        "What does she thinks of Da Lat?",
+        "What she thinks of Da Lat?"
+       ],
+       "giai": "Với she dùng does, sau đó think giữ nguyên.",
+       "nghia": "Cô ấy nghĩ gì về Đà Lạt?",
+       "en": "What does she think of Da Lat?"
+      },
+      {
+       "k": "dung",
+       "q": "Tôi nghĩ nơi đó yên bình.",
+       "dung": "I think it’s peaceful.",
+       "sai": [
+        "I think it peaceful.",
+        "I thinks it’s peaceful.",
+        "I’m think it’s peaceful."
+       ],
+       "giai": "I think + it’s + tính từ. Không bỏ ’s được.",
+       "nghia": "Tôi nghĩ nơi đó yên bình.",
+       "en": "I think it’s peaceful."
+      },
+      {
+       "k": "dung",
+       "q": "Từ Hà Nội đến Huế bao xa?",
+       "dung": "How far is it from Ha Noi to Hue?",
+       "sai": [
+        "How far it is from Ha Noi to Hue?",
+        "How far is it from Ha Noi in Hue?",
+        "How far does it from Ha Noi to Hue?"
+       ],
+       "giai": "How far is it from ... to ...",
+       "nghia": "Từ Hà Nội đến Huế bao xa?",
+       "en": "How far is it from Ha Noi to Hue?"
+      },
+      {
+       "k": "dung",
+       "q": "Họ nghĩ những ngọn núi đẹp.",
+       "dung": "They think the mountains are beautiful.",
+       "sai": [
+        "They thinks the mountains are beautiful.",
+        "They think the mountains is beautiful.",
+        "They think the mountains beautiful are."
+       ],
+       "giai": "mountains là số nhiều nên dùng are.",
+       "nghia": "Họ nghĩ những ngọn núi đẹp.",
+       "en": "They think the mountains are beautiful."
+      },
+      {
+       "k": "loi",
+       "q": "She think it’s very cool.",
+       "dung": "think",
+       "sai": [
+        "it’s",
+        "very",
+        "cool"
+       ],
+       "giai": "Với she, động từ thêm s: think sửa thành thinks.",
+       "nghia": "Cô ấy nghĩ nơi đó rất mát mẻ.",
+       "en": "She thinks it’s very cool."
+      },
+      {
+       "k": "loi",
+       "q": "What do he think of Hoi An?",
+       "dung": "do",
+       "sai": [
+        "What",
+        "think",
+        "of"
+       ],
+       "giai": "Với he dùng does: do sửa thành does.",
+       "nghia": "Anh ấy nghĩ gì về Hội An?",
+       "en": "What does he think of Hoi An?"
+      },
+      {
+       "k": "loi",
+       "q": "How often is it from Hue to Da Nang?",
+       "dung": "often",
+       "sai": [
+        "is",
+        "from",
+        "to"
+       ],
+       "giai": "How often hỏi số lần. Hỏi khoảng cách dùng How far: often sửa thành far.",
+       "nghia": "Từ Huế đến Đà Nẵng bao xa?",
+       "en": "How far is it from Hue to Da Nang?"
+      },
+      {
+       "k": "loi",
+       "q": "I think Da Lat are beautiful.",
+       "dung": "are",
+       "sai": [
+        "I",
+        "think",
+        "beautiful"
+       ],
+       "giai": "Đà Lạt là một nơi: are sửa thành is.",
+       "nghia": "Tôi nghĩ Đà Lạt đẹp.",
+       "en": "I think Da Lat is beautiful."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "What do you think of Da Lat?",
+       "dung": "I think it’s beautiful.",
+       "sai": [
+        "I go there by bus.",
+        "It’s about 300 kilometres.",
+        "Yes, I do."
+       ],
+       "giai": "Hỏi ý kiến thì trả lời I think it’s + tính từ.",
+       "nghia": "Bạn nghĩ gì về Đà Lạt? — Tôi nghĩ nơi đó đẹp.",
+       "en": "What do you think of Da Lat? — I think it’s beautiful."
+      },
+      {
+       "k": "dap",
+       "q": "How far is it from Hue to Da Nang?",
+       "dung": "It’s about 100 kilometres.",
+       "sai": [
+        "It’s about ten years old.",
+        "It’s very peaceful.",
+        "You can go by train."
+       ],
+       "giai": "How far cần câu trả lời là số ki-lô-mét.",
+       "nghia": "Từ Huế đến Đà Nẵng bao xa? — Khoảng 100 ki-lô-mét.",
+       "en": "How far is it from Hue to Da Nang? — It’s about 100 kilometres."
+      },
+      {
+       "k": "dap",
+       "q": "What does she think of the waterfall?",
+       "dung": "She thinks it’s fantastic.",
+       "sai": [
+        "I think it’s fantastic.",
+        "She think it’s fantastic.",
+        "She’s at the waterfall."
+       ],
+       "giai": "Hỏi về she nên trả lời She thinks.",
+       "nghia": "Cô ấy nghĩ gì về thác nước? — Cô ấy nghĩ nó thật tuyệt vời.",
+       "en": "What does she think of the waterfall? — She thinks it’s fantastic."
+      },
+      {
+       "k": "dap",
+       "q": "What do they think of the mountains?",
+       "dung": "They think they’re beautiful.",
+       "sai": [
+        "They think it’s Monday.",
+        "They thinks they’re beautiful.",
+        "They climb them every year."
+       ],
+       "giai": "Ý kiến về nhiều ngọn núi: they’re beautiful.",
+       "nghia": "Họ nghĩ gì về những ngọn núi? — Họ nghĩ chúng đẹp.",
+       "en": "What do they think of the mountains? — They think they’re beautiful."
+      },
+      {
+       "k": "dap",
+       "q": "Is it far from here to the beach?",
+       "dung": "No, it’s about one kilometre.",
+       "sai": [
+        "No, it’s very hot.",
+        "Yes, I like the beach.",
+        "No, she isn’t."
+       ],
+       "giai": "Hỏi xa không thì trả lời khoảng cách.",
+       "nghia": "Từ đây đến bãi biển có xa không? — Không, khoảng một ki-lô-mét.",
+       "en": "Is it far from here to the beach? — No, it’s about one kilometre."
+      },
+      {
+       "k": "noi",
+       "q": "Bạn vừa đi Hội An về. Em muốn biết bạn thấy nơi đó thế nào.",
+       "dung": "What do you think of Hoi An?",
+       "sai": [
+        "How far is Hoi An?",
+        "Where is Hoi An?",
+        "How did you get to Hoi An?"
+       ],
+       "giai": "Hỏi ý kiến: What do you think of + nơi?",
+       "nghia": "Bạn nghĩ gì về Hội An?",
+       "en": "What do you think of Hoi An?"
+      },
+      {
+       "k": "noi",
+       "q": "Em muốn biết từ Hà Nội đến Huế bao nhiêu ki-lô-mét.",
+       "dung": "How far is it from Ha Noi to Hue?",
+       "sai": [
+        "How can I get from Ha Noi to Hue?",
+        "How old is Hue?",
+        "What do you think of Hue?"
+       ],
+       "giai": "Hỏi khoảng cách: How far is it from ... to ...",
+       "nghia": "Từ Hà Nội đến Huế bao xa?",
+       "en": "How far is it from Ha Noi to Hue?"
+      },
+      {
+       "k": "noi",
+       "q": "Bạn hỏi ý kiến em về động Phong Nha. Em thấy rất tuyệt.",
+       "dung": "I think it’s fantastic.",
+       "sai": [
+        "I think it’s boring.",
+        "She thinks it’s fantastic.",
+        "It’s about 500 kilometres."
+       ],
+       "giai": "Nói ý kiến của mình: I think it’s + tính từ.",
+       "nghia": "Tôi nghĩ nơi đó thật tuyệt vời.",
+       "en": "I think it’s fantastic."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "ten": "Kỳ nghỉ hè",
+   "phu": "Our summer holiday",
+   "tranh": "bien",
+   "mau": "xanh-duong",
+   "lt": "<div class=\"theory-block\"><div class=\"theory-subtitle\">Thì Tương lai gần (<em>be going to</em>)</div><div class=\"formula\">Khẳng định: S + am/is/are + going to + V nguyên mẫu.</div><div class=\"formula\">Câu hỏi Wh-: Wh + am/is/are + S + going to + V nguyên mẫu?</div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ</span><p><strong>I’m going to join a music club.</strong></p><p><strong>Where are you going to visit this summer? — I’m going to visit Da Nang.</strong></p></div><div class=\"note-box\"><strong>★ Lưu ý:</strong> Chia <strong>am/is/are</strong> theo chủ ngữ (<em>I am, He/She/It is, You/We/They are</em>), động từ sau <strong>going to</strong> giữ <strong>nguyên mẫu</strong>.</div></div>",
+   "phan": [
+    {
+     "ten": "Hiểu nghĩa",
+     "cau": [
+      {
+       "k": "vi",
+       "q": "Where are you going to visit this summer?",
+       "dung": "Mùa hè này bạn định đi thăm nơi nào?",
+       "sai": [
+        "Mùa hè trước bạn đã đi thăm nơi nào?",
+        "Mùa hè này bạn định làm gì?",
+        "Mùa hè này bạn định đi với ai?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "I’m going to join a music club.",
+       "dung": "Tôi định tham gia câu lạc bộ âm nhạc.",
+       "sai": [
+        "Tôi đã tham gia câu lạc bộ âm nhạc.",
+        "Tôi định tham gia câu lạc bộ tiếng Anh.",
+        "Tôi không định tham gia câu lạc bộ âm nhạc."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "What is she going to do?",
+       "dung": "Cô ấy định làm gì?",
+       "sai": [
+        "Cô ấy định đi đâu?",
+        "Cô ấy đã làm gì?",
+        "Cô ấy làm nghề gì?"
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "We’re going to practise swimming.",
+       "dung": "Chúng tôi định tập bơi.",
+       "sai": [
+        "Chúng tôi đã tập bơi.",
+        "Chúng tôi định tập chạy.",
+        "Chúng tôi bơi rất giỏi."
+       ]
+      },
+      {
+       "k": "vi",
+       "q": "He is going to visit his grandparents.",
+       "dung": "Anh ấy định đi thăm ông bà.",
+       "sai": [
+        "Anh ấy đã đi thăm ông bà.",
+        "Anh ấy định đi thăm bạn bè.",
+        "Ông bà định đến thăm anh ấy."
+       ]
+      },
+      {
+       "k": "khi",
+       "q": "I’m going to visit Da Nang.",
+       "dung": "Dự định sắp làm",
+       "sai": [
+        "Đã làm xong",
+        "Đang làm ngay lúc này",
+        "Làm mỗi ngày"
+       ],
+       "giai": "be going to nói về dự định sắp tới.",
+       "nghia": "Tôi định đi thăm Đà Nẵng.",
+       "en": "I’m going to visit Da Nang."
+      },
+      {
+       "k": "khi",
+       "q": "I visited Da Nang.",
+       "dung": "Đã làm xong",
+       "sai": [
+        "Dự định sắp làm",
+        "Đang làm ngay lúc này",
+        "Làm mỗi ngày"
+       ],
+       "giai": "visited có đuôi ed là quá khứ, khác với going to visit.",
+       "nghia": "Tôi đã đi thăm Đà Nẵng.",
+       "en": "I visited Da Nang."
+      },
+      {
+       "k": "dau",
+       "q": "We’re going to swim this summer.",
+       "dung": "this summer",
+       "sai": [
+        "We’re",
+        "going to",
+        "swim"
+       ],
+       "giai": "this summer (mùa hè này) cho biết thời gian.",
+       "nghia": "Mùa hè này chúng tôi định đi bơi.",
+       "en": "We’re going to swim this summer."
+      },
+      {
+       "k": "hieu",
+       "q": "What are you going to do?",
+       "dung": "Hỏi dự định của bạn",
+       "sai": [
+        "Hỏi việc bạn đã làm",
+        "Hỏi nơi bạn đang ở",
+        "Hỏi bạn đi với ai"
+       ],
+       "giai": "are you going to do hỏi dự định làm gì.",
+       "nghia": "Bạn định làm gì?",
+       "en": "What are you going to do?"
+      }
+     ]
+    },
+    {
+     "ten": "Chọn đúng, sửa lỗi",
+     "cau": [
+      {
+       "k": "dung",
+       "q": "Tôi định tham gia câu lạc bộ âm nhạc.",
+       "dung": "I’m going to join a music club.",
+       "sai": [
+        "I going to join a music club.",
+        "I’m going join a music club.",
+        "I’m going to joining a music club."
+       ],
+       "giai": "Đủ ba phần: am + going to + động từ nguyên mẫu.",
+       "nghia": "Tôi định tham gia câu lạc bộ âm nhạc.",
+       "en": "I’m going to join a music club."
+      },
+      {
+       "k": "dung",
+       "q": "Cô ấy định làm gì?",
+       "dung": "What is she going to do?",
+       "sai": [
+        "What she is going to do?",
+        "What does she going to do?",
+        "What is she going to does?"
+       ],
+       "giai": "Đưa is lên trước she để hỏi.",
+       "nghia": "Cô ấy định làm gì?",
+       "en": "What is she going to do?"
+      },
+      {
+       "k": "dung",
+       "q": "Họ định đi thăm Phú Quốc.",
+       "dung": "They are going to visit Phu Quoc.",
+       "sai": [
+        "They is going to visit Phu Quoc.",
+        "They are going to visited Phu Quoc.",
+        "They are go to visit Phu Quoc."
+       ],
+       "giai": "They đi với are, sau going to là visit.",
+       "nghia": "Họ định đi thăm Phú Quốc.",
+       "en": "They are going to visit Phu Quoc."
+      },
+      {
+       "k": "dung",
+       "q": "Mùa hè này bạn định đi đâu?",
+       "dung": "Where are you going to go this summer?",
+       "sai": [
+        "Where do you going to go this summer?",
+        "Where you are going to go this summer?",
+        "Where are you go this summer?"
+       ],
+       "giai": "Where + are + you + going to + go.",
+       "nghia": "Mùa hè này bạn định đi đâu?",
+       "en": "Where are you going to go this summer?"
+      },
+      {
+       "k": "loi",
+       "q": "She are going to practise English.",
+       "dung": "are",
+       "sai": [
+        "going",
+        "practise",
+        "English"
+       ],
+       "giai": "She đi với is: are sửa thành is.",
+       "nghia": "Cô ấy định luyện tập tiếng Anh.",
+       "en": "She is going to practise English."
+      },
+      {
+       "k": "loi",
+       "q": "We’re going to visited Hue.",
+       "dung": "visited",
+       "sai": [
+        "We’re",
+        "going",
+        "Hue"
+       ],
+       "giai": "Sau going to là động từ nguyên mẫu: visited sửa thành visit.",
+       "nghia": "Chúng tôi định đi thăm Huế.",
+       "en": "We’re going to visit Hue."
+      },
+      {
+       "k": "loi",
+       "q": "What do they going to do this summer?",
+       "dung": "do (sau What)",
+       "sai": [
+        "they",
+        "going",
+        "summer"
+       ],
+       "giai": "be going to cần are, không dùng do: What are they going to do?",
+       "nghia": "Mùa hè này họ định làm gì?",
+       "en": "What are they going to do this summer?"
+      },
+      {
+       "k": "loi",
+       "q": "He’s going to joins a summer camp.",
+       "dung": "joins",
+       "sai": [
+        "He’s",
+        "going",
+        "camp"
+       ],
+       "giai": "Sau going to không thêm s: joins sửa thành join.",
+       "nghia": "Anh ấy định tham gia trại hè.",
+       "en": "He’s going to join a summer camp."
+      }
+     ]
+    },
+    {
+     "ten": "Hội thoại",
+     "cau": [
+      {
+       "k": "dap",
+       "q": "What are you going to do this summer?",
+       "dung": "I’m going to join a music club.",
+       "sai": [
+        "I joined a music club.",
+        "Yes, I am.",
+        "I’m a student."
+       ],
+       "giai": "Hỏi dự định thì trả lời I’m going to + động từ.",
+       "nghia": "Mùa hè này bạn định làm gì? — Tôi định tham gia câu lạc bộ âm nhạc.",
+       "en": "What are you going to do this summer? — I’m going to join a music club."
+      },
+      {
+       "k": "dap",
+       "q": "Where is she going to visit?",
+       "dung": "She’s going to visit Nha Trang.",
+       "sai": [
+        "She’s going to swim.",
+        "I’m going to visit Nha Trang.",
+        "Yes, she is."
+       ],
+       "giai": "Where hỏi nơi, she nên trả lời She’s ... + tên nơi.",
+       "nghia": "Cô ấy định đi thăm nơi nào? — Cô ấy định đi thăm Nha Trang.",
+       "en": "Where is she going to visit? — She’s going to visit Nha Trang."
+      },
+      {
+       "k": "dap",
+       "q": "Are you going to travel this summer?",
+       "dung": "Yes, I am.",
+       "sai": [
+        "Yes, I do.",
+        "Yes, I did.",
+        "Yes, you are."
+       ],
+       "giai": "Hỏi Are you thì trả lời Yes, I am.",
+       "nghia": "Mùa hè này bạn định đi du lịch à? — Đúng vậy.",
+       "en": "Are you going to travel this summer? — Yes, I am."
+      },
+      {
+       "k": "dap",
+       "q": "Is he going to join the English club?",
+       "dung": "No, he isn’t.",
+       "sai": [
+        "No, he doesn’t.",
+        "No, he didn’t.",
+        "No, I’m not."
+       ],
+       "giai": "Hỏi Is he thì trả lời No, he isn’t.",
+       "nghia": "Anh ấy định tham gia câu lạc bộ tiếng Anh à? — Không.",
+       "en": "Is he going to join the English club? — No, he isn’t."
+      },
+      {
+       "k": "dap",
+       "q": "What are they going to do at the beach?",
+       "dung": "They’re going to swim.",
+       "sai": [
+        "They swam.",
+        "They’re from Da Nang.",
+        "He’s going to swim."
+       ],
+       "giai": "Hỏi về they và dự định: They’re going to + động từ.",
+       "nghia": "Họ định làm gì ở bãi biển? — Họ định bơi.",
+       "en": "What are they going to do at the beach? — They’re going to swim."
+      },
+      {
+       "k": "noi",
+       "q": "Sắp nghỉ hè. Em muốn biết bạn có dự định gì.",
+       "dung": "What are you going to do this summer?",
+       "sai": [
+        "What did you do last summer?",
+        "How was your summer?",
+        "What are you doing now?"
+       ],
+       "giai": "Hỏi dự định: What are you going to do?",
+       "nghia": "Mùa hè này bạn định làm gì?",
+       "en": "What are you going to do this summer?"
+      },
+      {
+       "k": "noi",
+       "q": "Em kể dự định của mình: hè này đi thăm ông bà.",
+       "dung": "I’m going to visit my grandparents.",
+       "sai": [
+        "I visited my grandparents.",
+        "My grandparents visited me.",
+        "I’m visiting my school now."
+       ],
+       "giai": "Nói dự định của mình: I’m going to + động từ.",
+       "nghia": "Tôi định đi thăm ông bà.",
+       "en": "I’m going to visit my grandparents."
+      },
+      {
+       "k": "noi",
+       "q": "Cô hỏi về bạn Lan. Lan định tập bơi hè này.",
+       "dung": "She’s going to practise swimming.",
+       "sai": [
+        "I’m going to practise swimming.",
+        "She practised swimming.",
+        "She’s going to practise singing."
+       ],
+       "giai": "Nói về Lan dùng She’s going to. swimming là bơi.",
+       "nghia": "Bạn ấy định tập bơi.",
+       "en": "She’s going to practise swimming."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "dang": {
+  "vi": "Câu này nghĩa là gì?",
+  "khi": "Việc này xảy ra khi nào?",
+  "dau": "Từ nào cho biết thời gian hoặc tần suất?",
+  "hieu": "Câu này dùng để làm gì?",
+  "dung": "Câu tiếng Anh nào viết đúng?",
+  "loi": "Tìm từ sai trong câu",
+  "dap": "Chọn câu đáp lại phù hợp",
+  "noi": "Em nên nói thế nào?"
+ }
+}

@@ -1,706 +1,793 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Ngữ pháp Tiếng Anh 5 Global Success — Unit 1–20 (400 câu)</title>
-  <style>
-    :root {
-      --bg: #f3f5fa;
-      --surface: #ffffff;
-      --border: #e2e8f0;
-      --text: #0f172a;
-      --muted: #64748b;
-      --primary: #3b5bdb;
-      --primary-hover: #2f4ac7;
-      --primary-soft: #edf2ff;
-      --success: #0b875b;
-      --success-soft: #e6f7ef;
-      --warn: #b45309;
-      --warn-soft: #fff7e6;
-      --danger: #d93025;
-      --danger-soft: #fdecec;
-      --radius: 16px;
-      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-      padding-bottom: calc(40px + env(safe-area-inset-bottom));
-      -webkit-font-smoothing: antialiased;
-    }
-    a, button {
-      color: inherit;
-      text-decoration: none;
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
-      font-family: inherit;
-    }
-    .hero {
-      background: linear-gradient(135deg, #2b44b8 0%, #3b5bdb 55%, #4c6ef5 100%);
-      color: #fff;
-      padding: 28px 18px 26px;
-      box-shadow: 0 6px 24px rgba(59, 91, 219, 0.25);
-    }
-    .hero-inner { max-width: 1120px; margin: 0 auto; }
-    .hero-badge {
-      display: inline-block;
-      background: rgba(255,255,255,0.18);
-      border: 1px solid rgba(255,255,255,0.28);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 10px;
-      letter-spacing: 0.3px;
-    }
-    .hero h1 {
-      margin: 0 0 8px;
-      font-size: clamp(22px, 4vw, 32px);
-      line-height: 1.25;
-      letter-spacing: -0.3px;
-    }
-    .hero p {
-      margin: 0;
-      font-size: 14.5px;
-      opacity: 0.92;
-      max-width: 740px;
-    }
-    .hero-stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
-    }
-    .hstat {
-      background: rgba(255,255,255,0.16);
-      border: 1px solid rgba(255,255,255,0.24);
-      border-radius: 12px;
-      padding: 8px 14px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-    .container {
-      max-width: 1120px;
-      margin: 20px auto 0;
-      padding: 0 16px;
-    }
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 18px;
-      align-items: center;
-    }
-    .search-input {
-      flex: 1 1 240px;
-      padding: 11px 14px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      font-size: 14px;
-      color: var(--text);
-      outline: none;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
-    }
-    .search-input:focus {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(59, 91, 219, 0.14);
-    }
-    .filter-pills {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .fpill {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: #475569;
-      padding: 8px 13px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .fpill.active {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
-    .term-heading {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin: 22px 2px 12px;
-      gap: 8px;
-    }
-    .term-heading h2 {
-      margin: 0;
-      font-size: 18px;
-      color: #0f172a;
-    }
-    .term-tag {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--primary);
-      background: var(--primary-soft);
-      padding: 3px 10px;
-      border-radius: 999px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 14px;
-    }
-    .card {
-      display: flex;
-      flex-direction: column;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px;
-      box-shadow: var(--shadow);
-      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
-    }
-    .card:hover {
-      transform: translateY(-2px);
-      border-color: #bac8ff;
-      box-shadow: 0 8px 24px rgba(59, 91, 219, 0.12);
-    }
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-    .unit-num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--primary);
-      background: var(--primary-soft);
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-    .status-badge {
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: #f1f5f9;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-    .status-badge.prog { background: var(--primary-soft); color: var(--primary); }
-    .status-badge.good { background: var(--success-soft); color: var(--success); }
-    .status-badge.mid { background: var(--warn-soft); color: var(--warn); }
-    .status-badge.bad { background: var(--danger-soft); color: var(--danger); }
-    .card h3 {
-      margin: 0 0 6px;
-      font-size: 16px;
-      color: #0f172a;
-      line-height: 1.3;
-    }
-    .card p {
-      margin: 0 0 12px;
-      font-size: 13px;
-      color: var(--muted);
-      flex: 1;
-    }
-    .card-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 10px;
-      border-top: 1px dashed var(--border);
-      font-size: 12.5px;
-      font-weight: 700;
-      color: #334155;
-    }
-    .go-link { color: var(--primary); }
-    .reset-wrap {
-      text-align: center;
-      margin-top: 28px;
-    }
-    .btn-reset {
-      border: 1px solid #fecaca;
-      background: #fff;
-      color: var(--danger);
-      padding: 9px 16px;
-      border-radius: 10px;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn-reset:hover { background: var(--danger-soft); }
-    .empty {
-      text-align: center;
-      padding: 28px 16px;
-      color: var(--muted);
-      font-size: 14px;
-      display: none;
-    }
-    @media (max-width: 600px) {
-      .hero { padding: 22px 14px 20px; }
-      .grid { grid-template-columns: 1fr; gap: 11px; }
-      .card { padding: 14px; }
-      .fpill { padding: 7px 11px; font-size: 12.5px; }
-    }
-  </style>
-</head>
-<body>
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="hero-badge">TIẾNG ANH 5 · GLOBAL SUCCESS · HỌC KỲ II</div>
-      <h1>Tổng hợp Ngữ pháp &amp; Trắc nghiệm Unit 11–20</h1>
-      <p>Mỗi Unit được tách thành một trang riêng gọn nhẹ, mở nhanh trên điện thoại: gồm tóm tắt lí thuyết trọng tâm, 10 câu nhận biết, 10 câu sắp xếp từ, chấm điểm &amp; giải thích tiếng Việt, tự động lưu tiến độ.</p>
-      <div class="hero-stats">
-        <span class="hstat">📚 10 Unit (HKII)</span>
-        <span class="hstat">📝 200 câu hỏi</span>
-        <span class="hstat" id="overallDone">Đã làm: 0/200</span>
-        <span class="hstat" id="overallScore">Đúng: 0</span>
-      </div>
-    </div>
-  </header>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Ngữ pháp lớp 5 Unit 11 đến 20</title>
+<meta name="claude:search" content="Trang luyện ngữ pháp tiếng Anh lớp 5 Global Success học kỳ 2, Unit 11 đến Unit 20, trắc nghiệm 4 đáp án trên điện thoại. Mỗi unit đi từng bước: hiểu nghĩa, chọn câu đúng và tìm lỗi sai, rồi dùng trong hội thoại. Có lí thuyết, nghĩa tiếng Việt, giải thích và chế độ làm lại câu sai. English grammar quiz grade 5.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#36b3ee">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#12303d;--soft:#4b6672;--c:#0b78c9;--d:#064a80;--l:#e2f3ff;--sun:#ffd02e;--ok:#0d8f47;--no:#d42e2a}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:#e2f3ff;color:var(--ink);font:500 16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,button,.big{font-family:"Baloo 2","Be Vietnam Pro",system-ui,sans-serif;font-weight:800;line-height:1.1;margin:0}
+p{margin:0}
+button{font-size:18px;color:inherit;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation;text-align:left}
+button:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+svg{display:block}
+#app{height:100%}
+.wrap{max-width:1000px;margin:auto;padding:0 16px}
+.icon{width:46px;height:46px;border-radius:50%;background:#fff;color:var(--d);display:grid;place-items:center;flex:none;box-shadow:0 4px 0 #0002}
+.icon:active{transform:translateY(3px);box-shadow:none}
+.icon svg{width:24px;height:24px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:10px 18px;border-radius:18px;background:var(--c);color:#fff;box-shadow:0 5px 0 var(--d);text-align:center;transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translateY(5px);box-shadow:0 0 0 var(--d)}
+.btn.alt{background:#fff;color:var(--d);box-shadow:0 5px 0 #b9ccd6}
+.btn.sun{background:var(--sun);color:#4a3200;box-shadow:0 5px 0 #c99400}
+.btn svg{width:24px;height:24px;flex:none}
+.stack{display:grid;gap:14px}
 
-  <main class="container">
-    <div class="controls">
-      <input type="search" id="searchInput" class="search-input" placeholder="Tìm Unit hoặc chủ điểm ngữ pháp (vd: Tet, should, going to, Unit 11...)" aria-label="Tìm kiếm Unit" />
-    </div>
+/* trang chủ */
+.hero{position:relative;height:min(46vh,380px);min-height:310px;background:linear-gradient(#36b3ee,#a5e4fb);overflow:hidden}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .top{position:relative;display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding-top:18px}
+.tools{display:flex;gap:10px;flex:none}
+.hero h1{font-size:clamp(34px,9vw,52px);color:#062f47;max-width:8em}
+.hero .stat{margin-top:8px;color:#062f47;font-weight:600}
+.balloon{animation:float 6s ease-in-out infinite alternate}
+.cloud{animation:drift 14s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(8px,-14px)}}
+@keyframes drift{to{transform:translateX(40px)}}
+main.wrap{padding-top:18px;padding-bottom:36px}
+.strip{display:flex;align-items:center;gap:14px;border-radius:22px;padding:14px 16px;background:#fff;width:100%;margin-bottom:14px;box-shadow:0 5px 0 #b9d9ea}
+.strip:active{transform:translateY(4px);box-shadow:none}
+.strip b{display:block;font:800 20px/1.2 "Baloo 2",sans-serif}.strip small{font:500 14px/1.4 "Be Vietnam Pro",sans-serif;color:var(--soft);display:block}
+.strip .n{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;flex:none;font-size:24px;background:var(--no);color:#fff}
+.strip .n svg{width:28px;height:28px}
+.units{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.unit{position:relative;height:196px;border-radius:26px;overflow:hidden;background:var(--c);color:#fff;box-shadow:0 7px 0 var(--d);animation:rise .5s both cubic-bezier(.2,1.4,.4,1);transition:transform .1s}
+.unit:active{transform:translateY(6px) scale(.99);box-shadow:0 1px 0 var(--d)}
+.unit>svg{position:absolute;inset:0;width:100%;height:100%}
+.unit .foot{position:absolute;inset:auto 0 0;background:var(--d);padding:10px 16px 12px}
+.unit h2{font-size:23px}
+.unit small{font:500 14px/1.4 "Be Vietnam Pro",sans-serif}
+.unit .row{display:flex;justify-content:space-between;gap:8px;margin-top:2px}
+.tag{position:absolute;left:14px;top:14px;background:#fff;color:var(--d);border-radius:16px;padding:8px 16px 4px;font:800 32px/1 "Baloo 2",sans-serif;box-shadow:0 4px 0 #0002}
+.bar{height:8px;border-radius:8px;background:#fff4;overflow:hidden;margin-top:7px}
+.bar i{display:block;height:100%;width:100%;border-radius:8px;background:var(--sun);transform-origin:left;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+@keyframes rise{from{transform:translateY(30px) scale(.95);opacity:0}}
+footer{margin-top:28px;font-size:13px;color:var(--soft)}footer summary{cursor:pointer;min-height:44px;padding:10px 0}footer a{color:#064a80}
 
-    <div id="termContainer"></div>
-    <div class="empty" id="emptyMsg">Không tìm thấy Unit phù hợp với từ khóa.</div>
+/* trang unit */
+.uhead{position:relative;height:300px;background:var(--c);overflow:hidden;color:#fff}
+.uhead>svg{position:absolute;inset:0;width:100%;height:100%}
+.uhead .nav{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.uhead .ttl{position:absolute;inset:auto 0 0;background:var(--d);padding:12px 0}
+.uhead h1{font-size:clamp(24px,6.6vw,36px)}.uhead h1 b{display:block;font-size:clamp(46px,13vw,68px);line-height:.95;color:var(--sun)}
+.narrow{max-width:560px}
+.path{position:relative;margin:14px 0 8px}
+.path>svg{position:absolute;inset:0;width:100%;height:100%}
+.node{position:relative;display:flex;align-items:center;gap:14px;width:100%;height:124px}
+.node.r{flex-direction:row-reverse;text-align:right}
+.disc{width:86px;height:80px;border-radius:50%;background:#fff;color:var(--c);display:grid;place-items:center;font-size:36px;box-shadow:0 8px 0 #b9ccd6;flex:none;margin:0 6%;transition:transform .1s}
+.last svg{width:42px;height:42px}
+.done .disc{background:var(--c);color:#fff;box-shadow:0 8px 0 var(--d)}
+.next .disc{background:var(--sun);color:#4a3200;box-shadow:0 8px 0 #c99400;animation:pulse 1.3s ease-in-out infinite alternate}
+.node:active .disc{transform:translateY(7px);box-shadow:none}
+@keyframes pulse{to{transform:scale(1.09)}}
+.node b{display:block;font-size:22px}.node small{font:500 14px/1.4 "Be Vietnam Pro",sans-serif;color:var(--soft);display:block}
+.nbox{position:relative}
+.nbox.bad .lbl{align-self:flex-start;margin-top:2px}
+.redo{position:absolute;bottom:0;left:calc(12% + 100px);min-height:44px;padding:4px 16px 2px;border-radius:15px;background:var(--no);color:#fff;font-size:17px;box-shadow:0 4px 0 #8b1512;display:flex;align-items:center;gap:7px}
+.nbox.r .redo{left:auto;right:calc(12% + 100px)}
+.redo:active{transform:translateY(4px);box-shadow:none}.redo svg{width:19px;height:19px}
+.lbl{background:var(--l);padding:4px 6px;border-radius:12px}
+.stars{display:inline-flex;gap:3px}.stars svg{width:22px;height:22px;fill:#b7c8d1}.stars .on{fill:#f5b400}
+.finish{background:var(--d);color:#fff;border-radius:24px;padding:20px;margin:16px 0}
+.finish h2{font-size:26px}.finish p{margin:6px 0 16px}
+.w{display:flex;align-items:center;gap:12px;padding:9px 12px;background:#fff;border-radius:14px;margin-bottom:6px}
+.w div{flex:1}.w b{font-weight:600}.w small{display:block;font-size:14px;color:var(--soft)}
+.w em{font:600 13px "Be Vietnam Pro",sans-serif;color:var(--no);flex:none}.w em.k{color:var(--ok)}
+.w .icon{width:44px;height:44px;background:var(--l);box-shadow:none}
 
-    <div class="reset-wrap">
-      <button type="button" class="btn-reset" id="btnResetAll">Xóa toàn bộ tiến độ đã lưu</button>
-    </div>
-  </main>
+/* làm bài */
+.quiz{position:relative;min-height:100%;display:flex;flex-direction:column;background:var(--l);overflow:hidden}
+.stage{position:relative;flex:1 1 44%;min-height:270px;background:var(--c);display:flex;flex-direction:column}
+.stage>svg{position:absolute;inset:0;width:100%;height:100%}
+.qtop{position:relative;display:flex;align-items:center;gap:12px;padding-top:12px;margin-bottom:84px;width:100%}
+.prog{flex:1;height:18px;border-radius:12px;background:#fff;padding:3px;overflow:hidden}
+.prog i{display:block;height:100%;border-radius:9px;background:#f5a800;transform-origin:left;transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.count{background:#fff;color:var(--d);border-radius:12px;padding:6px 10px 3px;font-size:17px}
+.card{position:relative;margin:auto 16px 30px;align-self:center;width:calc(100% - 32px);max-width:528px;background:#fff;border-radius:28px;padding:22px 18px 18px;text-align:center;box-shadow:0 8px 0 var(--d);animation:flip .38s cubic-bezier(.2,1.3,.4,1)}
+@keyframes flip{from{transform:translateX(60px) rotate(4deg);opacity:0}}
+.card p{color:var(--soft);font-size:15px}
+.card h1{font-size:clamp(28px,8.5vw,42px);margin:8px 0 6px;overflow-wrap:break-word}
+.card h1.m{font-size:clamp(23px,6.6vw,34px);line-height:1.2}.card h1.s{font-size:clamp(20px,5.7vw,28px);line-height:1.25}
+.card u{display:inline-block;width:2.6em;border-bottom:4px solid var(--c);text-decoration:none;margin:0 .1em}
+.unit .b0{display:none}.uhead .bub{transform:translateY(34px)}
+.lt{background:#fff;border-radius:18px;padding:14px;margin-bottom:12px;font-size:15px}.lt h3{font-size:21px;color:var(--d);margin-bottom:6px}
+.theory-subtitle{font-weight:600;margin-top:10px}.formula{background:var(--l);border-radius:12px;padding:8px 12px;margin-top:6px;font-weight:600;color:var(--d)}
+.example-box,.note-box{margin-top:8px}.example-box p{margin-top:2px}.example-box strong{font-weight:500}.example-tag{font-weight:600;color:var(--ok)}.note-box{background:#fff6d1;border-radius:12px;padding:8px 12px}
+.card .icon{margin:auto;background:var(--l);box-shadow:none}
+.bird{position:absolute;width:92px;height:92px;right:18px;top:-78px;transform-origin:50% 100%;animation:bob 1.6s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(3px) rotate(-3deg)}}
+.bird.yes{animation:jump .5s ease-out 2}.bird.nah{animation:sad .6s both}
+@keyframes jump{40%{transform:translateY(-26px) scale(1.06,.98)}}
+@keyframes sad{30%{transform:rotate(14deg)}60%{transform:rotate(-10deg)}to{transform:scale(1.05,.86)}}
+.bird .wing{transform-origin:64px 52px}.bird.yes .wing{animation:flap .16s linear 6 alternate}
+@keyframes flap{to{transform:rotate(-75deg)}}
+.bird .sadeye{display:none}.bird.nah .sadeye{display:block}.bird.nah .eye{display:none}
+.combo{position:absolute;left:18px;top:-46px;background:var(--sun);color:#4a3200;padding:7px 14px 4px;border-radius:14px;font-size:19px;animation:pop .4s cubic-bezier(.2,2,.4,1);transform:rotate(-5deg)}
+@keyframes pop{from{transform:scale(0) rotate(-20deg)}}
+.answers{flex:0 0 auto;display:grid;gap:11px;padding:20px 16px 26px;width:100%;max-width:560px;margin:0 auto}
+.ans{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 14px;border-radius:18px;background:#fff;box-shadow:0 5px 0 #b9ccd6;font:600 17px/1.3 "Be Vietnam Pro",sans-serif;animation:rise .35s both cubic-bezier(.2,1.3,.4,1);width:100%}
+.ans i{font:800 18px/34px "Baloo 2",sans-serif;width:34px;height:34px;border-radius:11px;background:var(--l);color:var(--d);text-align:center;flex:none}
+.ans:active{transform:translateY(4px);box-shadow:none}
+.ans.ok{background:var(--ok);color:#fff;box-shadow:0 5px 0 #075b2c;animation:win .45s}
+.ans.no{background:var(--no);color:#fff;box-shadow:0 5px 0 #8b1512;animation:shake .4s}
+.ans.dim{opacity:.45;animation:none}
+.ans.ok i,.ans.no i{background:#fff;color:var(--ink)}
+@keyframes win{40%{transform:scale(1.05)}}
+@keyframes shake{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+.sheet{position:fixed;inset:auto 0 0;background:#fff;border-radius:26px 26px 0 0;padding:18px 16px 20px;box-shadow:0 -6px 0 var(--no);animation:up .3s cubic-bezier(.2,1.2,.4,1);z-index:3}
+@keyframes up{from{transform:translateY(100%)}}
+.sheet>div{max-width:528px;margin:auto}.sheet .t{color:var(--no);font-size:20px}
+.sheet.yes{box-shadow:0 -6px 0 var(--ok)}.sheet.yes .t{color:var(--ok)}.sheet .ng{color:var(--ink);font-weight:600}.sheet .a p+p{margin-top:4px;font-size:15px;color:var(--soft)}.w small.ng{color:var(--ink)}
+.sheet .a{display:flex;align-items:center;gap:12px;margin:8px 0 14px}.sheet .a div{flex:1}.sheet .a b{font:800 23px/1.2 "Baloo 2",sans-serif;display:block}
 
-  <script>
-    const STORAGE_KEY = "tieng_anh_5_global_success_u1_20_v1";
-    const UNITS = [
-  {
-    "id": 11,
-    "termCode": "HKII",
-    "title": "Unit 11: Family time",
-    "shortTitle": "Family time",
-    "desc": "Câu hỏi Quá khứ đơn: Did + S + V? / What did + S + do?",
-    "href": "unit-11.html",
-    "ansKeys": [
-      0,
-      2,
-      3,
-      0,
-      1,
-      1,
-      0,
-      2,
-      3,
-      0,
-      0,
-      1,
-      1,
-      2,
-      2,
-      2,
-      3,
-      1,
-      3,
-      3
-    ]
-  },
-  {
-    "id": 12,
-    "termCode": "HKII",
-    "title": "Unit 12: Our Tet holiday",
-    "shortTitle": "Our Tet holiday",
-    "desc": "Thì Tương lai đơn (will / won't / Will + S + V?)",
-    "href": "unit-12.html",
-    "ansKeys": [
-      1,
-      3,
-      1,
-      3,
-      2,
-      3,
-      3,
-      1,
-      1,
-      2,
-      0,
-      0,
-      2,
-      1,
-      0,
-      2,
-      0,
-      2,
-      3,
-      0
-    ]
-  },
-  {
-    "id": 13,
-    "termCode": "HKII",
-    "title": "Unit 13: Our special days",
-    "shortTitle": "Our special days",
-    "desc": "Wh + will + S + V? & giới từ dịp lễ (on + Day / at)",
-    "href": "unit-13.html",
-    "ansKeys": [
-      1,
-      3,
-      3,
-      1,
-      0,
-      0,
-      2,
-      3,
-      2,
-      2,
-      0,
-      1,
-      2,
-      2,
-      1,
-      1,
-      0,
-      3,
-      0,
-      3
-    ]
-  },
-  {
-    "id": 14,
-    "termCode": "HKII",
-    "title": "Unit 14: Staying healthy",
-    "shortTitle": "Staying healthy",
-    "desc": "Hiện tại đơn: How do/does ... stay healthy? / How often ...?",
-    "href": "unit-14.html",
-    "ansKeys": [
-      0,
-      3,
-      2,
-      3,
-      0,
-      3,
-      1,
-      2,
-      3,
-      1,
-      3,
-      1,
-      0,
-      1,
-      2,
-      0,
-      1,
-      2,
-      0,
-      2
-    ]
-  },
-  {
-    "id": 15,
-    "termCode": "HKII",
-    "title": "Unit 15: Our health",
-    "shortTitle": "Our health",
-    "desc": "What's the matter? & lời khuyên với should / shouldn't",
-    "href": "unit-15.html",
-    "ansKeys": [
-      1,
-      0,
-      0,
-      0,
-      2,
-      1,
-      3,
-      2,
-      1,
-      2,
-      2,
-      3,
-      3,
-      1,
-      0,
-      2,
-      3,
-      3,
-      1,
-      0
-    ]
-  },
-  {
-    "id": 16,
-    "termCode": "HKII",
-    "title": "Unit 16: Seasons and the weather",
-    "shortTitle": "Seasons & weather",
-    "desc": "How's the weather in ...? & trang phục theo mùa (wear in ...)",
-    "href": "unit-16.html",
-    "ansKeys": [
-      2,
-      2,
-      1,
-      2,
-      1,
-      2,
-      0,
-      0,
-      1,
-      0,
-      2,
-      3,
-      3,
-      3,
-      1,
-      3,
-      3,
-      0,
-      1,
-      0
-    ]
-  },
-  {
-    "id": 17,
-    "termCode": "HKII",
-    "title": "Unit 17: Stories for children",
-    "shortTitle": "Stories for children",
-    "desc": "Nhân vật chính (Who is/are...?) & How did + S + V?",
-    "href": "unit-17.html",
-    "ansKeys": [
-      0,
-      1,
-      1,
-      2,
-      3,
-      0,
-      3,
-      0,
-      3,
-      2,
-      0,
-      1,
-      1,
-      2,
-      3,
-      0,
-      1,
-      2,
-      3,
-      2
-    ]
-  },
-  {
-    "id": 18,
-    "termCode": "HKII",
-    "title": "Unit 18: Means of transport",
-    "shortTitle": "Means of transport",
-    "desc": "Where do/does ... want to visit? & How can I get to ...?",
-    "href": "unit-18.html",
-    "ansKeys": [
-      1,
-      3,
-      1,
-      1,
-      2,
-      2,
-      3,
-      3,
-      0,
-      0,
-      3,
-      0,
-      1,
-      2,
-      2,
-      1,
-      0,
-      0,
-      3,
-      2
-    ]
-  },
-  {
-    "id": 19,
-    "termCode": "HKII",
-    "title": "Unit 19: Places of interest",
-    "shortTitle": "Places of interest",
-    "desc": "What do/does ... think of ...? & How far is it from ... to ...?",
-    "href": "unit-19.html",
-    "ansKeys": [
-      1,
-      0,
-      3,
-      0,
-      2,
-      0,
-      0,
-      0,
-      3,
-      3,
-      2,
-      1,
-      3,
-      2,
-      1,
-      3,
-      2,
-      1,
-      1,
-      2
-    ]
-  },
-  {
-    "id": 20,
-    "termCode": "HKII",
-    "title": "Unit 20: Our summer holiday",
-    "shortTitle": "Our summer holiday",
-    "desc": "Thì Tương lai gần (be going to + V nguyên mẫu)",
-    "href": "unit-20.html",
-    "ansKeys": [
-      0,
-      2,
-      3,
-      2,
-      1,
-      1,
-      3,
-      2,
-      2,
-      0,
-      2,
-      3,
-      3,
-      0,
-      3,
-      1,
-      0,
-      0,
-      1,
-      1
-    ]
-  }
-];
+/* danh sách câu */
+#lst{padding:0;margin:auto auto 0;width:100%;max-width:560px;height:88vh;height:88dvh;max-height:none;border-radius:26px 26px 0 0;background:var(--l);overflow:hidden}
+#lst[open]{display:flex;flex-direction:column;animation:up .32s cubic-bezier(.2,1.15,.4,1)}
+#lst header{display:flex;align-items:center;gap:12px;padding:16px 16px 10px;background:var(--d);color:#fff}#lst header h2{flex:1;font-size:23px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:0 16px 14px;background:var(--d);flex:none;scrollbar-width:none}
+.tabs button{flex:none;min-height:44px;padding:4px 16px;border-radius:14px;background:#fff;color:var(--d);font-size:16px}.tabs [aria-pressed=true]{background:var(--sun);color:#4a3200}
+#lstW{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px 16px}
+[hidden]{display:none!important}
+#lstBad{background:var(--no);color:#fff;box-shadow:0 5px 0 #8b1512}
+#lst footer{margin:0;padding:12px 16px 20px;background:#fff}
+.bubble{position:absolute;right:16px;bottom:-24px;height:46px;padding:4px 16px 2px 12px;border-radius:24px 24px 6px 24px;background:var(--sun);color:#4a3200;display:flex;align-items:center;gap:7px;font-size:17px;box-shadow:0 4px 0 #c99400;animation:bob 1.4s ease-in-out infinite alternate;z-index:2}
+.bubble svg{width:22px;height:22px}
 
-    function loadState() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        return raw ? JSON.parse(raw) : { answers: {}, submitted: {} };
-      } catch (e) {
-        return { answers: {}, submitted: {} };
-      }
-    }
+/* kết quả */
+.result{min-height:100%;background:var(--c);color:#fff;position:relative;overflow:hidden}
+.result>svg{position:absolute;inset:0 0 auto;width:100%;height:330px}
+.result .in{position:relative;padding:26px 16px 32px;max-width:560px;margin:auto}
+.panel{background:#fff;color:var(--ink);border-radius:28px;padding:22px 18px;box-shadow:0 8px 0 var(--d);margin-top:120px;position:relative;text-align:center;margin-bottom:24px}
+.panel .bird{width:120px;height:120px;top:-104px;right:calc(50% - 60px)}
+.panel h1{font-size:32px}
+.bigstars{display:flex;justify-content:center;gap:8px;margin:12px 0}
+.bigstars svg{width:66px;height:66px;fill:#d3dfe5}.bigstars svg:nth-child(2){transform:translateY(-10px) scale(1.15)}
+.bigstars .on{fill:#ffc21a;stroke:#d99a00;stroke-width:.8;animation:starin .55s both cubic-bezier(.2,1.8,.4,1)}
+@keyframes starin{from{transform:scale(0) rotate(-140deg)}}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.nums b{display:block;font:800 30px/1.1 "Baloo 2",sans-serif;color:var(--d)}.nums span{font-size:14px;color:var(--soft)}
+.miss{text-align:left;margin-top:16px}.miss h3{font-size:19px;margin-bottom:6px}.miss .w{background:var(--l)}
+dialog{border:0;border-radius:26px;padding:24px 20px;width:min(92vw,400px);color:var(--ink)}dialog::backdrop{background:#062f47b0}
+dialog h2{font-size:25px}dialog p{margin:8px 0 18px}
+/* hướng dẫn lần đầu */
+#tour{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border-radius:0;background:none;overflow:hidden}
+#tour::backdrop{background:none}
+.unit,.node,.tools .icon,#lstW .icon{scroll-margin-top:24px}
+.hole{position:absolute;left:50%;top:40%;width:0;height:0;border-radius:24px;box-shadow:0 0 0 200vmax #03141ee0;transition:box-shadow .25s}
+.hole.on{outline:4px solid var(--sun)!important;outline-offset:0!important;animation:ring .8s ease-in-out infinite alternate}
+.hole:disabled{cursor:default;animation:none}
+.hole.nudge{animation:shake .4s}
+#tour.clear .hole{box-shadow:none}
+@keyframes ring{to{outline-width:8px}}
+#tour.scan .hole.on,#tour.scan #hand.on{transition:top .19s ease-out,left .19s ease-out}
+#lstW.scan{padding-bottom:300px}
+.w.hit{background:#ffe88a;animation:found .5s cubic-bezier(.2,1.8,.4,1)}
+@keyframes found{40%{transform:scale(1.06)}}
+#hand{position:absolute;width:58px;height:64px;pointer-events:none;visibility:hidden}
+#hand.on{visibility:visible;animation:tap .7s ease-in-out infinite alternate}
+#hand.down.on{animation-name:tapd}
+@keyframes tap{from{transform:translateY(12px)}to{transform:translateY(-5px)}}
+@keyframes tapd{from{transform:translateY(-12px) rotate(180deg)}to{transform:translateY(5px) rotate(180deg)}}
+.tip{position:absolute;left:16px;right:16px;max-width:460px;margin:auto;background:#fff;border-radius:24px;padding:16px;visibility:hidden}
+.tip.on{visibility:visible;animation:pop .35s cubic-bezier(.2,1.4,.4,1)}
+.tip .say{display:flex;gap:12px;align-items:center}.tip .bird{position:static;width:68px;height:68px;flex:none}
+.tip h2{font-size:22px}.tip p{margin:4px 0 0;font-size:16px;line-height:1.45}
+.tip .go{display:flex;align-items:center;gap:12px;margin-top:14px}.tip .go .btn{width:auto;flex:1;min-height:50px}
+.tip .skip{min-height:48px;padding:0 8px;font:600 15px "Be Vietnam Pro",sans-serif;color:var(--soft);text-decoration:underline;text-underline-offset:3px}
+.tip .go .step{margin-left:auto}.tip .step{font-size:14px;color:var(--soft);font-weight:600}
 
-    let termFilter = "all";
-    let searchQuery = "";
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+@media(min-width:700px){.answers{grid-template-columns:1fr 1fr;max-width:760px}.uhead{height:360px}}
+@media(max-height:640px){.stage{min-height:225px}.answers{gap:8px;padding:12px 16px 16px}.ans{min-height:50px}.card{padding:14px}}
+#hand.down{transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="app"></div><canvas id="fx"></canvas>
+<dialog id="dlg"><h2 id="dlgT"></h2><p id="dlgP"></p><div class="stack"><button class="btn" id="dlgY"></button><button class="btn alt" id="dlgN">Để sau</button></div></dialog>
+<dialog id="tour" aria-labelledby="tourT"><button class="hole" id="hole"></button><section class="tip" id="tip"></section><svg id="hand" viewBox="0 0 58 64" aria-hidden="true"><path d="M23 6c0-7 11-7 11 0v20c1-4 9-4 9 1 1-3 8-2 8 3 1-2 6-1 6 4v10c0 12-7 19-19 19h-5c-7 0-11-3-15-9L4 38c-3-5 4-10 8-5l11 10z" fill="#ffd9b8" stroke="#12303d" stroke-width="3" stroke-linejoin="round"/><path d="M34 26v9M43 28v8M51 31v7" stroke="#12303d" stroke-width="2.6" stroke-linecap="round"/></svg></dialog>
+<dialog id="lst" aria-labelledby="lstT"><header><h2 id="lstT"></h2><button class="icon" data-a="shut" id="lstX" aria-label="Đóng danh sách"></button></header><div class="tabs" id="lstTabs"></div><div id="lstW"></div><footer class="stack"><button class="btn alt" id="lstBad" data-a="bad" hidden></button><button class="btn" id="lstGo"></button></footer></dialog>
+<script>
+// Mỗi câu: [dạng, câu hỏi, câu/từ đầy đủ, giải thích hoặc nghĩa của từ, nghĩa cả câu, đáp án đúng, 3 đáp án sai (từ vựng thì không có, trang tự chọn)]
+const CFG={"khoa": "nguphap5-11-20-v2", "tieng": "en-US", "giong": [], "dang": {"nb": "Chọn đáp án đúng vào chỗ trống", "sx": "Sắp xếp thành câu đúng", "vi": "Câu này nghĩa là gì?", "hoi": "Chọn đáp án đúng", "khi": "Việc này xảy ra khi nào?", "dau": "Từ nào cho biết thời gian hoặc tần suất?", "hieu": "Câu này dùng để làm gì?", "dung": "Câu tiếng Anh nào viết đúng?", "loi": "Tìm từ sai trong câu", "dap": "Chọn câu đáp lại phù hợp", "noi": "Em nên nói thế nào?"}};
+const RAW=[
+ {n:11,t:"Thời gian bên gia đình",e:"Family time",c:"#0b78c9",d:"#064a80",l:"#e0f2ff",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Câu hỏi Yes/No ở thì Quá khứ đơn<\/div><div class=\"formula\">Did + S + V nguyên thể? → Yes, S did. / No, S didn’t.<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>Did you take a boat trip around the bay? — Yes, I did.<\/strong><\/p><\/div><div class=\"theory-subtitle\">2. Câu hỏi sử dụng từ để hỏi (What)<\/div><div class=\"formula\">What did + S + do + in ...? → S + V quá khứ.<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>What did your family do in Bangkok? — We bought souvenirs and had delicious food.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Cả hai cấu trúc trên đều dùng được cho <strong>mọi chủ ngữ<\/strong>, vì ở thì Quá khứ đơn chỉ có 1 trợ động từ duy nhất là <strong>did<\/strong>.<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "Did you go to the beach last weekend?", "Did you go to the beach last weekend?", "Cuối tuần trước bạn có đi biển không?", "", "Cuối tuần trước bạn có đi biển không?", "Cuối tuần này bạn sẽ đi biển chứ?", "Cuối tuần nào bạn cũng đi biển à?", "Cuối tuần trước bạn đi biển với ai?"],
+   ["vi", "What did your family do in Ha Long Bay?", "What did your family do in Ha Long Bay?", "Gia đình bạn đã làm gì ở vịnh Hạ Long?", "", "Gia đình bạn đã làm gì ở vịnh Hạ Long?", "Gia đình bạn sẽ làm gì ở vịnh Hạ Long?", "Gia đình bạn đã đến vịnh Hạ Long khi nào?", "Gia đình bạn có thích vịnh Hạ Long không?"],
+   ["vi", "We bought souvenirs in Bangkok.", "We bought souvenirs in Bangkok.", "Chúng tôi đã mua quà lưu niệm ở Băng Cốc.", "", "Chúng tôi đã mua quà lưu niệm ở Băng Cốc.", "Chúng tôi đã ăn hải sản ở Băng Cốc.", "Chúng tôi sẽ mua quà lưu niệm ở Băng Cốc.", "Họ đã bán quà lưu niệm ở Băng Cốc."],
+   ["vi", "She didn’t swim in the sea.", "She didn’t swim in the sea.", "Cô ấy đã không bơi ở biển.", "", "Cô ấy đã không bơi ở biển.", "Cô ấy không biết bơi.", "Cô ấy đã bơi ở biển.", "Cô ấy sẽ không bơi ở biển."],
+   ["vi", "They took a boat trip around the bay.", "They took a boat trip around the bay.", "Họ đã đi thuyền quanh vịnh.", "", "Họ đã đi thuyền quanh vịnh.", "Họ đã đi bộ quanh vịnh.", "Họ sẽ đi thuyền quanh vịnh.", "Họ đã chụp ảnh quanh vịnh."],
+   ["khi", "Did you swim in the sea?", "Did you swim in the sea?", "Did ở đầu câu cho biết đang hỏi về việc đã qua.", "Bạn có bơi ở biển không?", "Đã xảy ra rồi", "Đang xảy ra", "Sắp xảy ra", "Lặp lại mỗi ngày"],
+   ["khi", "We buy souvenirs every summer.", "We buy souvenirs every summer.", "every summer là mùa hè nào cũng vậy, nên dùng buy, không dùng bought.", "Mùa hè nào chúng tôi cũng mua quà lưu niệm.", "Lặp lại mỗi năm", "Đã xảy ra một lần", "Đang xảy ra", "Sẽ xảy ra một lần"],
+   ["dau", "My family collected seashells yesterday.", "My family collected seashells yesterday.", "yesterday (hôm qua) cho biết việc đã xảy ra.", "Hôm qua gia đình tôi đã nhặt vỏ sò.", "yesterday", "My family", "collected", "seashells"],
+   ["hieu", "What did your family do in Bangkok?", "What did your family do in Bangkok?", "What ... do hỏi về hoạt động: làm gì.", "Gia đình bạn đã làm gì ở Băng Cốc?", "Hỏi gia đình bạn đã làm gì", "Hỏi gia đình bạn đã đi đâu", "Hỏi gia đình bạn đi khi nào", "Hỏi gia đình bạn đi với ai"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Bạn có chụp ảnh trên bãi biển không?", "Did you take photos on the beach?", "Did đã chỉ quá khứ rồi, động từ sau đó giữ nguyên: take.", "Bạn có chụp ảnh trên bãi biển không?", "Did you take photos on the beach?", "Did you took photos on the beach?", "Do you took photos on the beach?", "Did you taking photos on the beach?"],
+   ["dung", "Họ đã mua quà lưu niệm.", "They bought souvenirs.", "buy là động từ bất quy tắc, quá khứ là bought.", "Họ đã mua quà lưu niệm.", "They bought souvenirs.", "They buyed souvenirs.", "They did bought souvenirs.", "They buying souvenirs."],
+   ["dung", "Bố mẹ bạn đã làm gì ở Nha Trang?", "What did your parents do in Nha Trang?", "Thứ tự: What + did + người + do.", "Bố mẹ bạn đã làm gì ở Nha Trang?", "What did your parents do in Nha Trang?", "What did your parents did in Nha Trang?", "What your parents did do in Nha Trang?", "What do your parents did in Nha Trang?"],
+   ["dung", "Cô ấy đã không ăn hải sản.", "She didn’t eat seafood.", "Phủ định quá khứ: didn’t + động từ nguyên mẫu.", "Cô ấy đã không ăn hải sản.", "She didn’t eat seafood.", "She didn’t ate seafood.", "She not ate seafood.", "She doesn’t ate seafood."],
+   ["loi", "Did they went to Ha Long Bay?", "Did they go to Ha Long Bay?", "Sau Did dùng động từ nguyên mẫu: went sửa thành go.", "Họ có đi vịnh Hạ Long không?", "went", "they", "to", "Bay"],
+   ["loi", "We eat delicious food yesterday.", "We ate delicious food yesterday.", "yesterday là hôm qua nên eat sửa thành ate.", "Hôm qua chúng tôi đã ăn đồ ăn ngon.", "eat", "We", "delicious", "food"],
+   ["loi", "What did he does in Da Nang?", "What did he do in Da Nang?", "Sau did + người, dùng do cho mọi người: does sửa thành do.", "Anh ấy đã làm gì ở Đà Nẵng?", "does", "What", "he", "in"],
+   ["loi", "She didn’t took many photos.", "She didn’t take many photos.", "Sau didn’t dùng động từ nguyên mẫu: took sửa thành take.", "Cô ấy đã không chụp nhiều ảnh.", "took", "She", "many", "photos"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "Did you take a boat trip?", "Did you take a boat trip? — Yes, I did. It was fun.", "Hỏi bằng Did thì trả lời bằng did hoặc didn’t.", "Bạn có đi thuyền không? — Có. Vui lắm.", "Yes, I did. It was fun.", "Yes, I do. It is fun.", "I’m taking a photo.", "No, I don’t."],
+   ["dap", "What did you do in Nha Trang?", "What did you do in Nha Trang? — I swam in the sea.", "Hỏi đã làm gì thì kể việc đã làm, không trả lời Yes hay No.", "Bạn đã làm gì ở Nha Trang? — Tôi đã bơi ở biển.", "I swam in the sea.", "Yes, I did.", "I swim every day.", "It’s in Viet Nam."],
+   ["dap", "Did your mother buy souvenirs?", "Did your mother buy souvenirs? — No, she didn’t.", "Hỏi về your mother nên trả lời she, và giữ did.", "Mẹ bạn có mua quà lưu niệm không? — Không.", "No, she didn’t.", "No, she doesn’t.", "No, she wasn’t.", "No, I didn’t."],
+   ["dap", "What did they do on the beach?", "What did they do on the beach? — They collected seashells.", "did hỏi việc đã qua nên câu trả lời dùng quá khứ: collected.", "Họ đã làm gì trên bãi biển? — Họ đã nhặt vỏ sò.", "They collected seashells.", "They are on the beach.", "They will collect seashells.", "They like the beach."],
+   ["dap", "Did Nam and Mai eat seafood?", "Did Nam and Mai eat seafood? — Yes, they did.", "Nam and Mai là hai người nên dùng they.", "Nam và Mai có ăn hải sản không? — Có.", "Yes, they did.", "Yes, he did.", "Yes, they do.", "Yes, they are."],
+   ["noi", "Bạn vừa đi Huế về. Em muốn biết bạn đã làm gì ở đó.", "What did you do in Hue?", "Chuyến đi đã xong nên hỏi bằng did.", "Bạn đã làm gì ở Huế?", "What did you do in Hue?", "What do you do in Hue?", "When did you go to Hue?", "What will you do in Hue?"],
+   ["noi", "Em kể với bạn: hôm qua cả nhà em đi thuyền.", "My family took a boat trip yesterday.", "Kể việc hôm qua thì dùng took, quá khứ của take.", "Hôm qua gia đình tôi đã đi thuyền.", "My family took a boat trip yesterday.", "My family takes a boat trip every day.", "My family will take a boat trip.", "My family bought a boat yesterday."],
+   ["noi", "Bạn hỏi: “Did you swim in the sea?” Em đã không bơi.", "No, I didn’t.", "Trả lời không cho câu hỏi Did: No, I didn’t.", "Không, tôi đã không bơi.", "No, I didn’t.", "No, I don’t.", "No, I’m not.", "Yes, I did."]]}]},
+ {n:12,t:"Tết của chúng em",e:"Our Tet holiday",c:"#d8402f",d:"#8a1f14",l:"#ffe9e4",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">Thì Tương lai đơn (<em>will<\/em>)<\/div><div class=\"formula\">Khẳng định: S + will + V nguyên mẫu &nbsp;|&nbsp; Phủ định: S + will not (won’t) + V nguyên mẫu<\/div><div class=\"formula\">Yes/No: Will + S + V nguyên mẫu? → Yes, S will. / No, S won’t.<\/div><div class=\"formula\">Wh-: Wh + will + S + V nguyên mẫu?<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>I will visit my relatives at Tet. / I won’t buy roses at Tet.<\/strong><\/p><p><strong>Will you make Bánh chưng at Tet? — Yes, I will.<\/strong><\/p><p><strong>Where will you go at Tet? — I’ll go to pagodas.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Động từ <em>to be<\/em> ở thì Tương lai đơn giữ dạng nguyên mẫu là <strong>be<\/strong> (<em>She will be at her grandparents’ house at Tet.<\/em>).<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "Will you visit your grandparents at Tet?", "Will you visit your grandparents at Tet?", "Bạn sẽ thăm ông bà vào dịp Tết chứ?", "", "Bạn sẽ thăm ông bà vào dịp Tết chứ?", "Bạn đã thăm ông bà vào dịp Tết chưa?", "Bạn sẽ thăm ông bà vào lúc nào?", "Ông bà sẽ thăm bạn vào dịp Tết chứ?"],
+   ["vi", "I won’t buy roses at Tet.", "I won’t buy roses at Tet.", "Tôi sẽ không mua hoa hồng vào dịp Tết.", "", "Tôi sẽ không mua hoa hồng vào dịp Tết.", "Tôi sẽ mua hoa hồng vào dịp Tết.", "Tôi đã không mua hoa hồng vào dịp Tết.", "Tôi sẽ không mua hoa đào vào dịp Tết."],
+   ["vi", "Where will they go at Tet?", "Where will they go at Tet?", "Họ sẽ đi đâu vào dịp Tết?", "", "Họ sẽ đi đâu vào dịp Tết?", "Họ sẽ làm gì vào dịp Tết?", "Họ đã đi đâu vào dịp Tết?", "Họ sẽ đi với ai vào dịp Tết?"],
+   ["vi", "We will decorate the house.", "We will decorate the house.", "Chúng tôi sẽ trang trí nhà cửa.", "", "Chúng tôi sẽ trang trí nhà cửa.", "Chúng tôi đã trang trí nhà cửa.", "Chúng tôi sẽ mua một ngôi nhà.", "Chúng tôi sẽ không trang trí nhà cửa."],
+   ["vi", "She will be at the flower market.", "She will be at the flower market.", "Cô ấy sẽ ở chợ hoa.", "", "Cô ấy sẽ ở chợ hoa.", "Cô ấy đã ở chợ hoa.", "Cô ấy sẽ bán hoa.", "Cô ấy sẽ ở nhà ông bà."],
+   ["khi", "I will visit my relatives at Tet.", "I will visit my relatives at Tet.", "will báo hiệu việc trong tương lai.", "Tôi sẽ đi thăm họ hàng vào dịp Tết.", "Sẽ xảy ra", "Đã xảy ra", "Đang xảy ra", "Lặp lại mỗi ngày"],
+   ["khi", "We decorated the house last Tet.", "We decorated the house last Tet.", "last Tet là Tết năm ngoái và decorated là quá khứ, không có will.", "Tết năm ngoái chúng tôi đã trang trí nhà cửa.", "Đã xảy ra rồi", "Đang xảy ra", "Sẽ xảy ra", "Lặp lại mỗi ngày"],
+   ["hieu", "I won’t buy roses.", "I won’t buy roses.", "won’t là viết tắt của will not: sẽ không.", "Tôi sẽ không mua hoa hồng.", "Nói mình sẽ không mua hoa hồng", "Nói mình muốn mua hoa hồng", "Nói mình đã mua hoa hồng", "Hỏi người khác có mua hoa hồng không"],
+   ["hieu", "Where will you go at Tet?", "Where will you go at Tet?", "Where hỏi về nơi chốn.", "Bạn sẽ đi đâu vào dịp Tết?", "Hỏi nơi bạn sẽ đến", "Hỏi việc bạn sẽ làm", "Hỏi người đi cùng bạn", "Hỏi giờ bạn sẽ đi"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Mẹ tôi sẽ mua hoa đào.", "My mother will buy peach blossoms.", "will không đổi theo người, sau will là động từ nguyên mẫu.", "Mẹ tôi sẽ mua hoa đào.", "My mother will buy peach blossoms.", "My mother will buys peach blossoms.", "My mother wills buy peach blossoms.", "My mother will buying peach blossoms."],
+   ["dung", "Bạn sẽ làm bánh chưng chứ?", "Will you make Banh chung?", "Đưa Will lên đầu câu để hỏi, không thêm Do.", "Bạn sẽ làm bánh chưng chứ?", "Will you make Banh chung?", "Do you will make Banh chung?", "Will you making Banh chung?", "Will make you Banh chung?"],
+   ["dung", "Cô ấy sẽ ở nhà ông bà.", "She will be at her grandparents’ house.", "Sau will, động từ to be là be, không bỏ đi được.", "Cô ấy sẽ ở nhà ông bà.", "She will be at her grandparents’ house.", "She will is at her grandparents’ house.", "She will at her grandparents’ house.", "She be will at her grandparents’ house."],
+   ["dung", "Họ sẽ không xem pháo hoa.", "They won’t watch fireworks.", "Phủ định của will là won’t + động từ nguyên mẫu.", "Họ sẽ không xem pháo hoa.", "They won’t watch fireworks.", "They don’t will watch fireworks.", "They willn’t watch fireworks.", "They won’t watching fireworks."],
+   ["loi", "He will goes to the flower market.", "He will go to the flower market.", "Sau will luôn là động từ nguyên mẫu: goes sửa thành go.", "Anh ấy sẽ đi chợ hoa.", "goes", "He", "the", "market"],
+   ["loi", "Will you visited your grandparents?", "Will you visit your grandparents?", "Sau Will + người là động từ nguyên mẫu: visited sửa thành visit.", "Bạn sẽ đi thăm ông bà chứ?", "visited", "you", "your", "grandparents"],
+   ["loi", "What do you will do at Tet?", "What will you do at Tet?", "Câu đã có will thì bỏ do ở đầu: What will you do?", "Bạn sẽ làm gì vào dịp Tết?", "do (sau What)", "you", "will", "do (sau will)"],
+   ["loi", "She won’t to buy roses.", "She won’t buy roses.", "Sau won’t là động từ luôn, không có to.", "Cô ấy sẽ không mua hoa hồng.", "to", "She", "buy", "roses"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "Will you make spring rolls?", "Will you make spring rolls? — Yes, I will.", "Hỏi bằng Will thì trả lời bằng will hoặc won’t.", "Bạn sẽ làm nem rán chứ? — Có.", "Yes, I will.", "Yes, I do.", "Yes, I am.", "Yes, I make."],
+   ["dap", "Where will you go at Tet?", "Where will you go at Tet? — I’ll go to the flower market.", "Where hỏi nơi chốn nên câu trả lời phải có một nơi.", "Bạn sẽ đi đâu vào dịp Tết? — Tôi sẽ đi chợ hoa.", "I’ll go to the flower market.", "I’ll make spring rolls.", "Yes, I will.", "I’ll go with my mother."],
+   ["dap", "What will your father do at Tet?", "What will your father do at Tet? — He’ll decorate the house.", "will hỏi việc sắp làm nên trả lời bằng He’ll + động từ.", "Bố bạn sẽ làm gì vào dịp Tết? — Bố sẽ trang trí nhà cửa.", "He’ll decorate the house.", "He decorated the house.", "He’s at the pagoda.", "Yes, he will."],
+   ["dap", "Will they watch the fireworks?", "Will they watch the fireworks? — No, they won’t.", "Trả lời không cho câu hỏi Will: won’t.", "Họ sẽ xem pháo hoa chứ? — Không.", "No, they won’t.", "No, they don’t.", "No, they aren’t.", "No, they didn’t."],
+   ["dap", "What will you buy for Tet?", "What will you buy for Tet? — I’ll buy peach blossoms.", "Hỏi mua gì thì trả lời tên món đồ, dùng I’ll buy.", "Bạn sẽ mua gì cho ngày Tết? — Tôi sẽ mua hoa đào.", "I’ll buy peach blossoms.", "I’ll buy them at the market.", "I bought peach blossoms.", "I’ll go to the pagoda."],
+   ["noi", "Sắp đến Tết. Em muốn biết bạn định làm gì.", "What will you do at Tet?", "Việc sắp tới và hỏi làm gì: What will you do?", "Bạn sẽ làm gì vào dịp Tết?", "What will you do at Tet?", "What did you do at Tet?", "Where will you go at Tet?", "What are you doing now?"],
+   ["noi", "Em hứa với mẹ là em sẽ trang trí nhà.", "I’ll decorate the house, Mum.", "Hứa việc sắp làm thì dùng I’ll (I will).", "Mẹ ơi, con sẽ trang trí nhà.", "I’ll decorate the house, Mum.", "I decorated the house, Mum.", "I won’t decorate the house, Mum.", "Will you decorate the house, Mum?"],
+   ["noi", "Bạn rủ mua hoa hồng. Em nói em sẽ không mua.", "I won’t buy roses.", "Nói mình sẽ không làm gì: I won’t + động từ.", "Tôi sẽ không mua hoa hồng.", "I won’t buy roses.", "I didn’t buy roses.", "I’ll buy roses.", "Don’t buy roses."]]}]},
+ {n:13,t:"Những ngày đặc biệt",e:"Our special days",c:"#6a3fc0",d:"#3b1f7a",l:"#eee7ff",lt:"<div class=\"theory-block\"><div class=\"formula\">Wh + will + S + V nguyên mẫu? → S + will + V nguyên mẫu.<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>What will you do at Mid-Autumn Festival? — We’ll join in the lantern parade.<\/strong><\/p><p><strong>What drink will you have at the party? — I’ll have some apple juice.<\/strong><\/p><p><strong>What food will she have at the party? — She’ll have some fries.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Áp dụng cho mọi chủ ngữ.<br/>• Dùng <strong>on<\/strong> với các dịp có chữ <em>Day<\/em> (<strong>on Children’s Day, on Teachers’ Day<\/strong>).<br/>• Dùng <strong>at<\/strong> với các dịp không có chữ <em>Day<\/em> (<strong>at Mid-Autumn Festival, at Tet<\/strong>).<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "What will you do on Children’s Day?", "What will you do on Children’s Day?", "Bạn sẽ làm gì vào ngày Quốc tế Thiếu nhi?", "", "Bạn sẽ làm gì vào ngày Quốc tế Thiếu nhi?", "Bạn đã làm gì vào ngày Quốc tế Thiếu nhi?", "Bạn sẽ làm gì vào ngày Nhà giáo?", "Bạn sẽ ăn gì vào ngày Quốc tế Thiếu nhi?"],
+   ["vi", "We’ll join in the lantern parade.", "We’ll join in the lantern parade.", "Chúng tôi sẽ tham gia rước đèn.", "", "Chúng tôi sẽ tham gia rước đèn.", "Chúng tôi đã tham gia rước đèn.", "Chúng tôi sẽ mua đèn lồng.", "Chúng tôi sẽ xem bắn pháo hoa."],
+   ["vi", "What drink will she have at the party?", "What drink will she have at the party?", "Cô ấy sẽ uống gì ở bữa tiệc?", "", "Cô ấy sẽ uống gì ở bữa tiệc?", "Cô ấy sẽ ăn gì ở bữa tiệc?", "Cô ấy đã uống gì ở bữa tiệc?", "Cô ấy sẽ làm gì ở bữa tiệc?"],
+   ["vi", "They’ll give flowers to their teachers.", "They’ll give flowers to their teachers.", "Họ sẽ tặng hoa cho thầy cô của họ.", "", "Họ sẽ tặng hoa cho thầy cô của họ.", "Họ đã tặng hoa cho thầy cô của họ.", "Thầy cô sẽ tặng hoa cho họ.", "Họ sẽ tặng sách cho thầy cô của họ."],
+   ["vi", "We’ll eat mooncakes at Mid-Autumn Festival.", "We’ll eat mooncakes at Mid-Autumn Festival.", "Chúng tôi sẽ ăn bánh trung thu vào Tết Trung thu.", "", "Chúng tôi sẽ ăn bánh trung thu vào Tết Trung thu.", "Chúng tôi sẽ ăn bánh chưng vào dịp Tết.", "Chúng tôi đã ăn bánh trung thu vào Tết Trung thu.", "Chúng tôi sẽ làm đèn lồng vào Tết Trung thu."],
+   ["hieu", "What drink will you have at the party?", "What drink will you have at the party?", "What drink là đồ uống nào.", "Bạn sẽ uống gì ở bữa tiệc?", "Hỏi bạn sẽ uống gì", "Hỏi bạn sẽ ăn gì", "Hỏi bạn sẽ mời ai", "Hỏi bạn sẽ đến lúc nào"],
+   ["hieu", "What will they do on Sports Day?", "What will they do on Sports Day?", "What ... do hỏi hoạt động, will chỉ việc sắp tới.", "Họ sẽ làm gì vào ngày hội Thể thao?", "Hỏi việc họ sẽ làm", "Hỏi việc họ đã làm", "Hỏi nơi họ sẽ đến", "Hỏi món họ sẽ ăn"],
+   ["dau", "We’ll eat mooncakes at Mid-Autumn Festival.", "We’ll eat mooncakes at Mid-Autumn Festival.", "at Mid-Autumn Festival cho biết dịp nào.", "Chúng tôi sẽ ăn bánh trung thu vào Tết Trung thu.", "at Mid-Autumn Festival", "We’ll", "eat", "mooncakes"],
+   ["hieu", "I’ll have some apple juice.", "I’ll have some apple juice.", "have với đồ ăn, đồ uống nghĩa là ăn hoặc uống.", "Tôi sẽ uống một ít nước táo.", "Nói mình sẽ uống nước táo", "Nói mình đang bán nước táo", "Nói mình đã uống nước táo", "Nói mình không thích nước táo"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Chúng tôi sẽ tổ chức tiệc vào ngày Quốc tế Thiếu nhi.", "We’ll have a party on Children’s Day.", "Dịp có chữ Day thì dùng on.", "Chúng tôi sẽ tổ chức tiệc vào ngày Quốc tế Thiếu nhi.", "We’ll have a party on Children’s Day.", "We’ll have a party at Children’s Day.", "We’ll have a party in Children’s Day.", "We’ll have a party to Children’s Day."],
+   ["dung", "Họ sẽ tham gia rước đèn.", "They’ll join the lantern parade.", "Sau They’ll (They will) là động từ nguyên mẫu: join.", "Họ sẽ tham gia rước đèn.", "They’ll join the lantern parade.", "They’ll joins the lantern parade.", "They’ll joining the lantern parade.", "They’ll joined the lantern parade."],
+   ["dung", "Cô ấy sẽ ăn món gì?", "What food will she have?", "Thứ tự: What food + will + người + have.", "Cô ấy sẽ ăn món gì?", "What food will she have?", "What food she will have?", "What will food she have?", "What food will she has?"],
+   ["dung", "Bạn sẽ làm gì vào ngày Nhà giáo?", "What will you do on Teachers’ Day?", "Teachers’ Day có chữ Day nên dùng on.", "Bạn sẽ làm gì vào ngày Nhà giáo?", "What will you do on Teachers’ Day?", "What will you do at Teachers’ Day?", "What you will do on Teachers’ Day?", "What will you doing on Teachers’ Day?"],
+   ["loi", "We’ll dance at Teachers’ Day.", "We’ll dance on Teachers’ Day.", "Có chữ Day nên at sửa thành on.", "Chúng tôi sẽ nhảy múa vào ngày Nhà giáo.", "at", "We’ll", "dance", "Teachers’"],
+   ["loi", "She’ll has some milk tea.", "She’ll have some milk tea.", "She’ll là She will, sau đó dùng have: has sửa thành have.", "Cô ấy sẽ uống một ít trà sữa.", "has", "some", "milk", "tea"],
+   ["loi", "What will you doing on Sports Day?", "What will you do on Sports Day?", "Sau will + người là động từ nguyên mẫu: doing sửa thành do.", "Bạn sẽ làm gì vào ngày hội Thể thao?", "doing", "What", "on", "Sports"],
+   ["loi", "I’ll have a orange juice and some fries.", "I’ll have some orange juice and some fries.", "Nước cam không đếm được nên dùng some: a sửa thành some.", "Tôi sẽ uống một ít nước cam và ăn khoai tây chiên.", "a", "have", "some", "fries"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "What drink will you have?", "What drink will you have? — I’ll have some apple juice.", "Hỏi đồ uống và việc sắp tới: I’ll have + tên đồ uống.", "Bạn sẽ uống gì? — Tôi sẽ uống một ít nước táo.", "I’ll have some apple juice.", "I’ll have some fries.", "Yes, I will.", "I had some apple juice."],
+   ["dap", "What food will she have?", "What food will she have? — She’ll have some pizza.", "Hỏi về she và hỏi món ăn, nên trả lời She’ll have + món ăn.", "Cô ấy sẽ ăn món gì? — Cô ấy sẽ ăn một ít pizza.", "She’ll have some pizza.", "She’ll have some milk tea.", "I’ll have some pizza.", "She’ll play football."],
+   ["dap", "What will you do on Sports Day?", "What will you do on Sports Day? — I’ll play football.", "Hỏi hoạt động sắp tới: I’ll + động từ.", "Bạn sẽ làm gì vào ngày hội Thể thao? — Tôi sẽ chơi bóng đá.", "I’ll play football.", "I played football.", "It’s on Friday.", "I’ll have some juice."],
+   ["dap", "When will you give flowers to your teachers?", "When will you give flowers to your teachers? — On Teachers’ Day.", "When hỏi thời gian nên trả lời một ngày: On Teachers’ Day.", "Khi nào bạn sẽ tặng hoa cho thầy cô? — Vào ngày Nhà giáo.", "On Teachers’ Day.", "At school.", "Beautiful roses.", "With my friends."],
+   ["dap", "Will you eat mooncakes at Mid-Autumn Festival?", "Will you eat mooncakes at Mid-Autumn Festival? — Yes, I will. I love them.", "Hỏi bằng Will thì trả lời bằng will.", "Bạn sẽ ăn bánh trung thu vào Tết Trung thu chứ? — Có. Tôi rất thích.", "Yes, I will. I love them.", "Yes, I am. I love them.", "Yes, I did. I love them.", "Yes, I have. I love them."],
+   ["noi", "Em mời bạn đến tiệc và muốn biết bạn sẽ uống gì.", "What drink will you have?", "Hỏi đồ uống: What drink. Việc sắp tới: will.", "Bạn sẽ uống gì?", "What drink will you have?", "What food will you have?", "What drink did you have?", "What will you do?"],
+   ["noi", "Em kể kế hoạch: ngày Quốc tế Thiếu nhi lớp em có tiệc.", "We’ll have a party on Children’s Day.", "Kế hoạch sắp tới dùng We’ll, dịp có chữ Day dùng on.", "Chúng tôi sẽ tổ chức tiệc vào ngày Quốc tế Thiếu nhi.", "We’ll have a party on Children’s Day.", "We had a party on Children’s Day.", "We’ll have a test on Children’s Day.", "We’ll have a party on Teachers’ Day."],
+   ["noi", "Em muốn biết bạn sẽ làm gì vào Tết Trung thu.", "What will you do at Mid-Autumn Festival?", "Hỏi việc sắp làm: What will you do?", "Bạn sẽ làm gì vào Tết Trung thu?", "What will you do at Mid-Autumn Festival?", "What did you do at Mid-Autumn Festival?", "What food do you like?", "When is Mid-Autumn Festival?"]]}]},
+ {n:14,t:"Sống khỏe mạnh",e:"Staying healthy",c:"#0b8a5f",d:"#075239",l:"#dcf5ea",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi cách giữ cơ thể khỏe mạnh<\/div><div class=\"formula\">How does he/she stay healthy? → He/She + V(s/es).<\/div><div class=\"formula\">How do + I/we/you/they + stay healthy? → S + V nguyên mẫu.<\/div><div class=\"theory-subtitle\">2. Hỏi tần suất<\/div><div class=\"formula\">How often does he/she + V nguyên mẫu? → He/She + V(s/es) + trạng từ tần suất.<\/div><div class=\"formula\">How often do + I/we/you/they + V nguyên mẫu? → S + V nguyên mẫu + trạng từ tần suất.<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>How does she stay healthy? — She does yoga.<\/strong><\/p><p><strong>How often do you do morning exercise? — I do it every day.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Ngôi thứ 3 số ít nhớ chia động từ thêm <strong>s/es<\/strong> (<em>She drinks it every day.<\/em>). Tránh lỗi gõ nhầm <em>It do it every day<\/em> — đúng phải là <strong>I do it every day.<\/strong><\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "How does he stay healthy?", "How does he stay healthy?", "Anh ấy giữ sức khỏe bằng cách nào?", "", "Anh ấy giữ sức khỏe bằng cách nào?", "Anh ấy có khỏe không?", "Anh ấy tập thể dục bao lâu một lần?", "Vì sao anh ấy khỏe mạnh?"],
+   ["vi", "How often do you eat vegetables?", "How often do you eat vegetables?", "Bạn ăn rau bao lâu một lần?", "", "Bạn ăn rau bao lâu một lần?", "Bạn có thích ăn rau không?", "Bạn ăn bao nhiêu rau?", "Bạn ăn rau ở đâu?"],
+   ["vi", "She does yoga twice a week.", "She does yoga twice a week.", "Cô ấy tập yoga hai lần một tuần.", "", "Cô ấy tập yoga hai lần một tuần.", "Cô ấy tập yoga mỗi ngày.", "Cô ấy tập yoga hai tuần một lần.", "Cô ấy tập thể dục nhịp điệu hai lần một tuần."],
+   ["vi", "I play sports regularly.", "I play sports regularly.", "Tôi chơi thể thao thường xuyên.", "", "Tôi chơi thể thao thường xuyên.", "Tôi thỉnh thoảng chơi thể thao.", "Tôi đã chơi thể thao hôm qua.", "Tôi thích xem thể thao."],
+   ["vi", "My father drinks fresh juice every day.", "My father drinks fresh juice every day.", "Bố tôi uống nước ép tươi mỗi ngày.", "", "Bố tôi uống nước ép tươi mỗi ngày.", "Bố tôi uống sữa tươi mỗi ngày.", "Bố tôi uống nước ép tươi mỗi tuần.", "Bố tôi làm nước ép tươi mỗi ngày."],
+   ["hieu", "How does she stay healthy?", "How does she stay healthy?", "How hỏi cách làm, stay healthy là giữ sức khỏe.", "Cô ấy giữ sức khỏe bằng cách nào?", "Hỏi cách cô ấy giữ sức khỏe", "Hỏi cô ấy có khỏe không", "Hỏi cô ấy bị bệnh gì", "Hỏi cô ấy khỏe từ khi nào"],
+   ["hieu", "How often do you play sports?", "How often do you play sports?", "How often hỏi mức độ thường xuyên.", "Bạn chơi thể thao bao lâu một lần?", "Hỏi bạn chơi bao lâu một lần", "Hỏi bạn chơi môn gì", "Hỏi bạn chơi ở đâu", "Hỏi bạn chơi với ai"],
+   ["dau", "He eats fruit twice a week.", "He eats fruit twice a week.", "twice a week là hai lần một tuần, cho biết tần suất.", "Anh ấy ăn trái cây hai lần một tuần.", "twice a week", "He", "eats", "fruit"],
+   ["khi", "My mother does yoga every morning.", "My mother does yoga every morning.", "every morning là sáng nào cũng vậy.", "Mẹ tôi tập yoga mỗi sáng.", "Lặp lại mỗi ngày", "Đã xảy ra một lần", "Sắp xảy ra", "Mỗi tuần một lần"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Bạn giữ sức khỏe bằng cách nào?", "How do you stay healthy?", "Với you dùng do, động từ stay giữ nguyên.", "Bạn giữ sức khỏe bằng cách nào?", "How do you stay healthy?", "How does you stay healthy?", "How are you stay healthy?", "How do you staying healthy?"],
+   ["dung", "Anh ấy uống nước ép tươi mỗi ngày.", "He drinks fresh juice every day.", "Với he, she, it, động từ thêm s: drinks.", "Anh ấy uống nước ép tươi mỗi ngày.", "He drinks fresh juice every day.", "He drink fresh juice every day.", "He is drink fresh juice every day.", "He drinking fresh juice every day."],
+   ["dung", "Cô ấy tập yoga bao lâu một lần?", "How often does she do yoga?", "does đã chia rồi nên động từ sau giữ nguyên: do.", "Cô ấy tập yoga bao lâu một lần?", "How often does she do yoga?", "How often do she do yoga?", "How often does she does yoga?", "How often she does do yoga?"],
+   ["dung", "Chúng tôi tập thể dục buổi sáng.", "We do morning exercise.", "Với we dùng do, không dùng does.", "Chúng tôi tập thể dục buổi sáng.", "We do morning exercise.", "We does morning exercise.", "We are do morning exercise.", "We doing morning exercise."],
+   ["loi", "She play sports with her friends.", "She plays sports with her friends.", "Với she, động từ thêm s: play sửa thành plays.", "Cô ấy chơi thể thao với bạn bè.", "play", "sports", "with", "friends"],
+   ["loi", "How do he stay healthy?", "How does he stay healthy?", "Với he dùng does: do sửa thành does.", "Anh ấy giữ sức khỏe bằng cách nào?", "do", "How", "stay", "healthy"],
+   ["loi", "How often does she drinks milk?", "How often does she drink milk?", "Đã có does thì động từ giữ nguyên: drinks sửa thành drink.", "Cô ấy uống sữa bao lâu một lần?", "drinks", "How", "often", "milk"],
+   ["loi", "They eats vegetables every day.", "They eat vegetables every day.", "Với they, động từ không thêm s: eats sửa thành eat.", "Họ ăn rau mỗi ngày.", "eats", "vegetables", "every", "day"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "How do you stay healthy?", "How do you stay healthy? — I play sports and eat vegetables.", "Hỏi cách giữ sức khỏe thì kể việc mình thường làm.", "Bạn giữ sức khỏe bằng cách nào? — Tôi chơi thể thao và ăn rau.", "I play sports and eat vegetables.", "I’m fine, thank you.", "Twice a week.", "Yes, I am."],
+   ["dap", "How often does he swim?", "How often does he swim? — Three times a week.", "How often cần câu trả lời là số lần.", "Anh ấy bơi bao lâu một lần? — Ba lần một tuần.", "Three times a week.", "In the swimming pool.", "With his brother.", "Yes, he does."],
+   ["dap", "How does your sister stay healthy?", "How does your sister stay healthy? — She does yoga.", "Hỏi về chị gái nên trả lời She, động từ là does.", "Chị gái bạn giữ sức khỏe bằng cách nào? — Chị ấy tập yoga.", "She does yoga.", "She do yoga.", "I do yoga.", "She’s ten years old."],
+   ["dap", "How often do they eat fruit?", "How often do they eat fruit? — They eat it every day.", "Hỏi tần suất: every day. Với they dùng eat.", "Họ ăn trái cây bao lâu một lần? — Họ ăn mỗi ngày.", "They eat it every day.", "They eats it every day.", "They like apples.", "They eat it at home."],
+   ["dap", "Does he do morning exercise?", "Does he do morning exercise? — Yes, he does.", "Hỏi bằng Does he thì trả lời Yes, he does.", "Anh ấy có tập thể dục buổi sáng không? — Có.", "Yes, he does.", "Yes, he is.", "Yes, he do.", "Yes, I do."],
+   ["noi", "Bạn em rất khỏe. Em muốn biết bí quyết của bạn.", "How do you stay healthy?", "Hỏi bí quyết giữ sức khỏe: How do you stay healthy?", "Bạn giữ sức khỏe bằng cách nào?", "How do you stay healthy?", "How are you today?", "How often are you ill?", "How old are you?"],
+   ["noi", "Em muốn biết bạn tập thể dục mấy lần một tuần.", "How often do you do exercise?", "Hỏi số lần: How often.", "Bạn tập thể dục bao lâu một lần?", "How often do you do exercise?", "How do you do exercise?", "Where do you do exercise?", "Why do you do exercise?"],
+   ["noi", "Em kể về bố: bố uống nước ép tươi mỗi ngày.", "He drinks fresh juice every day.", "Nói về bố dùng He, động từ thêm s: drinks.", "Bố uống nước ép tươi mỗi ngày.", "He drinks fresh juice every day.", "He drink fresh juice every day.", "He drank fresh juice yesterday.", "He makes fresh juice every day."]]}]},
+ {n:15,t:"Sức khỏe của chúng ta",e:"Our health",c:"#0a7f8c",d:"#054c55",l:"#dcf4f6",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi/đáp về vấn đề sức khỏe<\/div><div class=\"formula\">What’s the matter? → I have a + [vấn đề sức khỏe].<\/div><div class=\"theory-subtitle\">2. Lời khuyên với <em>should / shouldn’t<\/em><\/div><div class=\"formula\">Khẳng định: S + should + V nguyên mẫu. &nbsp;|&nbsp; Phủ định: S + should not (shouldn’t) + V nguyên mẫu.<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>What’s the matter? — I have a headache.<\/strong><\/p><p><strong>You should drink warm water. / You should not eat ice cream very often.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> <strong>should<\/strong> dùng cho <strong>mọi chủ ngữ<\/strong>, không chia theo ngôi hay số.<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "What’s the matter with you?", "What’s the matter with you?", "Bạn bị làm sao vậy?", "", "Bạn bị làm sao vậy?", "Bạn tên là gì?", "Bạn thích màu gì?", "Bạn đang làm gì vậy?"],
+   ["vi", "I have a sore throat.", "I have a sore throat.", "Tôi bị đau họng.", "", "Tôi bị đau họng.", "Tôi bị đau đầu.", "Tôi bị đau răng.", "Tôi bị đau bụng."],
+   ["vi", "You should go to the dentist.", "You should go to the dentist.", "Bạn nên đi khám nha sĩ.", "", "Bạn nên đi khám nha sĩ.", "Bạn không nên đi khám nha sĩ.", "Bạn đã đi khám nha sĩ.", "Bạn nên uống nước ấm."],
+   ["vi", "He shouldn’t eat too many sweets.", "He shouldn’t eat too many sweets.", "Anh ấy không nên ăn quá nhiều kẹo.", "", "Anh ấy không nên ăn quá nhiều kẹo.", "Anh ấy nên ăn nhiều kẹo.", "Anh ấy không thích ăn kẹo.", "Anh ấy đã không ăn kẹo."],
+   ["vi", "She has a stomach ache.", "She has a stomach ache.", "Cô ấy bị đau bụng.", "", "Cô ấy bị đau bụng.", "Cô ấy bị đau đầu.", "Cô ấy bị sốt.", "Cô ấy bị đau họng."],
+   ["hieu", "What’s the matter?", "What’s the matter?", "Câu này dùng khi thấy ai đó không khỏe.", "Bạn bị làm sao vậy?", "Hỏi người khác bị làm sao", "Hỏi người khác tên gì", "Hỏi người khác thích gì", "Hỏi người khác đang ở đâu"],
+   ["hieu", "You should take a rest.", "You should take a rest.", "should dùng để khuyên nên làm gì.", "Bạn nên nghỉ ngơi.", "Khuyên người khác nghỉ ngơi", "Khuyên người khác đừng nghỉ", "Kể rằng mình đã nghỉ", "Hỏi người khác có mệt không"],
+   ["hieu", "You shouldn’t eat ice cream.", "You shouldn’t eat ice cream.", "shouldn’t là không nên.", "Bạn không nên ăn kem.", "Khuyên người khác không nên ăn kem", "Mời người khác ăn kem", "Nói người khác đang ăn kem", "Nói mình không thích kem"],
+   ["hieu", "I have a toothache.", "I have a toothache.", "have a + tên bệnh là bị bệnh đó. toothache là đau răng.", "Tôi bị đau răng.", "Nói mình bị đau răng", "Nói mình có răng đẹp", "Nói mình vừa đánh răng", "Nói mình bị đau đầu"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Tôi bị đau đầu.", "I have a headache.", "Nói mình bị bệnh gì: I have a + tên bệnh, không dùng am.", "Tôi bị đau đầu.", "I have a headache.", "I am a headache.", "I am have a headache.", "I has a headache."],
+   ["dung", "Cô ấy nên đi khám nha sĩ.", "She should go to the dentist.", "should không thêm s, sau should là động từ nguyên mẫu.", "Cô ấy nên đi khám nha sĩ.", "She should go to the dentist.", "She shoulds go to the dentist.", "She should goes to the dentist.", "She should to go to the dentist."],
+   ["dung", "Bạn không nên mang vác đồ nặng.", "You shouldn’t carry heavy things.", "Phủ định của should là shouldn’t, không thêm don’t.", "Bạn không nên mang vác đồ nặng.", "You shouldn’t carry heavy things.", "You don’t should carry heavy things.", "You shouldn’t carrying heavy things.", "You not should carry heavy things."],
+   ["dung", "Anh ấy bị đau họng.", "He has a sore throat.", "Với he dùng has.", "Anh ấy bị đau họng.", "He has a sore throat.", "He have a sore throat.", "He is a sore throat.", "He is sore a throat."],
+   ["loi", "She have a stomach ache.", "She has a stomach ache.", "Với she: have sửa thành has.", "Cô ấy bị đau bụng.", "have", "a", "stomach", "ache"],
+   ["loi", "You should drinks warm water.", "You should drink warm water.", "Sau should là động từ nguyên mẫu: drinks sửa thành drink.", "Bạn nên uống nước ấm.", "drinks", "You", "warm", "water"],
+   ["loi", "He should to take a rest.", "He should take a rest.", "Sau should là động từ luôn, bỏ to.", "Anh ấy nên nghỉ ngơi.", "to", "He", "take", "rest"],
+   ["loi", "He shouldn’t watching too much TV.", "He shouldn’t watch too much TV.", "Sau shouldn’t là động từ nguyên mẫu: watching sửa thành watch.", "Anh ấy không nên xem ti vi quá nhiều.", "watching", "He", "too", "much"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "What’s the matter with you?", "What’s the matter with you? — I have a sore throat.", "Hỏi bị làm sao thì nói mình bị gì: I have a ...", "Bạn bị làm sao vậy? — Tôi bị đau họng.", "I have a sore throat.", "I’m ten years old.", "You should drink water.", "My name is Nam."],
+   ["dap", "I have a toothache.", "I have a toothache. — You should go to the dentist.", "Đau răng thì nên đi khám nha sĩ.", "Tôi bị đau răng. — Bạn nên đi khám nha sĩ.", "You should go to the dentist.", "You should eat more sweets.", "You shouldn’t go to the dentist.", "You should watch TV."],
+   ["dap", "I have a sore throat.", "I have a sore throat. — You shouldn’t eat ice cream.", "Đau họng thì không nên ăn đồ lạnh.", "Tôi bị đau họng. — Bạn không nên ăn kem.", "You shouldn’t eat ice cream.", "You should eat ice cream.", "You shouldn’t drink warm water.", "You should shout loudly."],
+   ["dap", "What’s the matter with Mai?", "What’s the matter with Mai? — She has a headache.", "Hỏi về Mai nên trả lời She has.", "Mai bị làm sao vậy? — Bạn ấy bị đau đầu.", "She has a headache.", "She have a headache.", "I have a headache.", "She is a headache."],
+   ["dap", "I’m very tired.", "I’m very tired. — You should take a rest.", "Mệt thì nên nghỉ ngơi.", "Tôi rất mệt. — Bạn nên nghỉ ngơi.", "You should take a rest.", "You should run fast.", "You shouldn’t sleep.", "You should carry heavy things."],
+   ["noi", "Em thấy bạn ôm bụng nhăn mặt. Em hỏi thăm bạn.", "What’s the matter?", "Hỏi thăm khi thấy ai đó không khỏe: What’s the matter?", "Bạn bị làm sao vậy?", "What’s the matter?", "What’s your name?", "What’s this?", "What’s your hobby?"],
+   ["noi", "Em bị đau bụng và muốn nói với cô giáo.", "I have a stomach ache.", "stomach ache là đau bụng. Nói về mình dùng I have.", "Em bị đau bụng.", "I have a stomach ache.", "I have a toothache.", "She has a stomach ache.", "You should see a doctor."],
+   ["noi", "Bạn em ăn quá nhiều kẹo. Em khuyên bạn đừng ăn nữa.", "You shouldn’t eat so many sweets.", "Khuyên không nên: You shouldn’t + động từ.", "Bạn không nên ăn nhiều kẹo như vậy.", "You shouldn’t eat so many sweets.", "You should eat many sweets.", "I shouldn’t eat so many sweets.", "You didn’t eat many sweets."]]}]},
+ {n:16,t:"Các mùa và thời tiết",e:"Seasons and the weather",c:"#bb5200",d:"#703000",l:"#fff0dd",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi thời tiết theo mùa<\/div><div class=\"formula\">How’s the weather in + địa điểm + in + mùa? → It’s + tính từ miêu tả thời tiết.<\/div><div class=\"theory-subtitle\">2. Hỏi trang phục theo mùa<\/div><div class=\"formula\">What do you usually wear in + mùa? → I wear + [trang phục].<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>How’s the weather in Ha Noi in summer? — It’s hot.<\/strong><\/p><p><strong>What do you usually wear in winter? — I wear a turtle neck, a coat, jeans and sneakers.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Giới từ <strong>in<\/strong> dùng cho <strong>mùa, tháng, năm<\/strong> (<em>in spring, in summer, in autumn, in winter<\/em>).<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "How’s the weather in Da Nang in summer?", "How’s the weather in Da Nang in summer?", "Thời tiết ở Đà Nẵng vào mùa hè thế nào?", "", "Thời tiết ở Đà Nẵng vào mùa hè thế nào?", "Thời tiết ở Đà Nẵng vào mùa đông thế nào?", "Bạn thích mùa nào ở Đà Nẵng?", "Bạn mặc gì ở Đà Nẵng vào mùa hè?"],
+   ["vi", "It’s cold and windy in winter.", "It’s cold and windy in winter.", "Mùa đông trời lạnh và có gió.", "", "Mùa đông trời lạnh và có gió.", "Mùa đông trời lạnh và có tuyết.", "Mùa thu trời mát và có gió.", "Mùa đông trời ấm và có nắng."],
+   ["vi", "What do you usually wear in autumn?", "What do you usually wear in autumn?", "Bạn thường mặc gì vào mùa thu?", "", "Bạn thường mặc gì vào mùa thu?", "Bạn thường làm gì vào mùa thu?", "Bạn thường mặc gì vào mùa xuân?", "Bạn đã mặc gì vào mùa thu?"],
+   ["vi", "I usually wear a T-shirt and shorts.", "I usually wear a T-shirt and shorts.", "Tôi thường mặc áo phông và quần đùi.", "", "Tôi thường mặc áo phông và quần đùi.", "Tôi thường mặc áo khoác và quần bò.", "Tôi thường mặc áo phông và quần bò.", "Tôi không mặc áo phông và quần đùi."],
+   ["vi", "It’s warm in spring.", "It’s warm in spring.", "Mùa xuân trời ấm.", "", "Mùa xuân trời ấm.", "Mùa xuân trời lạnh.", "Mùa hè trời nóng.", "Mùa thu trời mát."],
+   ["hieu", "How’s the weather in Da Lat?", "How’s the weather in Da Lat?", "weather là thời tiết.", "Thời tiết ở Đà Lạt thế nào?", "Hỏi thời tiết ở Đà Lạt", "Hỏi đường đến Đà Lạt", "Hỏi Đà Lạt có đẹp không", "Hỏi Đà Lạt cách bao xa"],
+   ["hieu", "What do you usually wear in winter?", "What do you usually wear in winter?", "wear là mặc.", "Bạn thường mặc gì vào mùa đông?", "Hỏi trang phục mùa đông", "Hỏi thời tiết mùa đông", "Hỏi món ăn mùa đông", "Hỏi trò chơi mùa đông"],
+   ["dau", "I wear a coat in winter.", "I wear a coat in winter.", "in winter (vào mùa đông) cho biết thời gian.", "Tôi mặc áo khoác vào mùa đông.", "in winter", "I", "wear", "a coat"],
+   ["hieu", "It’s cool and windy.", "It’s cool and windy.", "cool là mát, windy là có gió.", "Trời mát và có gió.", "Tả thời tiết mát và có gió", "Tả thời tiết nóng và có nắng", "Tả thời tiết lạnh và có tuyết", "Tả thời tiết ấm và có mưa"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Thời tiết ở Hà Nội vào mùa hè thế nào?", "How’s the weather in Ha Noi in summer?", "How’s là How is. Trước tên mùa dùng in.", "Thời tiết ở Hà Nội vào mùa hè thế nào?", "How’s the weather in Ha Noi in summer?", "What’s the weather in Ha Noi in summer?", "How the weather in Ha Noi in summer?", "How’s the weather in Ha Noi on summer?"],
+   ["dung", "Mùa hè trời nóng.", "It’s hot in summer.", "Tả thời tiết: It’s + tính từ. Trước mùa dùng in.", "Mùa hè trời nóng.", "It’s hot in summer.", "It hot in summer.", "It’s hot on summer.", "It has hot in summer."],
+   ["dung", "Cô ấy mặc áo khoác vào mùa đông.", "She wears a coat in winter.", "Với she, động từ thêm s. Trước mùa dùng in.", "Cô ấy mặc áo khoác vào mùa đông.", "She wears a coat in winter.", "She wear a coat in winter.", "She wears a coat at winter.", "She is wear a coat in winter."],
+   ["dung", "Bạn thường mặc gì vào mùa thu?", "What do you usually wear in autumn?", "Câu hỏi cần do trước you, động từ wear giữ nguyên.", "Bạn thường mặc gì vào mùa thu?", "What do you usually wear in autumn?", "What you usually wear in autumn?", "What are you usually wear in autumn?", "What do you usually wearing in autumn?"],
+   ["loi", "I wear a T-shirt at summer.", "I wear a T-shirt in summer.", "Trước tên mùa dùng in: at sửa thành in.", "Tôi mặc áo phông vào mùa hè.", "at", "I", "wear", "T-shirt"],
+   ["loi", "What does you usually wear in spring?", "What do you usually wear in spring?", "Với you dùng do: does sửa thành do.", "Bạn thường mặc gì vào mùa xuân?", "does", "What", "usually", "wear"],
+   ["loi", "He usually wear boots in winter.", "He usually wears boots in winter.", "Với he, động từ thêm s: wear sửa thành wears.", "Anh ấy thường đi bốt vào mùa đông.", "wear", "usually", "boots", "winter"],
+   ["loi", "It’s cool and wind in Da Lat.", "It’s cool and windy in Da Lat.", "wind là gió, tả trời có gió phải dùng windy.", "Đà Lạt trời mát và có gió.", "wind", "cool", "and", "in"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "How’s the weather in winter?", "How’s the weather in winter? — It’s cold.", "Hỏi thời tiết thì trả lời It’s + từ tả thời tiết.", "Thời tiết vào mùa đông thế nào? — Trời lạnh.", "It’s cold.", "I wear a coat.", "I like winter.", "It’s in December."],
+   ["dap", "What do you usually wear in summer?", "What do you usually wear in summer? — I wear a T-shirt and shorts.", "Hỏi mặc gì thì trả lời trang phục, hợp với trời nóng.", "Bạn thường mặc gì vào mùa hè? — Tôi mặc áo phông và quần đùi.", "I wear a T-shirt and shorts.", "I wear a coat and boots.", "It’s hot and sunny.", "I go swimming."],
+   ["dap", "What does she wear in winter?", "What does she wear in winter? — She wears a coat.", "Hỏi về she nên trả lời She wears.", "Cô ấy mặc gì vào mùa đông? — Cô ấy mặc áo khoác.", "She wears a coat.", "She wear a coat.", "I wear a coat.", "She’s cold."],
+   ["dap", "It’s very cold today.", "It’s very cold today. — You should wear a coat.", "Trời lạnh thì nên mặc áo khoác.", "Hôm nay trời rất lạnh. — Bạn nên mặc áo khoác.", "You should wear a coat.", "You should wear shorts.", "You should wear a T-shirt.", "You should go swimming."],
+   ["dap", "How’s the weather in Da Lat in autumn?", "How’s the weather in Da Lat in autumn? — It’s cool and windy.", "Hỏi thời tiết thì tả thời tiết: cool, windy.", "Thời tiết ở Đà Lạt vào mùa thu thế nào? — Trời mát và có gió.", "It’s cool and windy.", "It’s a big city.", "It’s in Viet Nam.", "It’s a coat and jeans."],
+   ["noi", "Mùa hè em đi Đà Nẵng. Em muốn hỏi thời tiết ở đó.", "How’s the weather in Da Nang in summer?", "Hỏi thời tiết: How’s the weather in + nơi + in + mùa?", "Thời tiết ở Đà Nẵng vào mùa hè thế nào?", "How’s the weather in Da Nang in summer?", "How’s the weather in Da Nang in winter?", "How far is Da Nang?", "What do you wear in Da Nang?"],
+   ["noi", "Bạn nước ngoài hỏi về mùa xuân ở Hà Nội. Em nói trời ấm.", "It’s warm in spring.", "warm là ấm, spring là mùa xuân.", "Mùa xuân trời ấm.", "It’s warm in spring.", "It’s cold in spring.", "It’s warm in winter.", "I’m warm in spring."],
+   ["noi", "Em muốn biết mùa đông bạn thường mặc gì.", "What do you usually wear in winter?", "Hỏi trang phục phải có wear.", "Bạn thường mặc gì vào mùa đông?", "What do you usually wear in winter?", "How’s the weather in winter?", "What do you usually do in winter?", "What did you wear yesterday?"]]}]},
+ {n:17,t:"Truyện thiếu nhi",e:"Stories for children",c:"#c2216b",d:"#7a0f40",l:"#ffe6f1",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi nhân vật chính<\/div><div class=\"formula\">Số nhiều: Who are the main characters in the story? → They’re + [tên nhân vật].<\/div><div class=\"formula\">Số ít: Who is the main character in the story? → He/She is + [tên nhân vật].<\/div><div class=\"theory-subtitle\">2. Hỏi cách nhân vật hành động trong quá khứ<\/div><div class=\"formula\">How did + S + V nguyên mẫu? → S + V quá khứ (+ trạng từ).<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>They’re Doraemon and Nobita. / She is Snow White.<\/strong><\/p><p><strong>How did he run? — He ran fast.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Câu hỏi dùng <strong>did<\/strong> (V nguyên mẫu), câu trả lời chia động từ ở thì <strong>Quá khứ đơn<\/strong> (<em>run → ran, sing → sang<\/em>).<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "Who is the main character in the story?", "Who is the main character in the story?", "Nhân vật chính trong câu chuyện là ai?", "", "Nhân vật chính trong câu chuyện là ai?", "Ai đã viết câu chuyện này?", "Câu chuyện này kể về điều gì?", "Bạn thích nhân vật nào trong câu chuyện?"],
+   ["vi", "They’re the fox and the crow.", "They’re the fox and the crow.", "Họ là cáo và quạ.", "", "Họ là cáo và quạ.", "Họ là thỏ và rùa.", "Nó là con cáo.", "Cáo đuổi theo quạ."],
+   ["vi", "How did the hare run?", "How did the hare run?", "Thỏ đã chạy như thế nào?", "", "Thỏ đã chạy như thế nào?", "Vì sao thỏ đã chạy?", "Thỏ đã chạy đi đâu?", "Thỏ chạy với ai?"],
+   ["vi", "The tortoise walked slowly.", "The tortoise walked slowly.", "Rùa đã đi chậm rãi.", "", "Rùa đã đi chậm rãi.", "Rùa đã chạy nhanh.", "Thỏ đã đi chậm rãi.", "Rùa sẽ đi chậm rãi."],
+   ["vi", "She sang beautifully.", "She sang beautifully.", "Cô ấy đã hát rất hay.", "", "Cô ấy đã hát rất hay.", "Cô ấy đã nhảy rất đẹp.", "Cô ấy sẽ hát rất hay.", "Cô ấy đã nấu ăn rất ngon."],
+   ["hieu", "Who is the main character in the story?", "Who is the main character in the story?", "main character là nhân vật chính.", "Nhân vật chính trong câu chuyện là ai?", "Hỏi nhân vật chính là ai", "Hỏi ai viết câu chuyện", "Hỏi câu chuyện hay không", "Hỏi câu chuyện dài bao nhiêu"],
+   ["hieu", "Who are the main characters?", "Who are the main characters?", "are và characters có s cho biết hỏi nhiều nhân vật.", "Các nhân vật chính là ai?", "Hỏi về nhiều nhân vật", "Hỏi về một nhân vật", "Hỏi về một nơi", "Hỏi về thời gian"],
+   ["hieu", "How did he run?", "How did he run?", "How hỏi cách thức: nhanh, chậm, giỏi...", "Anh ấy đã chạy như thế nào?", "Hỏi anh ấy chạy như thế nào", "Hỏi anh ấy chạy đi đâu", "Hỏi vì sao anh ấy chạy", "Hỏi anh ấy chạy khi nào"],
+   ["khi", "The tortoise walked slowly.", "The tortoise walked slowly.", "walked có đuôi ed là quá khứ. Truyện thường kể ở quá khứ.", "Rùa đã đi chậm rãi.", "Đã xảy ra rồi", "Đang xảy ra", "Sắp xảy ra", "Lặp lại mỗi ngày"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Cô ấy đã hát rất hay.", "She sang beautifully.", "Quá khứ của sing là sang. Tả cách hát dùng beautifully.", "Cô ấy đã hát rất hay.", "She sang beautifully.", "She sang beautiful.", "She singed beautifully.", "She did sang beautifully."],
+   ["dung", "Các nhân vật chính là ai?", "Who are the main characters?", "Hỏi người dùng Who. Nhiều nhân vật: are và characters.", "Các nhân vật chính là ai?", "Who are the main characters?", "Who is the main characters?", "Who are the main character?", "What are the main characters?"],
+   ["dung", "Thỏ đã chạy như thế nào?", "How did the hare run?", "Sau did + tên, động từ giữ nguyên: run.", "Thỏ đã chạy như thế nào?", "How did the hare run?", "How did the hare ran?", "How the hare did run?", "How does the hare ran?"],
+   ["dung", "Rùa đã đi chậm rãi.", "The tortoise walked slowly.", "Kể việc đã qua: walk thêm ed thành walked.", "Rùa đã đi chậm rãi.", "The tortoise walked slowly.", "The tortoise walk slowly.", "The tortoise walking slowly.", "The tortoise did walked slowly."],
+   ["loi", "How did she sang?", "How did she sing?", "Đã có did thì động từ giữ nguyên: sang sửa thành sing.", "Cô ấy đã hát như thế nào?", "sang", "How", "did", "she"],
+   ["loi", "Who is the main characters in this story?", "Who are the main characters in this story?", "characters có s nên is sửa thành are.", "Các nhân vật chính trong câu chuyện này là ai?", "is", "Who", "main", "story"],
+   ["loi", "The hare runned fast.", "The hare ran fast.", "run là động từ bất quy tắc: runned sửa thành ran.", "Thỏ đã chạy nhanh.", "runned", "The", "hare", "fast"],
+   ["loi", "They’re Snow White. She is very kind.", "She’s Snow White. She is very kind.", "Bạch Tuyết là một người: They’re sửa thành She’s.", "Cô ấy là Bạch Tuyết. Cô ấy rất tốt bụng.", "They’re", "She", "very", "kind"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "Who are the main characters?", "Who are the main characters? — They’re the fox and the crow.", "Hỏi nhiều nhân vật thì trả lời They’re + các tên.", "Các nhân vật chính là ai? — Họ là cáo và quạ.", "They’re the fox and the crow.", "He’s the fox.", "It’s a good story.", "They’re very long."],
+   ["dap", "Who is the main character?", "Who is the main character? — She’s Snow White.", "Hỏi một nhân vật thì trả lời He’s hoặc She’s + tên.", "Nhân vật chính là ai? — Cô ấy là Bạch Tuyết.", "She’s Snow White.", "They’re Doraemon and Nobita.", "She sang beautifully.", "I like this story."],
+   ["dap", "How did he run?", "How did he run? — He ran fast.", "Hỏi chạy thế nào thì tả cách chạy, dùng ran.", "Anh ấy đã chạy như thế nào? — Anh ấy đã chạy nhanh.", "He ran fast.", "He runs to school.", "He’s a runner.", "Yes, he did."],
+   ["dap", "How did she sing?", "How did she sing? — She sang beautifully.", "How hỏi hát thế nào nên cần từ tả cách hát: beautifully.", "Cô ấy đã hát như thế nào? — Cô ấy đã hát rất hay.", "She sang beautifully.", "She sings every day.", "She sang a song at school.", "Yes, she did."],
+   ["dap", "How did Snow White cook?", "How did Snow White cook? — She cooked well.", "How hỏi nấu thế nào nên trả lời well (giỏi, ngon).", "Bạch Tuyết nấu ăn như thế nào? — Cô ấy nấu ăn ngon.", "She cooked well.", "She cooked a cake.", "She cooks at home.", "She’s the main character."],
+   ["noi", "Bạn đang đọc truyện. Em muốn biết nhân vật chính là ai.", "Who is the main character?", "Hỏi người: Who. Nhân vật chính: main character.", "Nhân vật chính là ai?", "Who is the main character?", "What is this story?", "How is the story?", "Who is your teacher?"],
+   ["noi", "Em kể lại truyện Rùa và Thỏ: thỏ chạy rất nhanh.", "The hare ran very fast.", "hare là thỏ, ran là quá khứ của run, fast là nhanh.", "Thỏ đã chạy rất nhanh.", "The hare ran very fast.", "The hare ran very slowly.", "The tortoise ran very fast.", "The hare will run very fast."],
+   ["noi", "Bạn hỏi nhân vật chính là ai. Truyện của em là Doraemon và Nobita.", "They’re Doraemon and Nobita.", "Hai nhân vật thì dùng They’re.", "Họ là Doraemon và Nobita.", "They’re Doraemon and Nobita.", "He’s Doraemon and Nobita.", "She’s Doraemon and Nobita.", "It’s Doraemon and Nobita."]]}]},
+ {n:18,t:"Phương tiện giao thông",e:"Means of transport",c:"#3a3db0",d:"#1f2070",l:"#e7e8ff",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi nơi muốn ghé thăm<\/div><div class=\"formula\">you, we, they: Where do you want to visit? → I want to visit + địa điểm.<\/div><div class=\"formula\">he, she, it: Where does + S + want to visit? → S + wants to visit + địa điểm.<\/div><div class=\"theory-subtitle\">2. Hỏi cách di chuyển<\/div><div class=\"formula\">How can I get to + địa điểm? → You can get there + cách di chuyển.<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>Where does she want to visit? — She wants to visit Ha Noi Opera House.<\/strong><\/p><p><strong>How can I get to Ngo Mon Square? — You can get there by bus.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Với phương tiện đi lại thường dùng giới từ <strong>by<\/strong> (<em>by bus, by taxi, by bicycle<\/em>); riêng đi bộ dùng <strong>on foot<\/strong>.<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "Where do you want to visit?", "Where do you want to visit?", "Bạn muốn đi thăm nơi nào?", "", "Bạn muốn đi thăm nơi nào?", "Bạn đã đi thăm nơi nào?", "Bạn muốn đi bằng gì?", "Khi nào bạn muốn đi thăm?"],
+   ["vi", "How can I get to the museum?", "How can I get to the museum?", "Tôi có thể đến bảo tàng bằng cách nào?", "", "Tôi có thể đến bảo tàng bằng cách nào?", "Bảo tàng cách đây bao xa?", "Khi nào tôi có thể đến bảo tàng?", "Bảo tàng ở đâu?"],
+   ["vi", "You can get there on foot.", "You can get there on foot.", "Bạn có thể đi bộ đến đó.", "", "Bạn có thể đi bộ đến đó.", "Bạn có thể đến đó bằng xe đạp.", "Bạn không thể đi bộ đến đó.", "Bạn có thể đến đó bằng taxi."],
+   ["vi", "She wants to visit Dragon Bridge.", "She wants to visit Dragon Bridge.", "Cô ấy muốn đi thăm cầu Rồng.", "", "Cô ấy muốn đi thăm cầu Rồng.", "Cô ấy đã đi thăm cầu Rồng.", "Cô ấy muốn vẽ cầu Rồng.", "Họ muốn đi thăm cầu Rồng."],
+   ["vi", "We go to school by bus.", "We go to school by bus.", "Chúng tôi đi học bằng xe buýt.", "", "Chúng tôi đi học bằng xe buýt.", "Chúng tôi đi học bằng xe đạp.", "Chúng tôi đi chơi bằng xe buýt.", "Chúng tôi đi bộ đến trường."],
+   ["hieu", "Where do you want to visit?", "Where do you want to visit?", "Where hỏi nơi chốn.", "Bạn muốn đi thăm nơi nào?", "Hỏi nơi bạn muốn đến", "Hỏi cách bạn sẽ đi", "Hỏi người đi cùng bạn", "Hỏi khi nào bạn đi"],
+   ["hieu", "How can I get to the museum?", "How can I get to the museum?", "get to là đến một nơi, How hỏi cách đi.", "Tôi có thể đến bảo tàng bằng cách nào?", "Hỏi cách đi đến bảo tàng", "Hỏi giờ mở cửa bảo tàng", "Hỏi bảo tàng có gì", "Hỏi giá vé bảo tàng"],
+   ["hieu", "You can get there on foot.", "You can get there on foot.", "on foot là đi bộ.", "Bạn có thể đi bộ đến đó.", "Chỉ người khác đi bộ", "Chỉ người khác đi xe buýt", "Chỉ người khác đi xe đạp", "Chỉ người khác đi taxi"],
+   ["hieu", "She wants to visit Dragon Bridge.", "She wants to visit Dragon Bridge.", "wants to là muốn làm gì, chưa chắc đã làm.", "Cô ấy muốn đi thăm cầu Rồng.", "Nói nơi cô ấy muốn đến", "Nói nơi cô ấy đang sống", "Nói nơi cô ấy đã đến", "Nói cách cô ấy đi"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Bạn có thể đến đó bằng xe buýt.", "You can get there by bus.", "Đi bằng phương tiện: by + tên phương tiện, không có a.", "Bạn có thể đến đó bằng xe buýt.", "You can get there by bus.", "You can get there on bus.", "You can get there with bus.", "You can get there by a bus."],
+   ["dung", "Cô ấy muốn đi thăm nơi nào?", "Where does she want to visit?", "Với she dùng does, sau đó want giữ nguyên.", "Cô ấy muốn đi thăm nơi nào?", "Where does she want to visit?", "Where do she want to visit?", "Where does she wants to visit?", "Where she wants to visit?"],
+   ["dung", "Anh ấy muốn đi thăm bảo tàng.", "He wants to visit the museum.", "He wants + to + động từ nguyên mẫu.", "Anh ấy muốn đi thăm bảo tàng.", "He wants to visit the museum.", "He want to visit the museum.", "He wants visit the museum.", "He wants to visits the museum."],
+   ["dung", "Tôi có thể đến hồ Hoàn Kiếm bằng cách nào?", "How can I get to Hoan Kiem Lake?", "Thứ tự: How + can + I + get to + nơi.", "Tôi có thể đến hồ Hoàn Kiếm bằng cách nào?", "How can I get to Hoan Kiem Lake?", "How I can get to Hoan Kiem Lake?", "How can I to get Hoan Kiem Lake?", "How can I get Hoan Kiem Lake to?"],
+   ["loi", "You can get there by foot.", "You can get there on foot.", "Đi bộ là on foot: by sửa thành on.", "Bạn có thể đi bộ đến đó.", "by", "You", "get", "there"],
+   ["loi", "Where do he want to visit?", "Where does he want to visit?", "Với he dùng does: do sửa thành does.", "Anh ấy muốn đi thăm nơi nào?", "do", "Where", "want", "visit"],
+   ["loi", "They wants to visit the aquarium.", "They want to visit the aquarium.", "Với they, động từ không thêm s: wants sửa thành want.", "Họ muốn đi thăm thủy cung.", "wants", "to", "visit", "aquarium"],
+   ["loi", "I want to visiting the museum.", "I want to visit the museum.", "want to + động từ nguyên mẫu: visiting sửa thành visit.", "Tôi muốn đi thăm bảo tàng.", "visiting", "I", "want", "museum"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "Where do you want to visit?", "Where do you want to visit? — I want to visit Ngo Mon Square.", "Where hỏi nơi nên trả lời tên một nơi.", "Bạn muốn đi thăm nơi nào? — Tôi muốn đi thăm quảng trường Ngọ Môn.", "I want to visit Ngo Mon Square.", "I want to go by bus.", "Yes, I do.", "I visited it yesterday."],
+   ["dap", "How can I get to the lake?", "How can I get to the lake? — You can get there by taxi.", "How can I get to hỏi cách đi nên trả lời phương tiện.", "Tôi có thể đến hồ bằng cách nào? — Bạn có thể đến đó bằng taxi.", "You can get there by taxi.", "It’s very beautiful.", "Yes, you can.", "You can swim there."],
+   ["dap", "Where does she want to visit?", "Where does she want to visit? — She wants to visit the Opera House.", "Hỏi về she nên trả lời She wants.", "Cô ấy muốn đi thăm nơi nào? — Cô ấy muốn đi thăm Nhà hát Lớn.", "She wants to visit the Opera House.", "She want to visit the Opera House.", "I want to visit the Opera House.", "She goes by bicycle."],
+   ["dap", "The museum is very near here.", "The museum is very near here. — Great! We can go on foot.", "Rất gần thì đi bộ là hợp lý: on foot.", "Bảo tàng ở rất gần đây. — Tuyệt! Chúng ta có thể đi bộ.", "Great! We can go on foot.", "Great! We can go by plane.", "Great! We can go by train.", "Great! We can go by ship."],
+   ["dap", "Can I get there by bus?", "Can I get there by bus? — Yes, you can.", "Hỏi Can I thì trả lời Yes, you can.", "Tôi có thể đến đó bằng xe buýt không? — Có.", "Yes, you can.", "Yes, I do.", "Yes, you are.", "Yes, it can."],
+   ["noi", "Em bị lạc và muốn hỏi đường đến bảo tàng.", "How can I get to the museum?", "Hỏi đường: How can I get to + nơi?", "Tôi có thể đến bảo tàng bằng cách nào?", "How can I get to the museum?", "How is the museum?", "Where do you want to visit?", "When can I visit the museum?"],
+   ["noi", "Một du khách hỏi đường. Em khuyên họ đi xe buýt.", "You can get there by bus.", "Chỉ cách đi: You can get there by + phương tiện.", "Bạn có thể đến đó bằng xe buýt.", "You can get there by bus.", "You can get there on foot.", "I go to school by bus.", "You can’t get there by bus."],
+   ["noi", "Em muốn biết bạn thích đi thăm nơi nào.", "Where do you want to visit?", "Hỏi nơi bạn muốn đến: Where do you want to visit?", "Bạn muốn đi thăm nơi nào?", "Where do you want to visit?", "How do you go to school?", "Who do you want to visit?", "Where did you go yesterday?"]]}]},
+ {n:19,t:"Địa điểm tham quan",e:"Places of interest",c:"#0b8a5f",d:"#075239",l:"#dcf5ea",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">1. Hỏi ý kiến về địa điểm<\/div><div class=\"formula\">I, you, we, they: What do you think of ...? → I think it’s ... / they’re ...<\/div><div class=\"formula\">he, she, it: What does + S + think of ...? → S + thinks it’s ... / they’re ...<\/div><div class=\"theory-subtitle\">2. Hỏi khoảng cách<\/div><div class=\"formula\">How far is it from ... to ...? → It’s (about) ... kilometres.<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>What does she think of Da Lat? — She thinks it’s cool and beautiful.<\/strong><\/p><p><strong>How far is it from Ha Noi to Ho Chi Minh City? — It’s about 1600 kilometres.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Ngôi thứ 3 số ít đổi <strong>do → does<\/strong> và <strong>think → thinks<\/strong>.<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "What do you think of Hoi An?", "What do you think of Hoi An?", "Bạn nghĩ gì về Hội An?", "", "Bạn nghĩ gì về Hội An?", "Bạn đến Hội An bằng gì?", "Bạn đã làm gì ở Hội An?", "Hội An cách đây bao xa?"],
+   ["vi", "She thinks it’s very peaceful.", "She thinks it’s very peaceful.", "Cô ấy nghĩ nơi đó rất yên bình.", "", "Cô ấy nghĩ nơi đó rất yên bình.", "Cô ấy nghĩ nơi đó rất náo nhiệt.", "Tôi nghĩ nơi đó rất yên bình.", "Cô ấy nghĩ nơi đó rất xa."],
+   ["vi", "How far is it from Hue to Da Nang?", "How far is it from Hue to Da Nang?", "Từ Huế đến Đà Nẵng bao xa?", "", "Từ Huế đến Đà Nẵng bao xa?", "Từ Huế đến Đà Nẵng đi bằng gì?", "Từ Đà Nẵng đến Hội An bao xa?", "Bạn nghĩ gì về Huế và Đà Nẵng?"],
+   ["vi", "It’s about 100 kilometres.", "It’s about 100 kilometres.", "Khoảng 100 ki-lô-mét.", "", "Khoảng 100 ki-lô-mét.", "Khoảng 1000 ki-lô-mét.", "Khoảng 100 mét.", "Khoảng 100 giờ."],
+   ["vi", "They think the waterfall is beautiful.", "They think the waterfall is beautiful.", "Họ nghĩ thác nước đó đẹp.", "", "Họ nghĩ thác nước đó đẹp.", "Họ nghĩ hang động đó đẹp.", "Họ nghĩ thác nước đó cao.", "Họ muốn đến thác nước đẹp đó."],
+   ["hieu", "What do you think of Hoi An?", "What do you think of Hoi An?", "What do you think of dùng để hỏi ý kiến.", "Bạn nghĩ gì về Hội An?", "Hỏi ý kiến của bạn về Hội An", "Hỏi đường đến Hội An", "Hỏi bạn đã đến Hội An chưa", "Hỏi Hội An cách bao xa"],
+   ["hieu", "How far is it from Hue to Da Nang?", "How far is it from Hue to Da Nang?", "How far hỏi xa bao nhiêu.", "Từ Huế đến Đà Nẵng bao xa?", "Hỏi khoảng cách", "Hỏi thời gian đi", "Hỏi phương tiện đi", "Hỏi giá vé"],
+   ["hieu", "He thinks it’s exciting.", "He thinks it’s exciting.", "He thinks là anh ấy nghĩ.", "Anh ấy nghĩ nơi đó thú vị.", "Nói ý kiến của anh ấy", "Nói ý kiến của người nói", "Hỏi ý kiến của anh ấy", "Nói nơi anh ấy ở"],
+   ["hieu", "It’s about 100 kilometres.", "It’s about 100 kilometres.", "kilometres là đơn vị đo khoảng cách, about là khoảng.", "Khoảng 100 ki-lô-mét.", "Nói khoảng cách", "Nói tuổi", "Nói giá tiền", "Nói thời gian"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Cô ấy nghĩ gì về Đà Lạt?", "What does she think of Da Lat?", "Với she dùng does, sau đó think giữ nguyên.", "Cô ấy nghĩ gì về Đà Lạt?", "What does she think of Da Lat?", "What do she think of Da Lat?", "What does she thinks of Da Lat?", "What she thinks of Da Lat?"],
+   ["dung", "Tôi nghĩ nơi đó yên bình.", "I think it’s peaceful.", "I think + it’s + tính từ. Không bỏ ’s được.", "Tôi nghĩ nơi đó yên bình.", "I think it’s peaceful.", "I think it peaceful.", "I thinks it’s peaceful.", "I’m think it’s peaceful."],
+   ["dung", "Từ Hà Nội đến Huế bao xa?", "How far is it from Ha Noi to Hue?", "How far is it from ... to ...", "Từ Hà Nội đến Huế bao xa?", "How far is it from Ha Noi to Hue?", "How far it is from Ha Noi to Hue?", "How far is it from Ha Noi in Hue?", "How far does it from Ha Noi to Hue?"],
+   ["dung", "Họ nghĩ những ngọn núi đẹp.", "They think the mountains are beautiful.", "mountains là số nhiều nên dùng are.", "Họ nghĩ những ngọn núi đẹp.", "They think the mountains are beautiful.", "They thinks the mountains are beautiful.", "They think the mountains is beautiful.", "They think the mountains beautiful are."],
+   ["loi", "She think it’s very cool.", "She thinks it’s very cool.", "Với she, động từ thêm s: think sửa thành thinks.", "Cô ấy nghĩ nơi đó rất mát mẻ.", "think", "it’s", "very", "cool"],
+   ["loi", "What do he think of Hoi An?", "What does he think of Hoi An?", "Với he dùng does: do sửa thành does.", "Anh ấy nghĩ gì về Hội An?", "do", "What", "think", "of"],
+   ["loi", "How often is it from Hue to Da Nang?", "How far is it from Hue to Da Nang?", "How often hỏi số lần. Hỏi khoảng cách dùng How far: often sửa thành far.", "Từ Huế đến Đà Nẵng bao xa?", "often", "is", "from", "to"],
+   ["loi", "I think Da Lat are beautiful.", "I think Da Lat is beautiful.", "Đà Lạt là một nơi: are sửa thành is.", "Tôi nghĩ Đà Lạt đẹp.", "are", "I", "think", "beautiful"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "What do you think of Da Lat?", "What do you think of Da Lat? — I think it’s beautiful.", "Hỏi ý kiến thì trả lời I think it’s + tính từ.", "Bạn nghĩ gì về Đà Lạt? — Tôi nghĩ nơi đó đẹp.", "I think it’s beautiful.", "I go there by bus.", "It’s about 300 kilometres.", "Yes, I do."],
+   ["dap", "How far is it from Hue to Da Nang?", "How far is it from Hue to Da Nang? — It’s about 100 kilometres.", "How far cần câu trả lời là số ki-lô-mét.", "Từ Huế đến Đà Nẵng bao xa? — Khoảng 100 ki-lô-mét.", "It’s about 100 kilometres.", "It’s about ten years old.", "It’s very peaceful.", "You can go by train."],
+   ["dap", "What does she think of the waterfall?", "What does she think of the waterfall? — She thinks it’s fantastic.", "Hỏi về she nên trả lời She thinks.", "Cô ấy nghĩ gì về thác nước? — Cô ấy nghĩ nó thật tuyệt vời.", "She thinks it’s fantastic.", "I think it’s fantastic.", "She think it’s fantastic.", "She’s at the waterfall."],
+   ["dap", "What do they think of the mountains?", "What do they think of the mountains? — They think they’re beautiful.", "Ý kiến về nhiều ngọn núi: they’re beautiful.", "Họ nghĩ gì về những ngọn núi? — Họ nghĩ chúng đẹp.", "They think they’re beautiful.", "They think it’s Monday.", "They thinks they’re beautiful.", "They climb them every year."],
+   ["dap", "Is it far from here to the beach?", "Is it far from here to the beach? — No, it’s about one kilometre.", "Hỏi xa không thì trả lời khoảng cách.", "Từ đây đến bãi biển có xa không? — Không, khoảng một ki-lô-mét.", "No, it’s about one kilometre.", "No, it’s very hot.", "Yes, I like the beach.", "No, she isn’t."],
+   ["noi", "Bạn vừa đi Hội An về. Em muốn biết bạn thấy nơi đó thế nào.", "What do you think of Hoi An?", "Hỏi ý kiến: What do you think of + nơi?", "Bạn nghĩ gì về Hội An?", "What do you think of Hoi An?", "How far is Hoi An?", "Where is Hoi An?", "How did you get to Hoi An?"],
+   ["noi", "Em muốn biết từ Hà Nội đến Huế bao nhiêu ki-lô-mét.", "How far is it from Ha Noi to Hue?", "Hỏi khoảng cách: How far is it from ... to ...", "Từ Hà Nội đến Huế bao xa?", "How far is it from Ha Noi to Hue?", "How can I get from Ha Noi to Hue?", "How old is Hue?", "What do you think of Hue?"],
+   ["noi", "Bạn hỏi ý kiến em về động Phong Nha. Em thấy rất tuyệt.", "I think it’s fantastic.", "Nói ý kiến của mình: I think it’s + tính từ.", "Tôi nghĩ nơi đó thật tuyệt vời.", "I think it’s fantastic.", "I think it’s boring.", "She thinks it’s fantastic.", "It’s about 500 kilometres."]]}]},
+ {n:20,t:"Kỳ nghỉ hè",e:"Our summer holiday",c:"#0b78c9",d:"#064a80",l:"#e0f2ff",lt:"<div class=\"theory-block\"><div class=\"theory-subtitle\">Thì Tương lai gần (<em>be going to<\/em>)<\/div><div class=\"formula\">Khẳng định: S + am/is/are + going to + V nguyên mẫu.<\/div><div class=\"formula\">Câu hỏi Wh-: Wh + am/is/are + S + going to + V nguyên mẫu?<\/div><div class=\"example-box\"><span class=\"example-tag\">Ví dụ<\/span><p><strong>I’m going to join a music club.<\/strong><\/p><p><strong>Where are you going to visit this summer? — I’m going to visit Da Nang.<\/strong><\/p><\/div><div class=\"note-box\"><strong>★ Lưu ý:<\/strong> Chia <strong>am/is/are<\/strong> theo chủ ngữ (<em>I am, He/She/It is, You/We/They are<\/em>), động từ sau <strong>going to<\/strong> giữ <strong>nguyên mẫu<\/strong>.<\/div><\/div>",parts:[
+  {ten:"Hiểu nghĩa",cau:[
+   ["vi", "Where are you going to visit this summer?", "Where are you going to visit this summer?", "Mùa hè này bạn định đi thăm nơi nào?", "", "Mùa hè này bạn định đi thăm nơi nào?", "Mùa hè trước bạn đã đi thăm nơi nào?", "Mùa hè này bạn định làm gì?", "Mùa hè này bạn định đi với ai?"],
+   ["vi", "I’m going to join a music club.", "I’m going to join a music club.", "Tôi định tham gia câu lạc bộ âm nhạc.", "", "Tôi định tham gia câu lạc bộ âm nhạc.", "Tôi đã tham gia câu lạc bộ âm nhạc.", "Tôi định tham gia câu lạc bộ tiếng Anh.", "Tôi không định tham gia câu lạc bộ âm nhạc."],
+   ["vi", "What is she going to do?", "What is she going to do?", "Cô ấy định làm gì?", "", "Cô ấy định làm gì?", "Cô ấy định đi đâu?", "Cô ấy đã làm gì?", "Cô ấy làm nghề gì?"],
+   ["vi", "We’re going to practise swimming.", "We’re going to practise swimming.", "Chúng tôi định tập bơi.", "", "Chúng tôi định tập bơi.", "Chúng tôi đã tập bơi.", "Chúng tôi định tập chạy.", "Chúng tôi bơi rất giỏi."],
+   ["vi", "He is going to visit his grandparents.", "He is going to visit his grandparents.", "Anh ấy định đi thăm ông bà.", "", "Anh ấy định đi thăm ông bà.", "Anh ấy đã đi thăm ông bà.", "Anh ấy định đi thăm bạn bè.", "Ông bà định đến thăm anh ấy."],
+   ["khi", "I’m going to visit Da Nang.", "I’m going to visit Da Nang.", "be going to nói về dự định sắp tới.", "Tôi định đi thăm Đà Nẵng.", "Dự định sắp làm", "Đã làm xong", "Đang làm ngay lúc này", "Làm mỗi ngày"],
+   ["khi", "I visited Da Nang.", "I visited Da Nang.", "visited có đuôi ed là quá khứ, khác với going to visit.", "Tôi đã đi thăm Đà Nẵng.", "Đã làm xong", "Dự định sắp làm", "Đang làm ngay lúc này", "Làm mỗi ngày"],
+   ["dau", "We’re going to swim this summer.", "We’re going to swim this summer.", "this summer (mùa hè này) cho biết thời gian.", "Mùa hè này chúng tôi định đi bơi.", "this summer", "We’re", "going to", "swim"],
+   ["hieu", "What are you going to do?", "What are you going to do?", "are you going to do hỏi dự định làm gì.", "Bạn định làm gì?", "Hỏi dự định của bạn", "Hỏi việc bạn đã làm", "Hỏi nơi bạn đang ở", "Hỏi bạn đi với ai"]]},
+  {ten:"Chọn đúng, sửa lỗi",cau:[
+   ["dung", "Tôi định tham gia câu lạc bộ âm nhạc.", "I’m going to join a music club.", "Đủ ba phần: am + going to + động từ nguyên mẫu.", "Tôi định tham gia câu lạc bộ âm nhạc.", "I’m going to join a music club.", "I going to join a music club.", "I’m going join a music club.", "I’m going to joining a music club."],
+   ["dung", "Cô ấy định làm gì?", "What is she going to do?", "Đưa is lên trước she để hỏi.", "Cô ấy định làm gì?", "What is she going to do?", "What she is going to do?", "What does she going to do?", "What is she going to does?"],
+   ["dung", "Họ định đi thăm Phú Quốc.", "They are going to visit Phu Quoc.", "They đi với are, sau going to là visit.", "Họ định đi thăm Phú Quốc.", "They are going to visit Phu Quoc.", "They is going to visit Phu Quoc.", "They are going to visited Phu Quoc.", "They are go to visit Phu Quoc."],
+   ["dung", "Mùa hè này bạn định đi đâu?", "Where are you going to go this summer?", "Where + are + you + going to + go.", "Mùa hè này bạn định đi đâu?", "Where are you going to go this summer?", "Where do you going to go this summer?", "Where you are going to go this summer?", "Where are you go this summer?"],
+   ["loi", "She are going to practise English.", "She is going to practise English.", "She đi với is: are sửa thành is.", "Cô ấy định luyện tập tiếng Anh.", "are", "going", "practise", "English"],
+   ["loi", "We’re going to visited Hue.", "We’re going to visit Hue.", "Sau going to là động từ nguyên mẫu: visited sửa thành visit.", "Chúng tôi định đi thăm Huế.", "visited", "We’re", "going", "Hue"],
+   ["loi", "What do they going to do this summer?", "What are they going to do this summer?", "be going to cần are, không dùng do: What are they going to do?", "Mùa hè này họ định làm gì?", "do (sau What)", "they", "going", "summer"],
+   ["loi", "He’s going to joins a summer camp.", "He’s going to join a summer camp.", "Sau going to không thêm s: joins sửa thành join.", "Anh ấy định tham gia trại hè.", "joins", "He’s", "going", "camp"]]},
+  {ten:"Hội thoại",cau:[
+   ["dap", "What are you going to do this summer?", "What are you going to do this summer? — I’m going to join a music club.", "Hỏi dự định thì trả lời I’m going to + động từ.", "Mùa hè này bạn định làm gì? — Tôi định tham gia câu lạc bộ âm nhạc.", "I’m going to join a music club.", "I joined a music club.", "Yes, I am.", "I’m a student."],
+   ["dap", "Where is she going to visit?", "Where is she going to visit? — She’s going to visit Nha Trang.", "Where hỏi nơi, she nên trả lời She’s ... + tên nơi.", "Cô ấy định đi thăm nơi nào? — Cô ấy định đi thăm Nha Trang.", "She’s going to visit Nha Trang.", "She’s going to swim.", "I’m going to visit Nha Trang.", "Yes, she is."],
+   ["dap", "Are you going to travel this summer?", "Are you going to travel this summer? — Yes, I am.", "Hỏi Are you thì trả lời Yes, I am.", "Mùa hè này bạn định đi du lịch à? — Đúng vậy.", "Yes, I am.", "Yes, I do.", "Yes, I did.", "Yes, you are."],
+   ["dap", "Is he going to join the English club?", "Is he going to join the English club? — No, he isn’t.", "Hỏi Is he thì trả lời No, he isn’t.", "Anh ấy định tham gia câu lạc bộ tiếng Anh à? — Không.", "No, he isn’t.", "No, he doesn’t.", "No, he didn’t.", "No, I’m not."],
+   ["dap", "What are they going to do at the beach?", "What are they going to do at the beach? — They’re going to swim.", "Hỏi về they và dự định: They’re going to + động từ.", "Họ định làm gì ở bãi biển? — Họ định bơi.", "They’re going to swim.", "They swam.", "They’re from Da Nang.", "He’s going to swim."],
+   ["noi", "Sắp nghỉ hè. Em muốn biết bạn có dự định gì.", "What are you going to do this summer?", "Hỏi dự định: What are you going to do?", "Mùa hè này bạn định làm gì?", "What are you going to do this summer?", "What did you do last summer?", "How was your summer?", "What are you doing now?"],
+   ["noi", "Em kể dự định của mình: hè này đi thăm ông bà.", "I’m going to visit my grandparents.", "Nói dự định của mình: I’m going to + động từ.", "Tôi định đi thăm ông bà.", "I’m going to visit my grandparents.", "I visited my grandparents.", "My grandparents visited me.", "I’m visiting my school now."],
+   ["noi", "Cô hỏi về bạn Lan. Lan định tập bơi hè này.", "She’s going to practise swimming.", "Nói về Lan dùng She’s going to. swimming là bơi.", "Bạn ấy định tập bơi.", "She’s going to practise swimming.", "I’m going to practise swimming.", "She practised swimming.", "She’s going to practise singing."]]}]}];
+</script>
+<script>
+{
+const UNITS=RAW.map(({n,t,e,c,d,l,lt})=>({n,t,e,c,d,l,lt}));
+const W={};
+UNITS.forEach((u,a)=>{let i=0;u.pt=RAW[a].parts.map(p=>p.ten);
+  u.parts=RAW[a].parts.map(p=>p.cau.map(([k,q,en,vi,ng,...o])=>{const id=u.n+'|'+i++;return W[id]={id,u,k,q,en,vi,ng,o,auto:o.length<4}}));u.w=u.parts.flat()});
+const TOTAL=Object.keys(W).length;
 
-    function getUnitProgress(u, st) {
-      const ans = Array.isArray(st.answers?.[u.id]) ? st.answers[u.id] : [];
-      const isSub = Boolean(st.submitted?.[u.id]);
-      let answered = 0, correct = 0;
-      u.ansKeys.forEach((a, i) => {
-        if (ans[i] !== null && ans[i] !== undefined) answered++;
-        if (isSub && ans[i] === a) correct++;
-      });
-      return { answered, correct, isSub, total: u.ansKeys.length };
-    }
+// ---------- lưu tiến độ trên máy ----------
+const KEY=CFG.khoa;
+let D={stars:{},known:{},weak:{},snd:true,cur:null};
+try{D=Object.assign(D,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+for(const id in D.weak)if(!W[id])delete D.weak[id];
+if(D.cur&&!(D.cur.q||[]).every(id=>W[id]))D.cur=null;
 
-    function render() {
-      const st = loadState();
-      let totalDone = 0, totalRight = 0, totalQs = 0;
-      UNITS.forEach(u => {
-        const p = getUnitProgress(u, st);
-        totalDone += p.answered;
-        totalQs += p.total;
-        if (p.isSub) totalRight += p.correct;
-      });
-      document.getElementById("overallDone").textContent = `Đã làm: ${totalDone}/${totalQs}`;
-      document.getElementById("overallScore").textContent = `Đúng: ${totalRight}`;
+// ---------- tiện ích ----------
+const app=document.getElementById('app'),$=s=>app.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const unit=n=>UNITS.find(u=>u.n==n);
+const weakOf=n=>Object.keys(D.weak).filter(id=>!n||W[id].u.n==n).sort((a,b)=>D.weak[b].x-D.weak[a].x);
+const weakIn=(u,p)=>u.parts[p].filter(w=>D.weak[w.id]).map(w=>w.id);
+const knownOf=u=>u.w.filter(w=>D.known[w.id]&&!D.weak[w.id]).length;
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+const theme=u=>{for(const k of['c','d','l'])document.documentElement.style.setProperty('--'+k,u[k]);document.body.style.background=u.l};
+const I=(p,f)=>`<svg viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="${f?0:2.6}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const ic={x:I('<path d="M6 6l12 12M18 6L6 18"/>'),back:I('<path d="M15 5l-7 7 7 7"/>'),play:I('<path d="M7 4.5v15l13-7.500z"/>',1),help:I('<path d="M8 8.500a4 4 0 1 1 5.800 3.600c-1.300.7-1.800 1.400-1.800 2.900M12 19.500h.01"/>'),list:I('<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>'),again:I('<path d="M4 12a8 8 0 1 0 2.500-5.800M4 4v4.500h4.500"/>'),
+ say:I('<path d="M4 9.500v5h3.500L13 19V5L7.500 9.500z" fill="currentColor"/><path d="M16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/>'),mute:I('<path d="M4 9.500v5h3.500L13 19V5L7.500 9.500z" fill="currentColor"/><path d="M17 9.500l5 5M22 9.500l-5 5"/>')};
+const starP='<path d="M12 1.800l3.100 6.600 7.200.9-5.300 5 1.400 7.100L12 17.900l-6.400 3.500L7 14.300l-5.300-5 7.200-.9z"/>';
+const stars=n=>`<span class="stars" role="img" aria-label="${n} trên 3 sao">${[1,2,3].map(i=>`<svg viewBox="0 0 24 24" class="${i<=n?'on':''}">${starP}</svg>`).join('')}</span>`;
+const bird=`<svg class="bird" viewBox="0 0 100 100" aria-hidden="true"><path d="M58 74l24 22-34-10z" fill="#0b78c9"/><path d="M30 92v8M44 92v8" stroke="#8a5a00" stroke-width="5" stroke-linecap="round"/><path d="M14 40C14 18 28 8 42 8s28 10 28 34c0 32-8 52-30 52S14 72 14 40z" fill="#f0412f"/><path d="M40 94c22 0 30-20 30-52 0-9-2-16-5-21 0 34-6 56-37 69 3 3 7 4 12 4z" fill="#c42a1c"/><path d="M22 60c4-8 24-8 28 0 2 14-4 28-13 28S21 74 22 60z" fill="#ffd02e"/><g class="wing"><path d="M56 46c14 2 22 16 18 38-14-4-24-18-18-38z" fill="#ffd02e"/><path d="M59 50c10 4 15 16 14 30-10-4-17-16-14-30z" fill="#1c9be0"/></g><path d="M36 9c-2-8 4-9 6-4 2-7 10-5 7 4z" fill="#ffd02e"/><ellipse cx="33" cy="32" rx="13" ry="14" fill="#fff"/><g class="eye"><circle cx="31" cy="32" r="6" fill="#12303d"/><circle cx="29" cy="29.500" r="2.200" fill="#fff"/></g><path class="sadeye" d="M24 35q7-7 14 0" stroke="#12303d" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M22 38C8 36 3 44 8 56c2-6 6-7 12-7 5 0 7-9 2-11z" fill="#2c3b42"/><path d="M22 38c-9-1-14 2-15 7 5-3 10-2 17-1 1-3 0-5-2-6z" fill="#54666f"/></svg>`;
 
-      const q = searchQuery.trim().toLowerCase();
-      const matched = UNITS.filter(u => {
-        if (termFilter !== "all" && u.termCode !== termFilter) return false;
-        if (!q) return true;
-        return (`unit ${u.id} ${u.title} ${u.desc}`).toLowerCase().includes(q);
-      });
+// ---------- tranh nền từng unit ----------
+const sc=(b,pos='xMidYMid')=>`<svg viewBox="0 0 400 200" preserveAspectRatio="${pos} slice" aria-hidden="true">${b}</svg>`;
+const dots=(n,c)=>Array.from({length:n},(_,i)=>`<circle cx="${(i*83+17)%400}" cy="${(i*47+11)%190}" r="${1+i%3*.6}" fill="${c}"/>`).join('');
+const person=(x,skin,shirt,hat)=>`<g transform="translate(${x} 0)"><path d="M-34 150c0-32 14-42 34-42s34 10 34 42v60h-68z" fill="${shirt}"/><path d="M8 108c16 3 26 14 26 42v60H14z" fill="#0002"/><path d="M-8 96h16v16q-8 8-16 0z" fill="${skin}"/><circle cy="80" r="23" fill="${skin}"/><path d="M8 58.500a23 23 0 0 1 0 43q10-20 0-43z" fill="#0002"/><circle cx="-8" cy="81" r="2.600" fill="#2b1a10"/><circle cx="7" cy="81" r="2.600" fill="#2b1a10"/><path d="M-7 89q6 6 12 0" stroke="#2b1a10" stroke-width="2.400" fill="none" stroke-linecap="round"/>${hat}</g>`;
+const SC={
+11:sc(`<path fill="#8fdcf5" d="M0 0h400v200H0z"/><circle cx="330" cy="42" r="24" fill="#ffe066"/><path d="M10 130q4-70 34-74 26 6 34 74zM92 130q2-46 24-50 22 4 28 50zM300 130q6-60 34-64 32 8 40 64z" fill="#2f8f78"/><path d="M44 56q26 6 34 74H56q4-40-12-74zM334 66q32 8 40 64h-24q2-36-16-64z" fill="#1f6d5b"/><path d="M0 126h400v74H0z" fill="#1c9be0"/><path d="M0 172q50-10 100 0t100 0 100 0 100 0v28H0z" fill="#0b78c9"/><g transform="translate(78 34) scale(.62)">${person(130,'#f2bd92','#f0412f','<path d="M-24 74q0-28 24-28t24 28q-24-10-48 0z" fill="#2b1a10"/>')}${person(200,'#ffd6b3','#ffd02e','<path d="M-25 92q-6-46 25-46t25 46q-4-24-18-30-20 0-32 30z" fill="#5a2f14"/>')}${person(268,'#f2bd92','#12a08a','<path d="M-24 72a24 24 0 0 1 48 0z" fill="#fff"/><path d="M-30 69h60v7h-60z" fill="#c9dbe6"/>')}</g><path d="M116 130h176l-24 36H142z" fill="#9a5a22"/><path d="M116 130h176l-6 9H122z" fill="#ffd02e"/>`),
+12:sc(`<path fill="#ffb3a0" d="M0 0h400v200H0z"/><circle cx="196" cy="86" r="66" fill="#ffd9a0"/><path d="M0 118h400v82H0z" fill="#a82a1c"/><path d="M400 30q-70 4-104 48M356 38q-8 30-34 50M400 84q-40-2-60 18" stroke="#6b3d14" stroke-width="7" fill="none" stroke-linecap="round"/>${[[296,78],[320,54],[348,36],[322,90],[342,68],[376,30],[340,102],[368,84],[388,58]].map(([x,y],i)=>`<g transform="translate(${x} ${y}) rotate(${i*31})">${[0,72,144,216,288].map(a=>`<ellipse cy="-8" rx="6" ry="8" fill="${i%2?'#ff6f9c':'#ff94b8'}" transform="rotate(${a})"/>`).join('')}<circle r="4" fill="#ffd02e"/></g>`).join('')}<g transform="translate(0 -36)"><path d="M132 92h92v72h-92z" fill="#2f9a56"/><path d="M196 92h28v72h-28z" fill="#1d7a40"/><path d="M160 92v72M196 92v72M132 116h92M132 140h92" stroke="#ffe3a1" stroke-width="4"/></g><g transform="translate(0 -36)"><path d="M238 128h44v36h-44z" fill="#2f9a56"/><path d="M260 128v36M238 146h44" stroke="#ffe3a1" stroke-width="3.500"/></g>${[40,86].map(x=>`<path d="M${x} 0v26" stroke="#8a1f14" stroke-width="3"/><ellipse cx="${x}" cy="48" rx="21" ry="23" fill="#f0412f"/><path d="M${x} 25q24 23 0 46" fill="#c42a1c"/><path d="M${x-11} 24h22v6h-22zM${x-11} 67h22v6h-22z" fill="#ffd02e"/><path d="M${x} 73v20" stroke="#ffd02e" stroke-width="4"/>`).join('')}`),
+13:sc(`<path fill="#3a2a86" d="M0 0h400v200H0z"/>${dots(34,'#fff')}<circle cx="288" cy="66" r="44" fill="#ffe9a3"/><circle cx="274" cy="54" r="8" fill="#f5d476"/><circle cx="302" cy="80" r="11" fill="#f5d476"/><path d="M0 164q100-30 200-6t200-10v52H0z" fill="#241a5c"/><g transform="translate(112 92)"><path d="M0-50l13 32 34 2-26 22 8 34L0 21l-29 19 8-34-26-22 34-2z" fill="#f0412f"/><path d="M0-50l13 32 34 2-26 22 8 34L0 21z" fill="#c42a1c"/><circle r="13" fill="#ffd02e"/><path d="M0 40v66" stroke="#ffd9a0" stroke-width="5"/></g>${[[208,'#2ecc7a','#1a9c58'],[346,'#ff7ab8','#d8508f']].map(([x,a,b])=>`<g transform="translate(0 -50)"><path d="M${x} 46v64" stroke="#ffd9a0" stroke-width="3"/><path d="M${x-15} 110h30l5 36h-40z" fill="${a}"/><path d="M${x} 110h15l5 36h-20z" fill="${b}"/><path d="M${x-22} 144h44v6h-44zM${x-17} 106h34v6h-34z" fill="#ffd02e"/></g>`).join('')}`),
+14:sc(`<path fill="#aee9c8" d="M0 0h400v200H0z"/><circle cx="60" cy="46" r="25" fill="#ffd02e"/><path d="M0 146q100-34 210-8t190-14v76H0z" fill="#3fbf7f"/><path d="M0 176q120-26 240-4t160-10v38H0z" fill="#17905f"/>${person(200,'#f2bd92','#f0412f','<path d="M-24 76q-2-30 24-30t24 30q-10-12-24-12t-24 12z" fill="#40200f"/><path d="M-24 68h48v7h-48z" fill="#fff"/>')}<path d="M170 122L132 72M230 122l38-50" stroke="#f2bd92" stroke-width="13" stroke-linecap="round"/><path d="M104 68h56M240 68h56" stroke="#12303d" stroke-width="6"/>${[106,120,146,160,242,256,282,296].map((x,i)=>`<path d="M${x} ${i%4==1||i%4==2?52:57}v${i%4==1||i%4==2?32:22}" stroke="${i%4==1||i%4==2?'#0b78c9':'#064a80'}" stroke-width="9" stroke-linecap="round"/>`).join('')}<path d="M340 116c-26-10-38 10-30 32 6 18 18 24 30 18 12 6 24 0 30-18 8-22-4-42-30-32z" fill="#f0412f"/><path d="M340 116c26-10 38 10 30 32-6 18-18 24-30 18q22-20 0-50z" fill="#c42a1c"/><path d="M340 116q0-14 8-20" stroke="#6b3d14" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M346 104q12-14 24-6-10 14-24 6z" fill="#0b6b46"/>`),
+15:sc(`<path fill="#a9e6ec" d="M0 0h400v200H0z"/><path d="M0 154h400v46H0z" fill="#3fb0bb"/><path d="M36 30h84v62H36z" fill="#fff"/><path d="M78 30v62M36 61h84" stroke="#6fcbd5" stroke-width="5"/>${person(200,'#ffd6b3','#fff','<path d="M-24 74q0-28 24-28t24 28q-24-8-48 0z" fill="#40200f"/><path d="M-14 114q0 26 14 26t14-26" stroke="#0a7f8c" stroke-width="4" fill="none"/><circle cy="142" r="6" fill="#0a7f8c"/>')}<g><path d="M272 96v-12h40v12" stroke="#8b1512" stroke-width="7" fill="none"/><rect x="246" y="94" width="92" height="64" rx="11" fill="#f0412f"/><path d="M292 94h35q11 0 11 11v42q0 11-11 11h-35z" fill="#c42a1c"/><path d="M285 106h14v13h13v14h-13v13h-14v-13h-13v-14h13z" fill="#fff"/></g><g transform="rotate(24 100 130)"><rect x="92" y="92" width="16" height="62" rx="8" fill="#fff"/><path d="M100 108v44" stroke="#d42e2a" stroke-width="5"/><circle cx="100" cy="156" r="12" fill="#d42e2a"/></g>`),
+16:sc(`<path fill="#ffc9dd" d="M0 0h100v200H0z"/><path fill="#7fdcf0" d="M100 0h100v200H100z"/><path fill="#ffd08a" d="M200 0h100v200H200z"/><path fill="#b9d3ea" d="M300 0h100v200H300z"/><path d="M0 154h100v46H0z" fill="#6fcf8e"/><path d="M100 154h100v46H100z" fill="#ffe3a1"/><path d="M200 154h100v46H200z" fill="#c9772a"/><path d="M300 154h100v46H300z" fill="#fff"/><circle cx="168" cy="38" r="20" fill="#ffd02e"/>${[[50,'#ff7ab8','#e2528e'],[150,'#2eb872','#17905f'],[250,'#f07a1c','#c9540b'],[350,'#fff','#dbe8f3']].map(([x,a,b])=>`<path d="M${x-5} 104h10v58h-10z" fill="#7a4a1e"/><circle cx="${x}" cy="88" r="34" fill="${a}"/><path d="M${x} 54a34 34 0 0 1 0 68q24-34 0-68z" fill="${b}"/>`).join('')}${[[318,30],[384,54],[336,136],[380,124],[310,96],[352,20]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="#fff"/>`).join('')}${[[216,134],[284,144],[232,150],[270,26]].map(([x,y],i)=>`<ellipse cx="${x}" cy="${y}" rx="7" ry="4" fill="#d8402f" transform="rotate(${i*40} ${x} ${y})"/>`).join('')}`),
+17:sc(`<path fill="#ffb3d1" d="M0 0h400v200H0z"/><circle cx="330" cy="40" r="22" fill="#ffe066"/><path d="M142 60h26v80h-26zM232 60h26v80h-26zM168 82h64v58h-64z" fill="#fff"/><path d="M186 44h28v44h-28z" fill="#f3dbe7"/><path d="M137 60l18-34 18 34zM227 60l18-34 18 34zM180 44l20-36 20 36z" fill="#8a4fd0"/><path d="M188 140v-24a12 12 0 0 1 24 0v24z" fill="#7a0f40"/><path d="M200 156q-56-34-128-16v46q72-16 128 14 56-30 128-14v-46q-72-18-128 16z" fill="#7a0f40"/><path d="M200 150q-52-32-120-16v44q68-14 120 14z" fill="#fff"/><path d="M200 150q52-32 120-16v44q-68-14-120 14z" fill="#ffe9f2"/><path d="M98 148q44-4 84 14M98 160q44-4 84 14M302 148q-44-4-84 14M302 160q-44-4-84 14" stroke="#e29abc" stroke-width="3.500" fill="none"/>${[[60,60],[96,92],[312,96],[350,112],[108,30]].map(([x,y])=>`<path d="M${x} ${y-11}l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#ffd02e"/>`).join('')}`),
+18:sc(`<path fill="#a5c4ff" d="M0 0h400v200H0z"/><path d="M0 150V96h36V70h34v40h30V56h44v50h36V80h40v28h34V48h42v54h36V76h34v32h34v42z" fill="#7f9cf0"/><path d="M0 146h400v54H0z" fill="#3b3f58"/><path d="M0 176h400" stroke="#ffd02e" stroke-width="5" stroke-dasharray="26 18"/><g><rect x="92" y="70" width="164" height="88" rx="14" fill="#f0412f"/><path d="M92 126h164v18q0 14-14 14H106q-14 0-14-14z" fill="#c42a1c"/>${[104,142,180].map(x=>`<rect x="${x}" y="84" width="30" height="28" rx="5" fill="#dff5ff"/>`).join('')}<rect x="218" y="84" width="30" height="58" rx="5" fill="#dff5ff"/><circle cx="130" cy="160" r="16" fill="#1b1d2b"/><circle cx="130" cy="160" r="7" fill="#c9dbe6"/><circle cx="218" cy="160" r="16" fill="#1b1d2b"/><circle cx="218" cy="160" r="7" fill="#c9dbe6"/></g><g transform="translate(330 156)"><circle cx="-24" r="17" fill="none" stroke="#1b1d2b" stroke-width="5"/><circle cx="26" r="17" fill="none" stroke="#1b1d2b" stroke-width="5"/><path d="M-24 0l14-28h28L2 0h-26M18-28L2 0M26 0L16-38h12M-10-28l-4-9M-22-37h16" stroke="#ffd02e" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(302 36) rotate(-8)"><path d="M-50 0q8-13 40-13h38q18 0 22 13-4 11-22 11h-38Q-42 11-50 0z" fill="#fff"/><path d="M-6 2l-22 26h14L18 4zM-44-6l-10-20h12l14 14z" fill="#1c9be0"/><path d="M34-6h10" stroke="#1f2070" stroke-width="5" stroke-linecap="round"/></g>`),
+19:sc(`<path fill="#7fdcf0" d="M0 0h400v200H0z"/><circle cx="300" cy="50" r="26" fill="#ffe066"/><path d="M0 120l60-50 50 40 70-76 70 72 50-40 100 70v70H0z" fill="#8fc7dd"/><path d="M60 160L170 22l104 138z" fill="#3d7f95"/><path d="M170 22l104 138h-74l-20-60z" fill="#2b6278"/><path d="M170 22l-34 43 16-4 12 14 14-16 12 12 14-6z" fill="#fff"/><path d="M220 170l84-94 96 94z" fill="#4f98a6"/><path d="M304 76l-20 23 12-2 8 9 10-9 12 3z" fill="#fff"/><path d="M0 150q90-46 190-8t210-14v72H0z" fill="#3fbf7f"/><path d="M0 172q110-34 220-4t180-12v44H0z" fill="#17905f"/><path d="M196 138q30 14-6 28t10 34h54q-50-18-14-36t-44-26z" fill="#c9f4ff"/>${[30,58,340,368].map((x,i)=>`<path d="M${x} ${118+i%2*10}l15 40h-30z" fill="#0b6b46"/><path d="M${x} ${118+i%2*10}l15 40H${x}z" fill="#07512f"/>`).join('')}`),
+20:sc(`<path fill="#ffd9a0" d="M0 0h400v200H0z"/><circle cx="120" cy="104" r="40" fill="#ff8a4c"/><path d="M0 108h400v92H0z" fill="#1c9be0"/><path d="M84 114h72M94 124h52M104 134h32" stroke="#ffc48a" stroke-width="4" stroke-linecap="round"/><path d="M0 140q50-12 100 0t100 0 100 0 100 0v60H0z" fill="#0b78c9"/><path d="M190 128h86l-14 22h-56z" fill="#fff"/><path d="M240 128h36l-14 22h-26z" fill="#c9dbe6"/><path d="M228 34v88h-42z" fill="#f0412f"/><path d="M234 46v76h40z" fill="#fff"/><path d="M231 30v98" stroke="#7a4a1e" stroke-width="4"/><path d="M290 176q60-50 130-20v44H280z" fill="#ffe3a1"/><path d="M344 156q-2-50 14-84" stroke="#8a5a2b" stroke-width="9" fill="none"/>${[[-46,-4],[-34,-26],[4,-34],[38,-20],[44,8]].map(([a,b])=>`<path d="M358 72q${a/2} ${b-14} ${a} ${b+16}q${-a/3} -14 ${-a} ${-b-16}z" fill="#0c8a56"/>`).join('')}<path d="M44 50q8-9 14 0 8-9 14 0M80 32q6-7 11 0 6-7 11 0" stroke="#7a4a1e" stroke-width="3" fill="none" stroke-linecap="round"/>`)
+};
+const HERO=`<svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g class="cloud" fill="#fff"><path d="M206 60a14 14 0 0 1 24-8 18 18 0 0 1 32 6 11 11 0 0 1 4 21h-58a10 10 0 0 1-2-19zM20 172a11 11 0 0 1 20-6 14 14 0 0 1 26 5 9 9 0 0 1 2 17H22a8 8 0 0 1-2-16z"/></g><path d="M0 250l70-60 60 46 60-70 80 74 60-44 70 56v80H0z" fill="#7cc4e6"/><path d="M80 262l92-96 86 96z" fill="#3d86a8"/><path d="M172 166l86 96h-56l-16-50z" fill="#2c6b8b"/><path d="M172 166l-26 27 14-2 10 10 12-11 12 3z" fill="#fff"/><path d="M0 262q100-34 210-8t190-14v80H0z" fill="#3fbf7f"/><path d="M0 286q120-30 240-6t160-10v50H0z" fill="#17905f"/>${[36,62,120].map((x,i)=>`<path d="M${x} ${232+i%2*10}l14 42h-28z" fill="#0b6b46"/>`).join('')}<g class="balloon"><path d="M298 96c33 0 54 24 54 52 0 30-28 48-40 70h-28c-12-22-40-40-40-70 0-28 21-52 54-52z" fill="#f0412f"/><path d="M298 96c-14 0-24 24-24 52 0 30 12 48 17 70h14c5-22 17-40 17-70 0-28-10-52-24-52z" fill="#ffd02e"/><path d="M298 96c33 0 54 24 54 52 0 30-28 48-40 70h-6c18-30 34-80-8-122z" fill="#0002"/><path d="M286 218l4 18M310 218l-4 18" stroke="#6b3d14" stroke-width="2.500"/><path d="M285 235h26l-3 20h-20z" fill="#9a5a22"/><path d="M285 235h26v6h-26z" fill="#6b3d14"/></g></svg>`;
 
-      const container = document.getElementById("termContainer");
-      const empty = document.getElementById("emptyMsg");
-      if (!matched.length) {
-        container.innerHTML = "";
-        empty.style.display = "block";
-        return;
-      }
-      empty.style.display = "none";
+// ---------- âm thanh ----------
+let ac;
+const tone=(f,t=0,len=.14,type='triangle',v=.16)=>{if(!D.snd)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state=='suspended')ac.resume();const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,s);g.gain.exponentialRampToValueAtTime(.001,s+len);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+len)}catch(e){}};
+const sYes=c=>{const b=523*Math.pow(2,Math.min(c,10)/12);tone(b);tone(b*1.260,.08);tone(b*1.5,.16,.22)};
+const sNo=()=>{tone(220,0,.2,'sawtooth',.08);tone(160,.14,.3,'sawtooth',.08)};
+const sWin=()=>[523,659,784,1047,784,1047].forEach((f,i)=>tone(f,i*.12,.28));
+const canSay='speechSynthesis'in window&&'SpeechSynthesisUtterance'in window;
+const say=t=>{if(!canSay||!CFG.tieng)return;try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t);m.lang=CFG.tieng;m.rate=.9;const v=speechSynthesis.getVoices().find(v=>v.lang.replace('_','-')==CFG.tieng);if(v)m.voice=v;speechSynthesis.speak(m)}catch(e){}};
+const sayBtn=t=>canSay&&CFG.tieng?`<button class="icon" data-say="${esc(t)}" aria-label="Nghe ${esc(t)}">${ic.say}</button>`:'';
+const sndBtn=()=>`<button class="icon" data-a="snd" aria-label="${D.snd?'Tắt':'Bật'} âm thanh">${D.snd?ic.say:ic.mute}</button>`;
 
-      const groups = [
-        { code: "HKII", label: "Học kỳ II (Unit 11 – Unit 20)", tag: "10 Unit · 200 câu" }
-      ];
+const tools=()=>`<div class="tools"><button class="icon" data-a="tour" aria-label="Xem lại hướng dẫn" title="Xem lại hướng dẫn">${ic.help}</button>${sndBtn()}</div>`;
 
-      let html = "";
-      groups.forEach(g => {
-        const items = matched.filter(u => u.termCode === g.code);
-        if (!items.length) return;
-        html += `<div class="term-heading"><h2>${g.label}</h2><span class="term-tag">${g.tag}</span></div>`;
-        html += `<div class="grid">`;
-        items.forEach(u => {
-          const p = getUnitProgress(u, st);
-          let bCls = "", bTxt = "Chưa làm";
-          if (p.isSub) {
-            const ratio = p.correct / p.total;
-            bCls = ratio >= 0.8 ? "good" : (ratio >= 0.5 ? "mid" : "bad");
-            bTxt = `Điểm: ${p.correct}/${p.total}`;
-          } else if (p.answered > 0) {
-            bCls = "prog";
-            bTxt = `Đã chọn ${p.answered}/${p.total}`;
-          }
-          html += `
-            <a class="card" href="${u.href}">
-              <div class="card-top">
-                <span class="unit-num">Unit ${u.id}</span>
-                <span class="status-badge ${bCls}">${bTxt}</span>
-              </div>
-              <h3>${u.shortTitle}</h3>
-              <p>${u.desc}</p>
-              <div class="card-foot">
-                <span>10 nhận biết · 10 sắp xếp</span>
-                <span class="go-link">Vào làm →</span>
-              </div>
-            </a>`;
-        });
-        html += `</div>`;
-      });
-      container.innerHTML = html;
-    }
+// ---------- pháo giấy ----------
+const cv=document.getElementById('fx'),cx=cv.getContext('2d');let P=[],run=0,last=0;
+const tick=now=>{const f=Math.min(4,Math.max(0,(now-last)/16.7));last=now;cx.clearRect(0,0,cv.width,cv.height);P=P.filter(p=>p.life>0&&p.y<innerHeight+30);
+  for(const p of P){p.vy+=p.g*f;p.vx*=.985**f;p.x+=p.vx*f;p.y+=p.vy*f;p.r+=p.vr*f;p.life-=.012*f;cx.save();cx.globalAlpha=Math.min(1,p.life*2);cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;p.o?(cx.beginPath(),cx.arc(0,0,p.s/2,0,7),cx.fill()):cx.fillRect(-p.s/2,-p.s/3,p.s,p.s*.6);cx.restore()}
+  if(P.length)requestAnimationFrame(tick);else{run=0;cx.clearRect(0,0,cv.width,cv.height)}};
+const burst=(x,y,n,pow=8)=>{if(calm.matches||P.length>500)return;if(!run){cv.width=innerWidth;cv.height=innerHeight}
+  const C=['#ffd02e','#f0412f','#1c9be0','#2ecc7a','#ff7ab8','#fff'];
+  for(let i=0;i<n;i++){const a=Math.random()*6.283,v=pow*(.3+Math.random());P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-pow*.6,g:.28,r:a,vr:(Math.random()-.5)*.4,s:7+Math.random()*8,c:C[i%6],o:i%3==0,life:1+Math.random()*.4})}
+  if(!run){run=1;last=performance.now();requestAnimationFrame(tick)}};
 
-    document.getElementById("searchInput").addEventListener("input", e => {
-      searchQuery = e.target.value;
-      render();
-    });
+// ---------- điều hướng ----------
+let S=null,timer=0,Q=null,replay=0;
+const go=h=>{if(location.hash.slice(1)===h)route();else location.hash=h};
+function route(){
+  clearTimeout(timer);lst.close();if(ti>=0&&!acting){if(steps!==REMIND)return skipTour();clearTimeout(tt);ti=-1;hide();tour.close()}P=[];const h=location.hash.slice(1),m=h.match(/^unit-(\d+)$/);
+  if(h=='hoc'&&(S||D.cur)){S=S||D.cur;S.end?result():ask()}
+  else{S=null;m&&unit(m[1])?unitView(unit(m[1])):home()}
+  scrollTo(0,0);if(ti<0&&!location.hash.slice(1)){if(replay){replay=0;startTour(TOUR)}else if(D.remind)startTour(REMIND);else if(!D.guided)startTour()}}
+addEventListener('hashchange',route);
 
-    document.querySelectorAll(".fpill").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".fpill").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        termFilter = btn.dataset.term;
-        render();
-      });
-    });
+function home(){
+  theme({c:'#0b78c9',d:'#064a80',l:'#d8effc'});
+  const k=UNITS.reduce((a,u)=>a+knownOf(u),0),wk=weakOf().length,c=D.cur;
+  app.innerHTML=`<header class="hero">${HERO}<div class="wrap top"><div><h1>Ngữ pháp lớp 5 kỳ 2</h1><p class="stat">Đã thuộc ${k} trên ${TOTAL} câu</p></div>${tools()}</div></header>
+  <main class="wrap">${c?`<button class="strip" data-a="resume"><span class="n big" style="background:var(--ok)">${ic.play}</span><span><b>Học tiếp</b><small>${esc(title(c))}, đang làm dở</small></span></button>`:''}
+  ${wk?`<button class="strip" data-a="weak" data-u="0"><span class="n big">${wk}</span><span><b>Ôn câu hay sai</b><small>Luyện câu của mọi unit đến khi thuộc</small></span></button>`:''}
+  <div class="units">${UNITS.map((u,i)=>{const n=knownOf(u),d=u.parts.filter((_,p)=>D.stars[u.n+'-'+p]).length;return`<button class="unit" data-a="unit" data-u="${u.n}" style="--c:${u.c};--d:${u.d};animation-delay:${i*60}ms">${SC[u.n].replace('xMidYMid','xMidYMin')}<span class="tag">Unit ${u.n}</span><div class="foot"><h2>${u.t}</h2><div class="row"><small>${d}/${u.parts.length} phần</small><small>${n}/${u.w.length} câu</small></div><div class="bar"><i style="transform:scaleX(${n/u.w.length})"></i></div></div></button>`}).join('')}</div>
+  <footer><details><summary>Ghi công và lưu trữ</summary><p>Tiến độ được lưu trong trình duyệt của máy này.</p><p>Phông chữ: <a href="https://fonts.google.com/specimen/Baloo+2">Baloo 2</a> của Ek Type và <a href="https://fonts.google.com/specimen/Be+Vietnam+Pro">Be Vietnam Pro</a> của Lâm Bảo, Tony Lê, ViệtAnh Nguyễn; giấy phép SIL OFL 1.1, lấy từ Google Fonts.</p><p>Lí thuyết lấy từ trang <a href="https://khuathuythuan-code.github.io/ngu-phap-lop-5-ki-2/">Ngữ pháp lớp 5 kỳ 2</a>, bám theo sách Tiếng Anh 5 Global Success. Câu hỏi soạn riêng cho trang này. Tranh, chú vẹt và âm thanh được tạo riêng bằng mã cho trang này. Giọng đọc do thiết bị cung cấp.</p></details></footer></main>`}
 
-    document.getElementById("btnResetAll").addEventListener("click", () => {
-      if (!confirm("Xóa toàn bộ đáp án và điểm đã lưu của Unit 11–20?")) return;
-      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
-      render();
-    });
+function unitView(u){
+  theme(u);const n=u.parts.length,wk=weakOf(u.n).length,st=u.parts.map((_,p)=>D.stars[u.n+'-'+p]||0),nx=st.indexOf(0),X=p=>p%2?82:18,H=124;
+  let d=`M${X(0)} ${H/2}`;for(let p=1;p<=n;p++)d+=`C${X(p-1)} ${H*p+20} ${X(p)} ${H*p-20} ${X(p)} ${H*p+H/2}`;
+  const next=unit(u.n+1),sa=D.stars[u.n+'-all']||0;
+  app.innerHTML=`<header class="uhead">${SC[u.n].replace('xMidYMid','xMidYMin')}<div class="wrap nav"><button class="icon" data-a="home" aria-label="Về trang chủ">${ic.back}</button>${tools()}</div><div class="ttl"><div class="wrap narrow"><h1><b>Unit ${u.n}</b> ${u.t}</h1><p>${u.e}, đã thuộc ${knownOf(u)}/${u.w.length} câu</p></div></div></header>
+  <main class="wrap narrow">
+  ${nx<0?`<section class="finish"><h2>Xong cả ${n} phần!</h2><p>${wk?`Còn ${wk} câu hay sai. Ôn đến khi thuộc nhé.`:'Không còn câu hay sai nào.'}</p><div class="stack">${wk?`<button class="btn sun" data-a="weak" data-u="${u.n}">Ôn ${wk} câu hay sai</button>`:''}${next?`<button class="btn ${wk?'alt':'sun'}" data-a="unit" data-u="${next.n}">Sang Unit ${next.n}</button>`:''}<button class="btn alt" data-a="reset" data-u="${u.n}">${ic.again}Học lại từ đầu</button></div></section>`:''}
+  <div class="path"><svg viewBox="0 0 100 ${H*(n+1)}" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" fill="none" stroke="${u.c}" stroke-opacity=".4" stroke-width="10" stroke-dasharray="2 20" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+  ${u.parts.map((w,p)=>{const k=weakIn(u,p).length;return`<div class="nbox ${p%2?'r':''} ${k?'bad':''}"><button class="node ${p%2?'r':''} ${st[p]?'done':p==nx?'next':''}" data-a="list" data-u="${u.n}" data-p="${p}"><span class="disc big">${p+1}</span><span class="lbl"><b>Phần ${p+1}</b><small>${u.pt[p]?esc(u.pt[p])+', ':''}${w.length} câu</small>${stars(st[p])}</span></button>${k?`<button class="redo" data-a="bad" data-u="${u.n}" data-p="${p}" aria-label="Phần ${p+1}: làm lại ${k} câu sai">${ic.again}Làm lại ${k} câu sai</button>`:''}</div>`}).join('')}
+  <div class="nbox ${n%2?'r':''}"><button class="node ${n%2?'r':''} ${sa?'done':nx<0?'next':''}" data-a="list" data-u="${u.n}"><span class="disc last">${ic.list}</span><span class="lbl"><b>Cả unit</b><small>Danh sách ${u.w.length} câu</small>${stars(sa)}</span></button></div></div>
+  <div class="stack">
+  ${nx>=0&&st.some(Boolean)?`<button class="btn alt" data-a="reset" data-u="${u.n}">${ic.again}Học lại từ đầu</button>`:''}</div></main>`}
+const row=w=>`<div class="w"><div lang="${CFG.tieng||'vi'}"><b>${esc(w.en)}</b>${w.ng?`<small class="ng" lang="vi">${esc(w.ng)}</small>`:''}${w.vi?`<small lang="vi">${esc(w.vi)}</small>`:''}</div>${D.weak[w.id]?`<em>Sai ${D.weak[w.id].x} lần</em>`:D.known[w.id]?'<em class="k">Đã thuộc</em>':''}${sayBtn(w.en)}</div>`;
 
-    window.addEventListener("pageshow", render);
-    render();
-  </script>
-</body>
-</html>
+// ---------- làm bài ----------
+const title=s=>s.m=='weak'?s.sub>=0?`Unit ${s.u}, câu sai của phần ${s.sub+1}`:(s.u?`Unit ${s.u}, câu hay sai`:'Câu hay sai'):s.m=='all'?`Unit ${s.u}, cả unit`:`Unit ${s.u}, phần ${s.p+1}`;
+function start(m,u,p=0,ids){
+  const custom=!!ids;
+  ids=ids||(m=='weak'?weakOf(u).slice(0,15):(m=='all'?unit(u).w:unit(u).parts[p]).map(w=>w.id));
+  if(!ids.length)return go(u?'unit-'+u:'');
+  if(m=='weak')for(const id of ids)D.weak[id]=D.weak[id]||{x:1,n:2};
+  if(m=='weak')for(const id of ids)D.weak[id].n=2;
+  S={m,u,p,sub:m=='weak'&&custom?p:-1,q:shuf(ids),n:ids.length,done:0,ok:0,tries:0,bad:[],combo:0,best:0,end:0};D.cur=S;save();tone(660,0,.1);tone(880,.08,.14);go('hoc')}
+// câu không kèm đáp án sai (từ vựng): tự lấy nghĩa của từ khác cùng unit, tránh nghĩa trùng nhau
+const norm=s=>s.toLowerCase().replace(/\(.*?\)/g,'').split(',').map(x=>x.trim()).filter(Boolean);
+const clash=(a,b)=>a.en==b.en||CFG.giong.some(g=>g.includes(a.en)&&g.includes(b.en))||norm(a.o[0]).some(x=>norm(b.o[0]).some(y=>(' '+x+' ').includes(' '+y+' ')||(' '+y+' ').includes(' '+x+' ')));
+function options(w){
+  if(!w.auto)return shuf(w.o);
+  const long=/ /.test(w.en),near=x=>(x.u==w.u)*2+(/ /.test(x.en)==long),pool=shuf(Object.values(W)).filter(x=>x.auto&&!clash(x,w)).sort((a,b)=>near(b)-near(a)),out=[w];
+  for(const x of pool){if(out.length==4)break;if(!out.some(y=>clash(x,y)))out.push(x)}
+  return shuf(out.map(x=>x.o[0]))}
+const progress=()=>S.m=='weak'?1-S.q.reduce((a,id)=>a+(D.weak[id]?.n||0),0)/(S.n*2):S.done/S.n;
+const left=()=>S.m=='weak'?`Còn ${S.q.length} câu`:`${Math.min(S.done+1,S.n)}/${S.n}`;
+function ask(){
+  if(!S.q.length)return finish();
+  const w=W[S.q[0]];theme(w.u);
+  Q={w,o:options(w),lock:0};
+  app.innerHTML=`<main class="quiz"><section class="stage">${SC[w.u.n]}<div class="qtop wrap"><button class="icon" data-a="quit" aria-label="Thoát">${ic.x}</button><div class="prog" role="progressbar" aria-label="Tiến độ" aria-valuenow="${Math.round(progress()*100)}"><i style="transform:scaleX(${progress()})"></i></div><span class="count big">${left()}</span></div>
+  <div class="card">${bird}${S.combo>1?`<span class="combo big">Combo ${S.combo}</span>`:''}<p>${esc(CFG.dang[w.k])}</p><h1 lang="${CFG.tieng||'vi'}"${w.q.length>22?` class="${w.q.length>58?'s':'m'}"`:''}>${esc(w.q).replace('______','<u></u>')}</h1>${w.q==w.en?sayBtn(w.en):''}<button class="bubble" data-a="peek">${ic.list}Quên rồi?</button></div></section>
+  <section class="answers">${Q.o.map((o,i)=>`<button class="ans" data-a="ans" data-i="${i}" style="animation-delay:${i*45}ms"><i>${'ABCD'[i]}</i><span>${esc(o)}</span></button>`).join('')}</section></main>`}
+const sheet=(w,good)=>{$('.quiz').insertAdjacentHTML('beforeend',`<section class="sheet ${good?'yes':''}" role="status"><div><p class="t big">${good?'Chính xác!':'Chưa đúng, nhớ nhé'}</p><div class="a"><div><b lang="${CFG.tieng||'vi'}">${esc(w.en)}</b>${w.ng?`<p class="ng">${esc(w.ng)}</p>`:''}${good||!w.vi?'':`<p>${esc(w.vi)}</p>`}</div>${sayBtn(w.en)}</div><button class="btn" data-a="next" id="nextBtn">Tiếp tục</button></div></section>`);document.getElementById('nextBtn').focus({preventScroll:true})};
+function answer(i){
+  if(!Q||Q.lock)return;Q.lock=1;
+  const w=Q.w,good=Q.o[i]===w.o[0],bs=app.querySelectorAll('.ans'),b=bs[i],ri=Q.o.indexOf(w.o[0]),r=b.getBoundingClientRect();
+  bs.forEach((e,k)=>{e.style.animationDelay='0s';e.classList.add(k==ri?'ok':k==i?'no':'dim')});
+  S.tries++;S.q.shift();
+  if(good){S.ok++;S.combo++;S.best=Math.max(S.best,S.combo);D.known[w.id]=1;
+    const k=D.weak[w.id];if(k&&!Q.peek&&--k.n<=0)delete D.weak[w.id];
+    if(S.m=='weak'&&D.weak[w.id])S.q.splice(Math.min(3,S.q.length),0,w.id);else S.done++}
+  else{S.combo=0;delete D.known[w.id];const k=D.weak[w.id]=D.weak[w.id]||{x:0,n:2};k.x++;k.n=2;if(!S.bad.includes(w.id))S.bad.push(w.id);
+    if(S.m=='weak')S.q.splice(Math.min(3,S.q.length),0,w.id);else S.done++}
+  D.cur=S;save();
+  $('.prog i').style.transform=`scaleX(${progress()})`;$('.bird').classList.add(good?'yes':'nah');
+  if(good){sYes(S.combo);burst(r.left+r.width/2,r.top+r.height/2,18+Math.min(S.combo,10)*5,6+Math.min(S.combo,10)*.5);
+    if(S.combo%5==0)burst(innerWidth/2,innerHeight/3,90,13);
+    if(D.snd)setTimeout(()=>say(w.en),260);
+    if(w.ng)setTimeout(()=>{if(Q.w===w&&$('.quiz'))sheet(w,1)},450); // có nghĩa thì hiện nghĩa, đủ lâu để đọc
+    timer=setTimeout(ask,w.ng?Math.max(3000,1400+w.ng.length*45):1250)}
+  else{sNo();try{navigator.vibrate?.(120)}catch(e){}if(D.snd)setTimeout(()=>say(w.en),500);
+    timer=setTimeout(()=>sheet(w),650)}}
+function finish(){
+  S.end=1;D.cur=null;const pc=Math.round(S.ok/S.tries*100);
+  S.pc=pc;S.st=S.m=='weak'?3:pc>=90?3:pc>=70?2:1;
+  if(S.m!='weak'){const k=S.u+'-'+(S.m=='all'?'all':S.p);D.stars[k]=Math.max(D.stars[k]||0,S.st)}
+  save();result();sWin();
+  for(let i=0;i<S.st;i++)setTimeout(()=>burst(innerWidth*(.25+.25*i),innerHeight*.35,60,12),250+i*280)}
+function result(){
+  const u=S.u?unit(S.u):UNITS[0];theme(u);const more=weakOf(S.u).length,bad=S.bad.filter(id=>D.weak[id]),at=S.m=='part'?S.p:S.sub>=0?S.sub:-1,np=at>=0&&at+1<u.parts.length;
+  const all=S.u&&u.parts.every((_,p)=>D.stars[u.n+'-'+p]);
+  const head=S.m=='weak'?'Thuộc rồi!':S.st==3?'Quá đỉnh!':S.st==2?'Làm tốt lắm!':'Cố thêm chút nữa!';
+  const bt=[];
+  if(S.m=='weak'){if(more)bt.push(['weak','Ôn tiếp '+Math.min(more,15)+' câu hay sai'])}
+  else if(bad.length)bt.push(['fix',`Làm lại ${bad.length} câu sai đến khi thuộc`]);
+  if(all&&S.m!='weak'&&more>bad.length)bt.push(['weak',`Ôn câu hay sai của unit (${more})`]);
+  if(np)bt.push(['np',`Sang phần ${at+2}`]);
+  if(all&&S.m!='all'&&!np&&!D.stars[u.n+'-all'])bt.push(['last','Đến mốc cuối: cả unit']);
+  if(S.m=='part')bt.push(['redo','Làm lại phần này']);
+  if(S.m=='all')bt.push(['redo','Kiểm tra lại cả unit']);
+  if(all&&unit(u.n+1))bt.push(['unit','Sang Unit '+(u.n+1),u.n+1]);
+  if(all)bt.push(['reset','Học lại Unit '+u.n+' từ đầu']);
+  bt.push([S.u?'unit':'home',S.u?'Chọn phần khác':'Về trang chủ']);
+  app.innerHTML=`<main class="result">${SC[u.n]}<div class="in"><section class="panel">${bird}<h1>${head}</h1><p>${esc(title(S))}</p><div class="bigstars" role="img" aria-label="${S.st} trên 3 sao">${[1,2,3].map(i=>`<svg viewBox="0 0 24 24">${`<g class="${i<=S.st?'on':''}" style="transform-origin:12px 12px;animation-delay:${i*280-60}ms">${starP}</g>`}</svg>`).join('')}</div>
+  <div class="nums"><div><b>${S.pc}%</b><span>Chính xác</span></div><div><b>${S.m=='weak'?S.n:S.ok+'/'+S.n}</b><span>${S.m=='weak'?'Câu đã thuộc':'Câu đúng'}</span></div><div><b>${S.best}</b><span>Combo dài nhất</span></div></div>
+  ${bad.length?`<div class="miss"><h3>Câu cần nhớ</h3>${bad.map(id=>row(W[id])).join('')}</div>`:''}</section>
+  <div class="stack">${bt.map(([a,t,n],i)=>`<button class="btn ${i?'alt':'sun'}" data-a="${a}" data-u="${n||S.u}">${t}</button>`).join('')}</div></div></main>`;
+  setTimeout(()=>$('.bird')?.classList.add('yes'),300)}
+
+// ---------- danh sách câu (xem trước, hoặc mở lại khi đang làm) ----------
+const lst=document.getElementById('lst');lstX.innerHTML=ic.x;
+function list(u,p){ // p = -1: cả unit
+  const quiz=location.hash=='#hoc'&&S&&!S.end,ws=p<0?u.w:u.parts[p];
+  lstT.textContent=`Unit ${u.n}: ${p<0?'cả unit':'phần '+(p+1)}, ${ws.length} câu`;
+  lstTabs.innerHTML=[...u.parts.keys(),-1].map(i=>`<button data-a="list" data-u="${u.n}" data-p="${i}" aria-pressed="${i==p}">${i<0?'Cả unit':'Phần '+(i+1)}</button>`).join('');
+  lstW.innerHTML=(u.lt?`<section class="lt"><h3>Lí thuyết</h3>${u.lt}</section>`:'')+ws.map(row).join('');
+  lstGo.textContent=quiz?'Quay lại câu đang làm':p<0?`Kiểm tra cả ${ws.length} câu`:`Bắt đầu làm phần ${p+1}`;
+  lstGo.onclick=()=>{lst.close();if(!quiz)start(p<0?'all':'part',u.n,Math.max(p,0))};
+  const k=p<0||quiz?0:weakIn(u,p).length;lstBad.hidden=!k;lstBad.dataset.u=u.n;lstBad.dataset.p=p;lstBad.textContent=`Làm lại ${k} câu sai của phần này`;
+  if(!lst.open)lst.showModal();lstW.scrollTop=0;
+  lstTabs.querySelector('[aria-pressed=true]').scrollIntoView({block:'nearest',inline:'center'})}
+lst.addEventListener('click',e=>{if(e.target==lst)lst.close()});
+
+// ---------- hướng dẫn lần đầu: cầm tay chỉ việc, người học tự bấm vào chỗ được chiếu sáng ----------
+// q: chỗ cần chỉ; do: phải bấm thật vào đó mới đi tiếp; ms: chờ bao lâu rồi sang bước sau
+const ROWS=()=>lstW.querySelectorAll('.w');
+const TOUR=[
+ {t:'Chào bạn!',d:'Mình là vẹt dẫn đường. Mình chỉ tới đâu, bạn bấm tới đó nhé.',b:'Bắt đầu'},
+ {q:'.unit',do:1,ms:550,t:'Bấm vào Unit '+UNITS[0].n,d:'Mỗi ô là một unit. Mình mở thử ô đầu tiên.'},
+ {q:'.node',do:1,ms:500,t:'Bấm vào Phần 1',d:'Mỗi phần chỉ có ít câu, học rất nhanh.'},
+ {q:'#lstW',low:1,fit:1,t:UNITS[0].lt?'Xem lí thuyết ở đây':'Xem danh sách ở đây',d:(UNITS[0].lt?'Đây là lí thuyết và các câu của phần này.':'Đây là toàn bộ câu của phần này.')+' Đọc qua một lượt trước khi làm bài nhé.',b:'Tiếp'},
+ {q:'#lstGo',do:1,ms:750,t:'Bấm Bắt đầu làm',d:'Xem xong rồi thì vào làm bài thôi.'},
+ {q:'.bubble',do:1,ms:500,t:'Quên bài? Bấm đây',d:'Đang làm mà quên thì bấm bong bóng vàng này.'},
+ {q:()=>ROWS()[scanAt],scan:1,low:1,hand:1,t:'Cùng dò câu nhé',d:()=>`Mình đọc lên xuống danh sách để tìm câu đang hỏi.`},
+ {q:()=>ROWS()[scanAt],low:1,hand:1,t:'Thấy rồi!',d:()=>`Đáp án là <b>${esc(Q.w.o[0])}</b>.`,b:'Nhớ rồi'},
+ {q:'#lstGo',do:1,ms:450,t:'Bấm để quay lại',d:'Nhớ bài rồi thì quay về đúng câu đang làm.'},
+ {q:()=>app.querySelectorAll('.ans')[Q.o.indexOf(Q.w.o[0])],do:1,ms:3300,clear:1,t:'Bấm đáp án này',d:()=>`<b>${esc(Q.w.o[0])}</b> là đáp án đúng.`},
+ {q:'.qtop [data-a=quit]',t:'Chính xác!',d:'Khi bận, bấm dấu X này để nghỉ. Bài đang dở được lưu lại, lần sau học tiếp.',b:'Tiếp'},
+ {t:'Giờ bạn tự làm nhé',d:'Sai cũng không sao. Câu sai được lưu lại để bạn ôn đến khi thuộc.',b:'Tự làm tiếp'}];
+// hiện sau khi bỏ qua hoặc lỡ thoát hướng dẫn, chỉ tắt khi bấm OK
+const REMIND=[{q:'.hero [data-a=tour]',hand:1,only:1,t:'Xem lại hướng dẫn ở đây',d:'Bạn có thể xem lại hướng dẫn cách dùng bất cứ lúc nào bằng nút dấu hỏi này.',b:'OK'}];
+let steps=TOUR,scanAt=0;
+const tour=document.getElementById('tour'),hole=document.getElementById('hole'),tip=document.getElementById('tip'),hand=document.getElementById('hand');
+let ti=-1,tt=0,acting=0,keep=null; // ti = -1: không có hướng dẫn nào đang chạy
+const target=()=>{const q=steps[ti]?.q;return typeof q=='function'?(Q&&!Q.lock?q():null):q?document.querySelector(q):null};
+const raise=()=>{if(tour.open)tour.close();tour.showModal()};
+const hide=()=>{hole.className=tip.className=hole.style.cssText='';hole.classList.add('hole');tip.classList.add('tip');hand.classList.remove('on');tour.classList.remove('scan');lstW.classList.remove('scan')};
+function startTour(a=TOUR){steps=a;ti=0;acting=0;keep=D.cur;hide();raise();clearTimeout(tt);tt=setTimeout(showStep,450)}
+function nextStep(ms){ti++;if(ti>=steps.length)return endTour();acting=1;hide();raise();clearTimeout(tt);tt=setTimeout(showStep,ms)}
+// giả vờ đọc dò: chạy xuống quá từ cần tìm một chút rồi vòng lên, dừng đúng từ đó
+function scan(){
+  const at=Q.w.u.parts.find(p=>p.includes(Q.w)).indexOf(Q.w),n=ROWS().length,far=Math.min(n-1,Math.max(at+3,5)),way=[];
+  if(calm.matches)way.push(at);else{for(let i=0;i<=far;i++)way.push(i);const up=far-at<2?Math.max(0,at-3):at;for(let i=far-1;i>=up;i--)way.push(i);for(let i=up+1;i<=at;i++)way.push(i)}
+  const ms=Math.max(210,Math.min(340,4200/way.length));let i=0;
+  const go=()=>{scanAt=way[i];const e=ROWS()[scanAt],a=e.getBoundingClientRect(),b=lstW.getBoundingClientRect();
+    lstW.scrollTop+=a.top-b.top-Math.min(90,b.height*.25);place();
+    if(++i<way.length){tone(380+scanAt*14,0,.05,'triangle',.05);tt=setTimeout(go,ms)}
+    else tt=setTimeout(()=>{e.classList.add('hit');sYes(3);if(D.snd)say(Q.w.en);ti++;showStep()},ms+250)};
+  tt=setTimeout(go,900)}
+function showStep(){
+  acting=0;tour.classList.remove('clear');const s=steps[ti];if(s.scan)scanAt=0;const t=target();
+  if(s.scan){lstW.scrollTop=0;lstW.classList.add('scan');tour.classList.add('scan')}
+  if(s.q&&!t)return endTour();
+  tip.innerHTML=`<div class="say">${bird}<div><h2 id="tourT">${s.t}</h2><p>${typeof s.d=='function'?s.d():s.d}</p></div></div><div class="go">${s.only?'':'<button class="skip" id="tourSkip">Bỏ qua hướng dẫn</button>'}${s.do?`<span class="step">${ti+1}/${steps.length}</span>`:s.scan?'<span class="step">Đang dò...</span>':`<button class="btn" id="tourNext">${s.b}</button>`}</div>`;
+  const k=tip.querySelector('#tourSkip');if(k)k.onclick=skipTour;
+  const n=tip.querySelector('#tourNext');if(n)n.onclick=()=>{tone(660,0,.1);nextStep(150)};
+  hole.disabled=!s.do;hole.setAttribute('aria-label',s.t);
+  if(t&&!s.low)t.scrollIntoView({block:'start',behavior:'instant'});
+  place();tip.classList.add('on');(n||(s.do?hole:k))?.focus({preventScroll:true});if(s.scan)scan()}
+function place(){
+  if(ti<0||acting||!tour.open||!tip.firstChild)return;
+  const s=steps[ti],t=target(),H=innerHeight,h=tip.offsetHeight;
+  hand.classList.toggle('on',!!(t&&(s.do||s.hand)));hole.classList.toggle('on',!!t);
+  if(!t){hole.style.cssText='';tip.style.top=Math.max(12,(H-h)/2)+'px';return}
+  const b=t.getBoundingClientRect(),m=6,gap=s.do||s.hand?70:22,below=s.low||H-b.bottom>b.top;
+  Object.assign(hole.style,{left:b.left-m+'px',top:b.top-m+'px',width:b.width+m*2+'px',height:b.height+m*2+'px'});
+  Object.assign(hand.style,{left:b.left+b.width/2-29+'px',top:(below?b.bottom-12:b.top-52)+'px'});
+  hand.classList.toggle('down',!below);
+  tip.style.top=s.low?H-h-12+'px':Math.max(12,Math.min(below?b.bottom+gap:b.top-gap-h,H-h-12))+'px';
+  if(s.fit)hole.style.height=Math.min(b.height+m*2,H-h-24-b.top+m)+'px'}
+function tapTarget(x){
+  const s=steps[ti],t=target();if(acting||!s?.do||!t)return;
+  const bs=t.matches('button')?[]:[...t.querySelectorAll('button')];
+  const b=bs.length?bs.find(b=>{const r=b.getBoundingClientRect();return x>=r.left&&x<=r.right})||bs.find(b=>b.getAttribute('aria-pressed')=='true')||bs[0]:t;
+  acting=1;tone(700,0,.08);b.click();if(s.clear)tour.classList.add('clear');nextStep(s.ms)}
+function endTour(){
+  clearTimeout(tt);const old=keep;ti=-1;acting=0;keep=null;D.guided=1;if(steps===REMIND)D.remind=0;tour.classList.remove('clear');hide();if(tour.open)tour.close();
+  if(old&&S&&!S.end&&S!==old){clearTimeout(timer);lst.close();D.cur=old;save();return go('')} // xem lại hướng dẫn thì trả lại bài đang dở
+  save()}
+function skipTour(){
+  if(ti<0||steps===REMIND)return;
+  if(S&&!S.end){if(keep&&keep!==S)D.cur=keep;else if(!S.done)D.cur=null} // bài mở ra chỉ để hướng dẫn thì bỏ, bài dở của người học thì giữ
+  keep=null;endTour();clearTimeout(timer);lst.close();S=null;D.remind=1;save();go('')}
+hole.onclick=e=>{e.stopPropagation();tapTarget(e.clientX)};
+tour.addEventListener('click',e=>{if(e.target==tour&&!acting&&hand.classList.contains('on')){hole.classList.remove('nudge');void hole.offsetWidth;hole.classList.add('nudge')}});
+tour.addEventListener('cancel',e=>{e.preventDefault();skipTour()});
+tour.addEventListener('close',()=>{if(ti>=0&&!tour.open)steps===REMIND?tour.showModal():skipTour()}); // trình duyệt tự đóng (nút quay lại của máy)
+addEventListener('resize',place);
+// máy chậm: danh sách hoặc thẻ còn đang trượt thì chỉnh lại vùng sáng cho khớp
+setInterval(()=>{const t=ti>=0&&!acting&&target();if(t&&Math.abs(t.getBoundingClientRect().top-6-parseFloat(hole.style.top||0))>7)place()},150);
+
+// ---------- hộp thoại và sự kiện ----------
+const dlg=document.getElementById('dlg');let onYes;
+const confirmBox=(t,p,y,n,f)=>{dlgT.textContent=t;dlgP.textContent=p;dlgY.textContent=y;dlgN.textContent=n;onYes=f;dlg.showModal()};
+dlgY.onclick=()=>{dlg.close();onYes()};dlgN.onclick=()=>dlg.close();
+const act={
+  list:e=>list(unit(e.u),e.p==null?-1:+e.p),shut:()=>lst.close(),
+  peek:()=>{if(Q.lock)return;Q.peek=1;list(Q.w.u,Q.w.u.parts.findIndex(p=>p.includes(Q.w)))},
+  home:()=>go(''),unit:e=>go('unit-'+e.u),
+  tour:()=>{replay=1;go('')},
+  snd:()=>{D.snd=!D.snd;save();if(!D.snd&&canSay)speechSynthesis.cancel();tone(660);document.querySelectorAll('[data-a=snd]').forEach(b=>b.outerHTML=sndBtn())},
+  all:e=>start('all',+e.u),weak:e=>start('weak',+e.u),
+  resume:()=>{S=D.cur;go('hoc')},redo:()=>start(S.m,S.u,S.p),np:()=>start('part',S.u,(S.m=='part'?S.p:S.sub)+1),
+  last:()=>{const u=unit(S.u);go('unit-'+u.n);setTimeout(()=>list(u,-1),350)},
+  bad:e=>{lst.close();start('weak',+e.u,+e.p,weakIn(unit(e.u),+e.p))},
+  fix:()=>start('weak',S.u,S.m=='part'?S.p:-1,S.bad.filter(id=>D.weak[id])),
+  ans:e=>answer(+e.i),next:()=>{clearTimeout(timer);ask()},
+  quit:()=>{const u=S.u;clearTimeout(timer);go(u?'unit-'+u:'')},
+  reset:e=>{const u=unit(e.u);confirmBox(`Học lại Unit ${u.n} từ đầu?`,'Sao và số câu đã thuộc của unit này về 0. Danh sách câu hay sai vẫn được giữ.','Học lại từ đầu','Để sau',()=>{u.parts.forEach((_,p)=>delete D.stars[u.n+'-'+p]);delete D.stars[u.n+'-all'];u.w.forEach(w=>delete D.known[w.id]);if(D.cur&&D.cur.u==u.n)D.cur=null;save();S=null;go('unit-'+u.n)})}};
+document.addEventListener('click',e=>{const s=e.target.closest('[data-say]');if(s)return say(s.dataset.say);const b=e.target.closest('[data-a]');if(b)act[b.dataset.a](b.dataset)});
+addEventListener('keydown',e=>{if(location.hash!='#hoc'||dlg.open||lst.open||tour.open||e.repeat)return;const i='1234'.indexOf(e.key),j='abcd'.indexOf(e.key.toLowerCase()),k=i>=0?i:j;if(k>=0&&e.key.length==1&&!S.end)answer(k)});
+route();
+}
+</script></body></html>
